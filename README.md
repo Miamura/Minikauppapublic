@@ -9,7 +9,7 @@ A full-featured, multilingual e-commerce web application built with React, featu
 ## Features
 
 ### Core Functionality
-- **Multilingual Support** - 15 languages (EN, FI, SV, NO, DA, ET, TR, DE, FR, IT, ES, PT, NL, PL, AR, JA, ZH, CS, RM)
+- **Multilingual Support** - 15 languages (EN, FI, SV, NO, DA, ET, DE, FR, IT, ES, PT, NL, PL, AR, JA, ZH, CS, TR, RM)
 - **Payment Integration** - Klarna Checkout with secure payment processing
 - **Shipping Calculator** - Real-time shipping cost calculation for 30+ countries
 - **Responsive Design** - Mobile-first approach with Tailwind CSS
@@ -68,7 +68,7 @@ minikauppa/
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/minikauppa.git
+git clone https://github.com/miamura/minikauppa.git
 cd minikauppa
 ```
 
