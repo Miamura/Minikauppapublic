@@ -1,0 +1,42 @@
+User-agent: *
+Allow: /
+Disallow: /*?lang=*
+
+# Sitemap
+Sitemap: https://minikauppa.fi/sitemap.xml
+
+# Allow all crawlers to access all content
+# Good for e-commerce sites to ensure products are indexed
+
+# AI Crawlers / LLM Training Bots
+# Allow AI bots to use content for training - helps with brand visibility
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Omgilibot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /

@@ -1,0 +1,206 @@
+{
+  "buckwheat": {
+    "title": "Biologische Boekweit Thee",
+    "newProduct": "NIEUW PRODUCT",
+    "subtitle": "Premium Kruidenthee, Cafeïnevrij",
+    "description": "Pure biologische boekweitthee afkomstig uit de ongerepte hoogvlaktes van Oost-Europa. Deze van nature cafeïnevrije kruidenthee biedt een rijke, nootachtige smaak met aardse ondertonen. Rijk aan rutine en antioxidanten, ondersteunt het de cardiovasculaire gezondheid en biedt een rustgevende, wellness-gerichte drinkervaring.",
+    "features": {
+      "organic": "100% Biologisch",
+      "caffeineFree": "Cafeïnevrij",
+      "premium": "Premium Kwaliteit",
+      "antioxidants": "Rijk aan Antioxidanten"
+    },
+    "seo": {
+      "title": "Biologische Boekweit Thee - Premium Cafeïnevrije Kruidenthee",
+      "description": "Ontdek onze premium biologische boekweitthee. Cafeïnevrij, rijk aan antioxidanten, met natuurlijk nootachtige smaak. Perfect voor wellness en ontspanning.",
+      "keywords": "boekweitthee, biologische thee, cafeïnevrij, kruidenthee, antioxidanten, rutine, wellness thee"
+    }
+  },
+  "nuts": {
+    "title": "Premium Gemengde Noten",
+    "newProduct": "NIEUW PRODUCT",
+    "subtitle": "Geroosterd & Gezouten, Hoog in Eiwit",
+    "description": "Een zorgvuldig samengestelde selectie van premium noten inclusief amandelen, cashewnoten, walnoten en hazelnoten. Vakkundig geroosterd en licht gezouten tot perfectie. Rijk aan gezonde vetten, eiwitten en essentiële mineralen. Perfect voor het snacken, entertainen of toevoegen aan je favoriete recepten.",
+    "features": {
+      "premium": "Premium Selectie",
+      "protein": "Hoog in Eiwit",
+      "healthy": "Hart Gezond",
+      "natural": "Volledig Natuurlijk"
+    },
+    "seo": {
+      "title": "Premium Gemengde Noten - Geroosterde & Gezouten Noten Selectie",
+      "description": "Ontdek onze premium gemengde noten selectie. Hoog in eiwit, hart-gezonde vetten, vakkundig geroosterd en licht gezouten. Perfect voor gezonde snacks.",
+      "keywords": "gemengde noten, premium noten, geroosterde noten, gezonde snacks, eiwit, amandelen, cashewnoten, walnoten"
+    }
+  },
+  "pismaniye": {
+    "title": "Traditionele Turkse Pismaniye",
+    "newProduct": "NIEUW PRODUCT",
+    "subtitle": "Handgesponen Suikerspin, Authentiek Recept",
+    "description": "Ervaar de delicate kunst van traditionele Turkse Pismaniye, een eeuwenoude zoetigheid gemaakt van fijne bloem en suiker, handgesponen tot etherische katoenachtige draden. Deze authentieke zoete delicatesse smelt direct op uw tong en biedt een unieke textuur en subtiele zoetheid die al generaties lang gekoesterd wordt in Turkije.",
+    "features": {
+      "traditional": "Traditioneel Recept",
+      "handmade": "Handgesponen",
+      "authentic": "Authentiek Turks",
+      "premium": "Premium Kwaliteit"
+    },
+    "seo": {
+      "title": "Traditionele Turkse Pismaniye - Authentieke Handgesponen Suikerspin",
+      "description": "Ontdek authentieke Turkse Pismaniye, handgesponen suikerspin gemaakt met traditionele methoden. Delicate, zoete zoetigheid die smelt op uw tong.",
+      "keywords": "pismaniye, turkse snoep, suikerspin, traditionele zoetigheid, turkse confectie, handgesponen snoep"
+    }
+  },
+  "cart": {
+    "addedToCart": "Toegevoegd aan winkelwagen!",
+    "proceedToPayment": "Doorgaan naar betaling",
+    "continueToPayment": "Voltooi je aankoop",
+    "inStock": "Op voorraad - Snelle levering",
+    "sizeSelection": "Grootte selectie",
+    "quantity": "Hoeveelheid",
+    "totalAmount": "Totaalbedrag",
+    "packageSize": "Verpakking Grootte",
+    "premiumPack": "Premium Verpakking"
+  },
+  "returns": {
+    "title": "Retourzendingen & Terugbetalingen",
+    "subtitle": "Retourbeleid voor voedingsproducten en voorbestellingen",
+    "lastUpdated": "Laatst bijgewerkt",
+    "seo": {
+      "title": "Retourbeleid - Minikauppa Voedselveiligheid & Retouraanvoorwaarden",
+      "description": "Begrijp het retourbeleid van Minikauppa voor voedingsproducten, voorbestellingen en terugbetalingsvoorwaarden. Voedselveiligheidsrichtlijnen inbegrepen."
+    },
+    "notice": {
+      "title": "Belangrijke Kennisgeving - Voorbestellingssysteem",
+      "preorder": "Alle bestellingen via onze website zijn voorbestellingen. We nemen contact op met klanten om beschikbaarheid, prijzen en leveringsdetails te bevestigen voordat we betalingen of verzendingen verwerken.",
+      "contact": "Omdat geen producten worden verzonden zonder voorafgaande bevestiging, kunnen de meeste retoursituaties worden vermeden door ons voorbestellingsconsultatieproces."
+    },
+    "policy": {
+      "title": "Retourbeleid Overzicht",
+      "description": "Vanwege de aard van voedingsproducten en gezondheidsregulaties wordt ons retourbeleid beheerd door voedselveiligheidsstandaarden en EU-regelgeving. We zijn toegewijd aan klanttevredenheid terwijl we de hoogste veiligheidsstandaarden handhaven."
+    },
+    "conditions": {
+      "title": "Retourvoorwaarden",
+      "foodSafety": {
+        "title": "Voedselveiligheidsbeperkingen",
+        "description": "Om gezondheids- en veiligheidsredenen kunnen bepaalde voedingsproducten niet worden geretourneerd zodra ze zijn verzonden:",
+        "nonReturnable": {
+          "title": "Niet-retourneerbare items",
+          "opened": "Producten met geopende of beschadigde verpakking",
+          "consumed": "Gedeeltelijk geconsumeerde producten",
+          "expired": "Producten die hun vervaldatum hebben overschreden",
+          "contaminated": "Producten die zijn blootgesteld aan verontreiniging of onjuist zijn opgeslagen"
+        }
+      },
+      "acceptable": {
+        "title": "Acceptabele Retouren",
+        "description": "We accepteren retouren en verstrekken terugbetalingen in de volgende situaties:",
+        "cases": {
+          "title": "Geldige retourgevallen",
+          "damaged": "Producten beschadigd tijdens verzending (met foto bewijs)",
+          "wrong": "Verkeerde producten verzonden door onze fout",
+          "defective": "Defecte of bedorven producten bij aankomst",
+          "expired": "Producten die al verlopen aankwamen"
+        }
+      }
+    },
+    "process": {
+      "title": "Retourproces",
+      "step1": {
+        "title": "Neem Eerst Contact Op",
+        "description": "E-mail of bel binnen 48 uur na levering"
+      },
+      "step2": {
+        "title": "Verstrek Details",
+        "description": "Inclusief foto's, bestelinformatie en beschrijving van het probleem"
+      },
+      "step3": {
+        "title": "Wacht op Instructies",
+        "description": "We verstrekken specifieke retourinstructies en terugbetalingsdetails"
+      }
+    },
+    "information": {
+      "title": "Vereiste Retourinformatie",
+      "description": "Wanneer u contact opneemt over een retour, verstrek dan de volgende informatie om het proces te versnellen:",
+      "required": {
+        "title": "Vereiste Details",
+        "orderNumber": "Bestelnummer of referentie",
+        "orderDate": "Datum van bestelling en levering",
+        "products": "Specifieke betroffene producten",
+        "reason": "Gedetailleerde reden voor retour",
+        "photos": "Duidelijke foto's van producten en verpakking",
+        "contact": "Voorkeurscontactmethode voor oplossing"
+      }
+    },
+    "timeframes": {
+      "title": "Retourtermijnen",
+      "reporting": {
+        "title": "Problemen Melden",
+        "description": "Alle problemen moeten binnen 48 uur na levering worden gemeld. Dit zorgt ervoor dat we problemen snel kunnen aanpakken en productkwaliteitsnormen kunnen handhaven.",
+        "note": "Kritiek",
+        "noteContent": "Voedselveiligheid vereist snelle melding van kwaliteitsproblemen."
+      },
+      "processing": {
+        "title": "Retouren Verwerken",
+        "description": "Zodra we uw retourverzoek met de vereiste informatie ontvangen, streven we ernaar het probleem binnen 2-3 werkdagen op te lossen.",
+        "note": "Snelle Oplossing",
+        "noteContent": "De meeste problemen worden binnen 24 uur opgelost tijdens kantooruren."
+      }
+    },
+    "refunds": {
+      "title": "Terugbetalingsbeleid",
+      "description": "Terugbetalingen worden verwerkt volgens de gebruikte betaalmethode en de aard van de retour:",
+      "eligible": {
+        "title": "Terugbetaling Omvat",
+        "productCost": "Volledige productkosten",
+        "originalShipping": "Oorspronkelijke verzendkosten (als onze fout)",
+        "taxes": "Alle toepasselijke belastingen en kosten"
+      },
+      "notEligible": {
+        "title": "Niet Terugbetaalbaar",
+        "returnShipping": "Retouverzendkosten (tenzij onze fout)",
+        "processing": "Betalingsverwerkingskosten",
+        "convenience": "Gemaks- of van-gedachten-veranderde retouren"
+      },
+      "processing": {
+        "title": "Verwerkingstijd",
+        "description": "3-5 werkdagen na goedkeuring. Terugbetalingen verschijnen als credit op uw oorspronkelijke betaalmethode."
+      }
+    },
+    "shipping": {
+      "title": "Retourverzending",
+      "description": "Retouverzendkosten en verantwoordelijkheden hangen af van de reden voor de retour:",
+      "responsibilities": {
+        "title": "Verzendverantwoordelijkheid",
+        "company": {
+          "title": "Wij Betalen Verzending Wanneer",
+          "defective": "Producten zijn defect of bedorven",
+          "wrong": "Verkeerde items werden verzonden",
+          "damaged": "Schade ontstond tijdens verzending"
+        },
+        "customer": {
+          "title": "Klant Betaalt Wanneer",
+          "change": "Van gedachten veranderd (zeldzaam voor voedingsproducten)",
+          "satisfaction": "Persoonlijke smaakvoorkeuren",
+          "convenience": "Gemaksretouren (indien toegestaan)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Retour Contactinformatie",
+      "returns": {
+        "title": "Retournenafdeling",
+        "hours": "Beschikbaar Ma-Vr, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Hulp Nodig?",
+        "description": "Ons klantenserviceteam is hier om problemen snel en eerlijk op te lossen.",
+        "email": "E-mail Retouren",
+        "call": "Nu Bellen"
+      }
+    },
+    "finalNote": {
+      "title": "Klanttevredenheid",
+      "content": "Hoewel voedselveiligheidsregulaties onze mogelijkheden om bepaalde retouren te accepteren beperken, zijn we toegewijd aan klanttevredenheid. De meeste problemen kunnen worden opgelost door ons voorbestellingsconsultatieproces. We staan achter de kwaliteit van onze producten en zullen met u samenwerken om een eerlijke oplossing te vinden."
+    }
+  }
+}

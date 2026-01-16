@@ -1,0 +1,223 @@
+{
+  "buckwheat": {
+    "title": "Organiczna Herbata Gryczana",
+    "newProduct": "NOWY PRODUKT",
+    "subtitle": "Premium Herbata Ziołowa, Bezkofeinowa",
+    "description": "Czysta organiczna herbata gryczana pochodząca z dziewiczych wyżyn Europy Wschodniej. Ta naturalnie bezkofeinowa herbata ziołowa oferuje bogaty, orzechowy smak z ziemistymi nutami. Bogata w rutynę i antyoksydanty, wspiera zdrowie sercowo-naczyniowe i zapewnia kojzące, skoncentrowane na wellness doświadczenie picia.",
+    "features": {
+      "organic": "100% Organiczna",
+      "caffeineFree": "Bezkofeinowa",
+      "premium": "Klasa Premium",
+      "antioxidants": "Bogata w Antyoksydanty"
+    },
+    "seo": {
+      "title": "Organiczna Herbata Gryczana - Premium Bezkofeinowa Herbata Ziołowa",
+      "description": "Odkryj naszą premium organiczną herbatę grycaną. Bezkofeinowa, bogata w antyoksydanty, z naturalnie orzechowym smakiem. Idealna do wellness i relaksu.",
+      "keywords": "herbata gryczana, organiczna herbata, bezkofeinowa, herbata ziołowa, antyoksydanty, rutyna, herbata wellness"
+    }
+  },
+  "nuts": {
+    "title": "Premium Mieszanka Orzechów",
+    "newProduct": "NOWY PRODUKT",
+    "subtitle": "Prażone i Solone, Wysokie Białko",
+    "description": "Starannie wyselekcjonowana kolekcja premium orzechów w tym migdały, orzechy nerkowca, orzechy włoskie i orzechy laskowe. Ekspertowo prażone i lekko solone do perfekcji. Bogate w zdrowe tłuszcze, białko i niezbędne minerały. Idealne do przekąszania, rozrywki lub dodawania do ulubionych przepisów.",
+    "features": {
+      "premium": "Selekcja Premium",
+      "protein": "Wysokie Białko",
+      "healthy": "Zdrowe dla Serca",
+      "natural": "Całkowicie Naturalne"
+    },
+    "seo": {
+      "title": "Premium Mieszanka Orzechów - Prażone i Solone Orzechy Selekcja",
+      "description": "Odkryj naszą premium mieszankę orzechów. Wysokie białko, zdrowe dla serca tłuszcze, ekspertowo prażone i lekko solone. Idealne do zdrowego przekąszania.",
+      "keywords": "mieszanka orzechów, premium orzechy, prażone orzechy, zdrowe przekąski, białko, migdały, nerkowiec, orzechy włoskie"
+    }
+  },
+  "pismaniye": {
+    "title": "Tradycyjne Tureckie Pismaniye",
+    "newProduct": "NOWY PRODUKT",
+    "subtitle": "Ręcznie Skręcana Wata Cukrowa, Autentyczny Przepis",
+    "description": "Doświadcz delikatnej sztuki tradycyjnego tureckiego Pismaniye, wiekowej słodyczy zrobionej z delikatnej mąki i cukru, ręcznie skręcanej w eteryczne, bawełniane nici. Ta autentyczna słodka przysmak rozpływa się natychmiast na języku, oferując wyjątkową teksturę i subtelną słodycz, która była ceniona przez pokolenia w Turcji.",
+    "features": {
+      "traditional": "Tradycyjny Przepis",
+      "handSpun": "Ręcznie Skręcane",
+      "authentic": "Autentycznie Tureckie",
+      "premium": "Jakość Premium"
+    },
+    "seo": {
+      "title": "Tradycyjne Tureckie Pismaniye - Autentyczna Ręcznie Skręcana Wata Cukrowa",
+      "description": "Odkryj autentyczne tureckie Pismaniye, ręcznie skręcaną watę cukrową wykonaną tradycyjnymi metodami. Delikatna, słodka słodycz która rozpływa się na języku.",
+      "keywords": "pismaniye, tureckie słodycze, wata cukrowa, tradycyjne słodkości, turecka słodycz, ręcznie skręcane słodycze"
+    }
+  },
+  "pismaniye": {
+    "title": "Tradycyjna Turecka Pismaniye",
+    "newProduct": "NOWY PRODUKT",
+    "subtitle": "Ręcznie Przendzona Wata Cukrowa, Autentyczna Recepta",
+    "description": "Doświadcz delikatnej sztuki tradycyjnej tureckiej Pismaniye, wielowiekowej słodyczy wykonanej z drobnej mąki i cukru, ręcznie przendzonej w eteryczne, bawelniane nici. Ta autentyczna słodka przysmakiem natychmiast topi się na języku, oferując unikalnna teksturę i subtelna słodycz, która była ceniona przez pokolenia w Turcji.",
+    "features": {
+      "traditional": "Tradycyjna Recepta",
+      "handmade": "Ręcznie Przendzone",
+      "authentic": "Autentyczne Tureckie",
+      "premium": "Premium Jakość"
+    },
+    "seo": {
+      "title": "Tradycyjna Turecka Pismaniye - Autentyczna Ręcznie Przendzona Wata Cukrowa",
+      "description": "Odkryj autenyczną turecką Pismaniye, ręcznie przędzoną watę cukrową wykonaną tradycyjnymi metodami. Delikatny, słodki przysmakiem, który topi się na języku.",
+      "keywords": "pismaniye, tureckie słodycze, wata cukrowa, tradycyjne słodycze, tureckie przysmaki, ręcznie przendzone słodycze"
+    }
+  },
+  "cart": {
+    "addedToCart": "Dodano do koszyka!",
+    "proceedToPayment": "Przejść do płatności",
+    "continueToPayment": "Zakończ zakup",
+    "inStock": "Na stanie - Szybka dostawa",
+    "sizeSelection": "Wybór rozmiaru",
+    "quantity": "Ilość",
+    "totalAmount": "Całkowita kwota",
+    "packageSize": "Rozmiar Opakowania",
+    "premiumPack": "Opakowanie Premium"
+  },
+  "returns": {
+    "title": "Zwroty i Zwroty Środków",
+    "subtitle": "Polityka zwrotów dla produktów spożywczych i zamówień z wyprzedzeniem",
+    "lastUpdated": "Ostatnio zaktualizowane",
+    "seo": {
+      "title": "Polityka Zwrotów - Bezpieczeństwo Żywności i Warunki Zwrotów Minikauppa",
+      "description": "Zrozum politykę zwrotów Minikauppa dla produktów spożywczych, zamówień z wyprzedzeniem i warunków zwrotu pieniędzy. Zawiera wytyczne dotyczące bezpieczeństwa żywności."
+    },
+    "notice": {
+      "title": "Ważne Powiadomienie - System Zamówień z Wyprzedzeniem",
+      "preorder": "Wszystkie zamówienia przez naszą stronę internetową to zamówienia z wyprzedzeniem. Kontaktujemy się z klientami, aby potwierdzić dostępność, ceny i szczegóły dostawy przed przetworzeniem jakichkolwiek płatności lub wysyłek.",
+      "contact": "Ponieważ żadne produkty nie są wysyłane bez wcześniejszego potwierdzenia, większość sytuacji zwrotów można uniknąć dzięki naszemu procesowi konsultacji zamówień z wyprzedzeniem."
+    },
+    "policy": {
+      "title": "Przegląd Polityki Zwrotów",
+      "description": "Ze względu na charakter produktów spożywczych i przepisy zdrowotne, nasza polityka zwrotów jest regulowana przez standardy bezpieczeństwa żywności i przepisy UE. Jesteśmy zobowiązani do satysfakcji klienta, utrzymując najwyższe standardy bezpieczeństwa."
+    },
+    "conditions": {
+      "title": "Warunki Zwrotu",
+      "foodSafety": {
+        "title": "Ograniczenia Bezpieczeństwa Żywności",
+        "description": "Ze względów zdrowotnych i bezpieczeństwa, niektóre produkty spożywcze nie mogą być zwracane po wysłaniu:",
+        "nonReturnable": {
+          "title": "Artykuły nie podlegające zwrotowi",
+          "opened": "Produkty z otwartymi lub uszkodzonymi opakowaniami",
+          "consumed": "Częściowo spożyte produkty",
+          "expired": "Produkty po terminie ważności",
+          "contaminated": "Produkty narażone na zanieczyszczenia lub nieprawidłowo przechowywane"
+        }
+      },
+      "acceptable": {
+        "title": "Akceptowalne Zwroty",
+        "description": "Przyjmujemy zwroty i zapewniamy zwroty pieniędzy w następujących sytuacjach:",
+        "cases": {
+          "title": "Ważne przypadki zwrotów",
+          "damaged": "Produkty uszkodzone podczas wysyłki (z dowodem fotograficznym)",
+          "wrong": "Nieprawidłowe produkty wysłane przez nasz błąd",
+          "defective": "Wadliwe lub zepsute produkty po przybyciu",
+          "expired": "Produkty, które przybyły już przeterminowane"
+        }
+      }
+    },
+    "process": {
+      "title": "Proces Zwrotu",
+      "step1": {
+        "title": "Skontaktuj Się z Nami Najpierw",
+        "description": "Wyślij e-mail lub zadzwoń w ciągu 48 godzin od dostawy"
+      },
+      "step2": {
+        "title": "Podaj Szczegóły",
+        "description": "Dołącz zdjęcia, informacje o zamówieniu i opis problemu"
+      },
+      "step3": {
+        "title": "Czekaj na Instrukcje",
+        "description": "Podamy konkretne instrukcje zwrotu i szczegóły zwrotu pieniędzy"
+      }
+    },
+    "information": {
+      "title": "Wymagane Informacje o Zwrocie",
+      "description": "Kontaktując się z nami w sprawie zwrotu, podaj następujące informacje, aby przyspieszyć proces:",
+      "required": {
+        "title": "Wymagane Szczegóły",
+        "orderNumber": "Numer zamówienia lub odniesienie",
+        "orderDate": "Data zamówienia i dostawy",
+        "products": "Konkretne produkty, których dotyczy problem",
+        "reason": "Szczegółowy powód zwrotu",
+        "photos": "Wyraźne zdjęcia produktów i opakowań",
+        "contact": "Preferowana metoda kontaktu dla rozwiązania"
+      }
+    },
+    "timeframes": {
+      "title": "Ramy Czasowe Zwrotów",
+      "reporting": {
+        "title": "Zgłaszanie Problemów",
+        "description": "Wszystkie problemy muszą być zgłoszone w ciągu 48 godzin od dostawy. To zapewnia, że możemy szybko rozwiązać problemy i utrzymać standardy jakości produktów.",
+        "note": "Krytyczne",
+        "noteContent": "Bezpieczeństwo żywności wymaga szybkiego zgłaszania wszelkich problemów z jakością."
+      },
+      "processing": {
+        "title": "Przetwarzanie Zwrotów",
+        "description": "Po otrzymaniu prośby o zwrot z wymaganymi informacjami, dążymy do rozwiązania problemu w ciągu 2-3 dni roboczych.",
+        "note": "Szybkie Rozwiązanie",
+        "noteContent": "Większość problemów jest rozwiązywana w ciągu 24 godzin w godzinach pracy."
+      }
+    },
+    "refunds": {
+      "title": "Polityka Zwrotu Pieniędzy",
+      "description": "Zwroty pieniędzy są przetwarzane zgodnie z użytą metodą płatności i charakterem zwrotu:",
+      "eligible": {
+        "title": "Zwrot Pieniędzy Obejmuje",
+        "productCost": "Pełny koszt produktu",
+        "originalShipping": "Pierwotne koszty wysyłki (jeśli to nasz błąd)",
+        "taxes": "Wszystkie obowiązujące podatki i opłaty"
+      },
+      "notEligible": {
+        "title": "Nie Podlega Zwrotowi",
+        "returnShipping": "Koszty wysyłki zwrotnej (chyba że to nasz błąd)",
+        "processing": "Opłaty za przetwarzanie płatności",
+        "convenience": "Zwroty dla wygody lub zmiany zdania"
+      },
+      "processing": {
+        "title": "Czas Przetwarzania",
+        "description": "3-5 dni roboczych po zatwierdzeniu. Zwroty pieniędzy pojawiają się jako kredyt na pierwotnej metodzie płatności."
+      }
+    },
+    "shipping": {
+      "title": "Wysyłka Zwrotna",
+      "description": "Koszty wysyłki zwrotnej i odpowiedzialność zależą od przyczyny zwrotu:",
+      "responsibilities": {
+        "title": "Odpowiedzialność za Wysyłkę",
+        "company": {
+          "title": "Płacimy za Wysyłkę Gdy",
+          "defective": "Produkty są wadliwe lub zepsute",
+          "wrong": "Wysłano nieprawidłowe artykuły",
+          "damaged": "Uszkodzenie nastąpiło podczas wysyłki"
+        },
+        "customer": {
+          "title": "Klient Płaci Gdy",
+          "change": "Zmiana zdania (rzadko dla produktów spożywczych)",
+          "satisfaction": "Osobiste preferencje smakowe",
+          "convenience": "Zwroty dla wygody (jeśli dozwolone)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Informacje Kontaktowe do Zwrotów",
+      "returns": {
+        "title": "Dział Zwrotów",
+        "hours": "Dostępny Pon-Pt, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Potrzebujesz Pomocy?",
+        "description": "Nasz zespół obsługi klienta jest tutaj, aby pomóc szybko i sprawiedliwie rozwiązać wszelkie problemy.",
+        "email": "E-mail Zwroty",
+        "call": "Zadzwoń Teraz"
+      }
+    },
+    "finalNote": {
+      "title": "Satysfakcja Klienta",
+      "content": "Chociaż przepisy dotyczące bezpieczeństwa żywności ograniczają naszą zdolność do przyjmowania pewnych zwrotów, jesteśmy zobowiązani do satysfakcji klienta. Większość problemów można rozwiązać dzięki naszemu procesowi konsultacji zamówień z wyprzedzeniem. Stoimy za jakością naszych produktów i będziemy współpracować z Tobą, aby znaleźć uczciwe rozwiązanie."
+    }
+  }
+}

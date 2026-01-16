@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Homepage - Default (Finnish) -->
+  <url>
+    <loc>https://minikauppa.fi/</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://minikauppa.fi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://minikauppa.fi/en" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://minikauppa.fi/sv" />
+    <xhtml:link rel="alternate" hreflang="no" href="https://minikauppa.fi/no" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://minikauppa.fi/da" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://minikauppa.fi/et" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minikauppa.fi/" />
+  </url>
+
+  <!-- Product Page - Buckwheat Tea -->
+  <url>
+    <loc>https://minikauppa.fi/buckwheat</loc>
+    <lastmod>2026-01-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://minikauppa.fi/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://minikauppa.fi/en/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://minikauppa.fi/sv/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="no" href="https://minikauppa.fi/no/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://minikauppa.fi/da/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://minikauppa.fi/et/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minikauppa.fi/buckwheat" />
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/fi/buckwheat</loc>
+    <lastmod>2026-01-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://minikauppa.fi/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://minikauppa.fi/en/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://minikauppa.fi/sv/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="no" href="https://minikauppa.fi/no/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://minikauppa.fi/da/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://minikauppa.fi/et/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minikauppa.fi/buckwheat" />
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/en/buckwheat</loc>
+    <lastmod>2026-01-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://minikauppa.fi/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://minikauppa.fi/en/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://minikauppa.fi/sv/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="no" href="https://minikauppa.fi/no/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://minikauppa.fi/da/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://minikauppa.fi/et/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minikauppa.fi/buckwheat" />
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/sv/buckwheat</loc>
+    <lastmod>2026-01-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://minikauppa.fi/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://minikauppa.fi/en/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://minikauppa.fi/sv/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="no" href="https://minikauppa.fi/no/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://minikauppa.fi/da/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://minikauppa.fi/et/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minikauppa.fi/buckwheat" />
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/no/buckwheat</loc>
+    <lastmod>2026-01-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://minikauppa.fi/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://minikauppa.fi/en/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://minikauppa.fi/sv/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="no" href="https://minikauppa.fi/no/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://minikauppa.fi/da/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://minikauppa.fi/et/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minikauppa.fi/buckwheat" />
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/da/buckwheat</loc>
+    <lastmod>2026-01-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://minikauppa.fi/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://minikauppa.fi/en/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://minikauppa.fi/sv/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="no" href="https://minikauppa.fi/no/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://minikauppa.fi/da/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://minikauppa.fi/et/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minikauppa.fi/buckwheat" />
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/et/buckwheat</loc>
+    <lastmod>2026-01-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://minikauppa.fi/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://minikauppa.fi/en/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="sv" href="https://minikauppa.fi/sv/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="no" href="https://minikauppa.fi/no/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="da" href="https://minikauppa.fi/da/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="et" href="https://minikauppa.fi/et/buckwheat" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://minikauppa.fi/buckwheat" />
+  </url>
+
+  <!-- About Page -->
+  <url>
+    <loc>https://minikauppa.fi/about</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/fi/about</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/en/about</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/sv/about</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/no/about</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/da/about</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/et/about</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Contact Page -->
+  <url>
+    <loc>https://minikauppa.fi/contact</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/fi/contact</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/en/contact</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/sv/contact</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/no/contact</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/da/contact</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://minikauppa.fi/et/contact</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://minikauppa.fi/privacy</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Terms of Service -->
+  <url>
+    <loc>https://minikauppa.fi/terms</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Cookie Policy -->
+  <url>
+    <loc>https://minikauppa.fi/cookies</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Returns Policy -->
+  <url>
+    <loc>https://minikauppa.fi/returns</loc>
+    <lastmod>2026-01-04</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

@@ -1,0 +1,1272 @@
+{
+  "footer": {
+    "ourProducts": "Meie Tooted",
+    "description": "Kvaliteettooted kogu maailmast. Käsitsi valitud kvaliteetsed koostisosad teie tervise ja heaolu jaoks.",
+    "address": "Helsingi, Soome",
+    "hours": "E-R: 9:00-17:00",
+    "quickLinks": "Kiirlingid",
+    "contact": "Võta Meiega Ühendust",
+    "about": "Meist",
+    "faq": "Korduma Kippuvad Küsimused",
+    "shipping": "Tarneinfo",
+    "returns": "Tagastused",
+    "orderInfo": "Tellimuse Info",
+    "maxQuantity": "Tellimuse Piirangud",
+    "maxQuantityText": "Maksimaalselt 99 toodet ühe tellimuse kohta",
+    "bulkOrders": "Hulgiostud",
+    "bulkOrdersText": "100+ toote puhul võtke meiega ühendust erihinnade saamiseks",
+    "preOrders": "Eeltellimused",
+    "preOrdersText": "Kõik tellimused on eeltellimused, võtame teiega ühendust",
+    "rights": "Kõik õigused kaitstud.",
+    "privacy": "Privaatsuspoliitika",
+    "terms": "Kasutustingimused",
+    "cookies": "Küpsiste Poliitika"
+  },
+  "about": {
+    "title": "Minikauppast",
+    "subtitle": "Kvaliteettooted kogu maailmast",
+    "seo": {
+      "title": "Minikauppast - Kvaliteetsed Mahetooted & Tervisetoit",
+      "description": "Tutvu Minikauppa missiooniga tuua teieni kvaliteettooteid kogu maailmast. Kvaliteet, heaolu ja autentsed maitsed.",
+      "keywords": "minikauppast, mahetooted, kvaliteettoit, heaolu, kvaliteetsed koostisosad"
+    },
+    "story": {
+      "title": "Meie Lugu",
+      "content": "Minikauppa asutati lihtsa missiooniga: tuua teile hoolikalt valitud kvaliteettooteid kogu maailmast. Me usume, et suurepärased koostisosad ja läbimõeldud hankimine loovad kõige autentsemad igapäevakogemused. Alates loomulikult kofeiinivabast tatari tatra teest sooja maitsega, iga toode meie kollektsioonis on valitud erakordse kvaliteedi ja ehtsa maitse pärast."
+    },
+    "values": {
+      "title": "Meie Väärtused",
+      "quality": {
+        "title": "Kvaliteet",
+        "content": "Me valime ainult parimaid koostisosi ja tooteid, töötades otse usaldusväärsete tarnijatega, kes jagavad meie pühendumust tipptasemele."
+      },
+      "authenticity": {
+        "title": "Autentsed Traditsioonid",
+        "content": "Me austame traditsioonilisi meetodeid ja retsepte, säilitades autentseid maitseid ja tehnikaid, mis on edasi antud põlvest põlve."
+      },
+      "sustainability": {
+        "title": "Jätkusuutlik Hankimine",
+        "content": "Me eelistame keskkonnasäästlikku hankimist ja toetame tootjaid, kes hoolivad planeedist ja oma kogukondadest."
+      },
+      "wellness": {
+        "title": "Tervis & Heaolu",
+        "content": "Iga toode, mida pakume, on valitud teie tervise ja heaolu silmas pidades, pakkudes loomulikku, tervislikku toitumist."
+      },
+      "global": {
+        "title": "Globaalne Hankimine",
+        "content": "Me hangime autentseid tooteid nende päritolumaadest, töötades otse traditsiooniliste tootjatega üle kogu maailma."
+      },
+      "personal": {
+        "title": "Isiklik Teenindus",
+        "content": "Me pakume isikupärastatud klienditeenindust ja loome kestvaid suhteid oma klientidega üle kogu maailma."
+      },
+      "care": {
+        "title": "Hool & Tähelepanu",
+        "content": "Iga tellimus saab meie täieliku tähelepanu, valikust kohaletoimetamiseni, tagamaks teie täieliku rahulolu."
+      }
+    },
+    "products": {
+      "title": "Meie Tooted",
+      "organic": {
+        "title": "Mahe Tatratee",
+        "description": "Kvaliteetne kofeiinivaba taimetee Ida-Euroopa mäestikest, rikas antioksüdantide ja tervislike omaduste poolest."
+      },
+      "nuts": {
+        "title": "Kvaliteetsed Pähklid",
+        "description": "Asjatundlikult röstitud valik mandleid, cashew-pähkleid, kreeka pähkleid ja sarapuupähkleid, ideaalne tervislikuks näksimiseks."
+      },
+      "sweets": {
+        "title": "Traditsiooniline Türgi Pismaniye",
+        "description": "Autentne käsitsi spinnitud suhkruvati-maiustus, valmistatud traditsiooniliste meetoditega, delikaatne Türgi delikatess."
+      }
+    },
+    "mission": {
+      "title": "Meie Missioon",
+      "content": "Muuta kvaliteetsed, autentsed ja tervislikud tooted kättesaadavaks kõigile, toetades samal ajal traditsioonilisi tootjaid ja jätkusuutlikke praktikaid üle kogu maailma."
+    },
+    "team": {
+      "title": "Meie Meeskond",
+      "content": "Oleme kirglik meeskond toidu entusiaste, heaolu eestkõnelejaid ja kvaliteediekspertide, kes on pühendunud teile parimate toodete toomisele kogu maailmast. Meie meeskond testib ja kiidab isiklikult heaks iga toote, mida pakume."
+    }
+  },
+  "contact": {
+    "title": "Võta Meiega Ühendust",
+    "subtitle": "Võtke meiega ühendust hulgiostude, eripäringute või küsimuste korral",
+    "seo": {
+      "title": "Võta Meiega Ühendust - Minikauppa Hulgiostud & Eripäringud",
+      "description": "Võtke Minikauppaga ühendust hulgiostude üle 99 toote, tootepäringute ja eeltellimuste info saamiseks. Kiire vastus garanteeritud."
+    },
+    "email": {
+      "title": "Kirjuta Meile",
+      "description": "Vastame 24 tunni jooksul"
+    },
+    "phone": {
+      "title": "Helista Meile",
+      "description": "E-R, 9:00-17:00 EET"
+    },
+    "address": {
+      "title": "Külasta Meid",
+      "street": "Niittyläntie 3",
+      "city": "00620 Helsingi, Soome"
+    },
+    "hours": {
+      "title": "Lahtiolekuajad",
+      "weekdays": "E-R: 11:00-17:00",
+      "weekend": "L-P: Suletud"
+    },
+    "bulk": {
+      "title": "Hulgiostud",
+      "description": "Erihinnad ja tingimused suurte tellimuste jaoks:",
+      "minimum": "Miinimum 100+ toodet",
+      "discount": "Mahuallahindlused saadaval",
+      "shipping": "Tasuta transport hulgiostudel"
+    },
+    "form": {
+      "title": "Saada Meile Sõnum",
+      "success": "Sõnum Saadetud!",
+      "successMessage": "Võtame teiega peagi ühendust.",
+      "orderType": "Tellimuse Tüüp",
+      "bulkOrder": "Hulgitellimus (100+ toodet)",
+      "bulkOrderDesc": "Erihinnad suurte koguste jaoks",
+      "preOrder": "Eeltellimuse Info",
+      "preOrderDesc": "Saate teate, kui tooted on saadaval",
+      "name": "Täisnimi",
+      "namePlaceholder": "Sisestage oma täisnimi",
+      "email": "E-posti Aadress",
+      "emailPlaceholder": "teie@email.com",
+      "subject": "Teema",
+      "subjectPlaceholder": "Kuidas saame teid aidata?",
+      "message": "Sõnum",
+      "messagePlaceholder": "Rääkige meile oma vajadustest, kogusest või küsimustest...",
+      "submit": "Saada Sõnum"
+    }
+  },
+  "faq": {
+    "title": "Korduma Kippuvad Küsimused",
+    "subtitle": "Leidke vastused levinud küsimustele meie toodete, tellimuste ja teenuste kohta",
+    "seo": {
+      "title": "KKK - Minikauppa Korduma Kippuvad Küsimused & Klienditugi",
+      "description": "Saage vastused korduma kippuvatele küsimustele Minikauppa toodete, tellimuste, tarne ja klienditoe kohta."
+    },
+    "categories": {
+      "orders": {
+        "title": "Tellimused & Eeltellimused",
+        "questions": {
+          "preorder": {
+            "question": "Kuidas eeltellimused toimivad?",
+            "answer": "Kõik meie tellimused on eeltellimused. Pärast tellimuse esitamist võtame teiega ühendust 24 tunni jooksul, et kinnitada saadavust, korraldada makse ja anda tarneinfo."
+          },
+          "quantity": {
+            "question": "Millised on koguse piirangud?",
+            "answer": "Tavalistele tellimustele saate tellida kuni 99 toodet. Koguste puhul 100 või rohkem, võtke meiega ühendust hulgihinnade ja erilahenduste saamiseks."
+          },
+          "cancel": {
+            "question": "Kas saan oma eeltellimuse tühistada?",
+            "answer": "Jah, saate oma eeltellimuse tühistada igal ajal enne tellimuse kinnitamist ja makse korraldamist. Võtke meiega ühendust esimesel võimalusel."
+          },
+          "confirmation": {
+            "question": "Millal saan tellimuse kinnituse?",
+            "answer": "Saate e-kirjaga kinnituse kohe pärast tellimuse esitamist. Seejärel võtame teiega ühendust 24 tunni jooksul, et kinnitada toote saadavust ja korraldada järgmised sammud."
+          }
+        }
+      },
+      "shipping": {
+        "title": "Tarne & Kohaletoimetamine",
+        "questions": {
+          "countries": {
+            "question": "Millistesse riikidesse te tarnite?",
+            "answer": "Me tarnime peamiselt Euroopa Liidu riikidesse ja Soome naaberriikidesse. Konkreetse riigi saadavuse kohta võtke meiega ühendust oma asukohaga."
+          },
+          "delivery": {
+            "question": "Kui kaua kohaletoimetamine võtab?",
+            "answer": "Kohaletoimetamine võtab tavaliselt 3-7 tööpäeva Soomes ja 5-14 tööpäeva teistesse EL-i riikidesse, sõltuvalt sihtkohast ja tarnemeetodist."
+          },
+          "tracking": {
+            "question": "Kas saan oma tellimust jälgida?",
+            "answer": "Jah, kui teie tellimus on saadetud, anname teile jälgimisnumbri, et saaksite oma paki teekonda jälgida."
+          },
+          "damage": {
+            "question": "Mis siis, kui mu tellimus saabub kahjustatuna?",
+            "answer": "Kui teie tellimus saabub kahjustatuna, võtke meiega kohe ühendust koos kahjustuse fotodega. Korraldame asenduse või täieliku tagasimakse võimalikult kiiresti."
+          }
+        }
+      },
+      "products": {
+        "title": "Tooted & Kvaliteet",
+        "questions": {
+          "organic": {
+            "question": "Kas teie tooted on tõesti mahe?",
+            "answer": "Jah, meie mahetooted on sertifitseeritud ja vastavad rangetele EL-i mahestandarditele. Töötame otse sertifitseeritud tootjatega ja säilitame täieliku jälgitavuse."
+          },
+          "freshness": {
+            "question": "Kuidas te tagate toodete värskuse?",
+            "answer": "Me hangime tooteid otse tootjatelt ja säilitame õigeid hoiustamistingimusi. Enamik tooteid pakitakse vahetult enne saatmist, et tagada maksimaalne värskus."
+          },
+          "pismaniye": {
+            "question": "Mis on pismaniye ja kuidas seda valmistatakse?",
+            "answer": "Pismaniye on traditsiooniline Türgi maiustus, mis valmistatakse suhkru ja jahu käsitsi ketramisega puuvillalaadseks niidiks. Meie pismaniye valmistatakse sajanditepikkuste tehnikatega meistermeistrite poolt Türgis."
+          },
+          "allergies": {
+            "question": "Kas teil on allergeeni info?",
+            "answer": "Jah, kõik meie tooted sisaldavad üksikasjalikke koostisosade nimekirju ja allergeeni infot. Kui teil on spetsiifilisi allergiaid, võtke meiega ühendust enne tellimist."
+          }
+        }
+      },
+      "payment": {
+        "title": "Makse & Hinnad",
+        "questions": {
+          "when": {
+            "question": "Millal ma maksan oma tellimuse eest?",
+            "answer": "Makse korraldatakse pärast tellimuse kinnitamist. Võtame teiega ühendust maksejuhiste ja saadaolevate meetoditega vastavalt teie asukohale."
+          },
+          "methods": {
+            "question": "Milliseid maksemeetodeid te aktsepteerite?",
+            "answer": "Me aktsepteerime pangaülekandeid, krediitkaarte ja PayPali. Saadaolevad meetodid võivad riigiti erineda. Anname konkreetsed valikud tellimuse kinnitamisel."
+          },
+          "returns": {
+            "question": "Milline on teie tagastuspoliitika?",
+            "answer": "Me pakume 14-päevast tagastusõigust avamata toodetele originaalpakendis. Toiduohutuse kaalutlustel ei saa avatud tooteid tagastada, välja arvatud juhul, kui need on defektsed."
+          },
+          "refunds": {
+            "question": "Kui kaua tagasimaksed kestavad?",
+            "answer": "Tagasimaksed töödeldakse 3-5 tööpäeva jooksul pärast tagastatud toodete kättesaamist. Aeg teie kontole ilmumiseks sõltub teie maksemeetodist ja pangast."
+          }
+        }
+      },
+      "support": {
+        "title": "Klienditugi",
+        "questions": {
+          "contact": {
+            "question": "Kuidas saan klienditugi poole pöörduda?",
+            "answer": "Võite meid saavutada e-postiga aadressil info@minikauppa.com või telefonil +358 40 123 4567 tööajal (E-R, 9:00-17:00 EET). Vastame e-kirjadele 24 tunni jooksul."
+          },
+          "bulk": {
+            "question": "Kas te pakute mahuallahindlusi?",
+            "answer": "Jah, me pakume erihindu tellimustele 100+ toodet. Võtke meiega ühendust oma nõuetega kohandatud pakkumise saamiseks, mis sisaldab mahuallahindlusi ja tarnekulude korraldamist."
+          },
+          "sourcing": {
+            "question": "Kas te saate hankida konkreetseid tooteid?",
+            "answer": "Otsime alati võimalusi oma tootevaliku laiendamiseks. Kui otsite konkreetseid mahe- või eritooteid, võtke meiega ühendust ja uurime hankimise võimalusi."
+          },
+          "languages": {
+            "question": "Millistes keeltes saate tuge pakkuda?",
+            "answer": "Me pakume kliendituge inglise, soome, saksa, prantsuse ja mitmes teises Euroopa keeles. Andke meile teada oma eelistatud keel, kui meiega ühendust võtate."
+          }
+        }
+      }
+    },
+    "stillQuestions": {
+      "title": "Kas teil on veel küsimusi?",
+      "description": "Kui te ei leia otsitavat, ärge kõhelge meiega otse ühendust võtta:",
+      "phone": "+358 40 123 4567",
+      "email": "info@minikauppa.com",
+      "hours": "Esmaspäev-Reede, 9:00-17:00 EET"
+    }
+  },
+  "privacy": {
+    "title": "Privaatsuspoliitika",
+    "subtitle": "Kuidas me kogume, kasutame ja kaitseme teie isikuandmeid",
+    "lastUpdated": "Viimati uuendatud",
+    "seo": {
+      "title": "Privaatsuspoliitika - Minikauppa Andmekaitse & GDPR Vastavus",
+      "description": "Uurige, kuidas Minikauppa kaitseb teie privaatsust. GDPR-iga ühilduv privaatsuspoliitika, mis hõlmab andmete kogumist, kasutamist ja teie õigusi."
+    },
+    "introduction": {
+      "title": "Sissejuhatus",
+      "content": "Minikauppa ('meie', 'meie', 'meid') on pühendunud teie privaatsuse kaitsmisele ja austamisele. See privaatsuspoliitika selgitab, kuidas me kogume, kasutame ja kaitseme teie isikuandmeid, kui külastate meie veebisaiti või kasutate meie teenuseid. Me asume Soomes ja järgime isikuandmete kaitse üldmäärust (GDPR) ja Soome andmekaitseseadusi."
+    },
+    "collection": {
+      "title": "Teave, Mida Me Kogume",
+      "personal": {
+        "title": "Isikuandmed",
+        "name": "Täisnimi ja kontaktandmed",
+        "email": "E-posti aadress suhtluseks ja tellimusteks",
+        "phone": "Telefoninumber tellimuse uuendusteks ja klienditeeninduseks",
+        "address": "Tarneaadress saatmise eesmärgil"
+      },
+      "order": {
+        "title": "Tellimuse Andmed",
+        "products": "Tellitud tooted ja kogused",
+        "quantity": "Tellimuse eelistused ja eripäringud",
+        "shipping": "Tarne- ja kohaletoimetamise andmed",
+        "communication": "Suhtlusajalugu ja klienditeeninduse interaktsioonid"
+      }
+    },
+    "usage": {
+      "title": "Kuidas Me Kasutame Teie Andmeid",
+      "processOrders": "Töötleme ja täidame teie eeltellimusi ja oste",
+      "communication": "Suhtleme teiega teie tellimuste kohta ja pakume kliendituge",
+      "shipping": "Korraldame teie toodete saatmist ja kohaletoimetamist",
+      "customerService": "Pakume klienditeenindust ja lahendame probleeme",
+      "improvements": "Parandame oma teenuseid ja veebisaidi funktsionaalsust"
+    },
+    "protection": {
+      "title": "Andmekaitse & Turvalisus",
+      "content": "Rakendame asjakohaseid tehnilisi ja organisatsioonilisi meetmeid teie isikuandmete turvalisuse tagamiseks. Teie andmeid hoitakse turvaliselt ja juurdepääs on piiratud ainult volitatud töötajatele.",
+      "measures": "Turvameetmed hõlmavad",
+      "ssl": "SSL krüpteering kogu andmeedastuse jaoks",
+      "secure": "Turvalised serverid ja andmebaasid regulaarsete varukoopiatega",
+      "limited": "Piiratud juurdepääsukontrollid ja töötajate koolitus",
+      "regular": "Regulaarsed turvaauditid ja uuendused"
+    },
+    "sharing": {
+      "title": "Kolmandatele Osapooltele Jagamine",
+      "content": "Me ei müü, vaheta ega edasta teie isikuandmeid kolmandatele osapooltele, välja arvatud allpool kirjeldatud juhtudel. Me võime jagada teie andmeid usaldusväärsete teenusepakkujatega, kes abistavad meid meie äritegevuses.",
+      "partners": "Teenusepartnerid hõlmavad",
+      "partnersList": "Tarneteenused, makseprotsessorid ja e-posti teenusepakkujad"
+    },
+    "rights": {
+      "title": "Teie Õigused (GDPR)",
+      "access": {
+        "title": "Juurdepääsuõigus",
+        "content": "Taotlege koopiat oma isikuandmetest, mida meil on"
+      },
+      "correction": {
+        "title": "Parandusõigus",
+        "content": "Taotlege ebatäpsete isikuandmete parandamist"
+      },
+      "deletion": {
+        "title": "Kustutamisõigus",
+        "content": "Taotlege oma isikuandmete kustutamist"
+      },
+      "objection": {
+        "title": "Vastuväiteõigus",
+        "content": "Esitage vastuväide oma isikuandmete töötlemisele"
+      }
+    },
+    "contact": {
+      "title": "Võtke Meiega Ühendust Privaatsuse Osas",
+      "dataController": "Vastutav Töötleja",
+      "questions": "Privaatsusküsimused?",
+      "questionsContent": "Kui teil on küsimusi selle privaatsuspoliitika või meie isikuandmete käitlemise kohta, ärge kõhelge meiega ühendust võtta.",
+      "contactUs": "Võta Meiega Ühendust"
+    }
+  },
+  "terms": {
+    "title": "Kasutustingimused",
+    "subtitle": "Meie teenuste kasutamise juriidilised tingimused",
+    "lastUpdated": "Viimati uuendatud",
+    "seo": {
+      "title": "Kasutustingimused - Minikauppa Juriidilised Tingimused",
+      "description": "Lugege Minikauppa kasutustingimusi, mis hõlmavad eeltellimusi, tarnet, maksetingimusi ja kliendi kohustusi."
+    },
+    "acceptance": {
+      "title": "Tingimuste Aktsepteerimine",
+      "content": "Minikauppa veebisaidile ja teenustele juurdepääsu saamisel ja nende kasutamisel nõustute ja kohustute järgima selle lepingu tingimusi. Kui te ei nõustu selle lepingu tingimustega, ei ole teil lubatud seda veebisaiti ja meie teenuseid kasutada."
+    },
+    "company": {
+      "title": "Ettevõtte Andmed",
+      "name": "Ettevõtte Nimi",
+      "address": "Registreeritud Aadress",
+      "businessId": "Registrikood",
+      "vatNumber": "KMKR Number",
+      "email": "E-post",
+      "phone": "Telefon"
+    },
+    "products": {
+      "title": "Tooted ja Teenused",
+      "description": "Me spetsialiseerume kvaliteetsetele mahe- ja eritoidutoodetele kogu maailmast. Kõik tooted on hoolikalt valitud kvaliteedi ja autentsuse järgi.",
+      "organic": {
+        "title": "Maheteed",
+        "description": "Kvaliteetsed kofeiinivabad taimeteed"
+      },
+      "nuts": {
+        "title": "Kvaliteetsed Pähklid",
+        "description": "Kõrgekvaliteedilised segapähklid ja tervislikud suupisted"
+      },
+      "sweets": {
+        "title": "Traditsioonilised Maiustused",
+        "description": "Autentsed Türgi ja Euroopa kondiitritooted"
+      }
+    },
+    "preorders": {
+      "title": "Eeltellimuse Süsteem",
+      "important": "Oluline: Kõik tellimused on eeltellimused",
+      "process": "Võtame klientidega ühendust pärast eeltellimuse taotluste saamist",
+      "contact": "Saadavus ja hinnad kinnitatakse e-posti või telefoni teel",
+      "availability": "Tooted ei pruugi alati kohe saadaval olla",
+      "pricing": "Lõplikud hinnad võivad varieeruda vastavalt hetke turutingimustele",
+      "cancellation": "Eeltellimusi saab tühistada enne lõplikku kinnitust"
+    },
+    "pricing": {
+      "title": "Hinnad ja Makse",
+      "structure": {
+        "title": "Hinnastruktuur",
+        "euro": "Kõik hinnad on eurodes (€) koos käibemaksuga, kus see kehtib",
+        "vat": "Käibemaksumäärad varieeruvad sihtriigi järgi EL-is",
+        "shipping": "Tarnekulud arvutatakse eraldi vastavalt sihtkohale",
+        "changes": "Hinnad võivad muutuda etteteatamata"
+      },
+      "methods": {
+        "title": "Maksemeetodid",
+        "description": "Turvaline maksetöötlus usaldusväärsete finantspartnerite kaudu. Makse võetakse ainult pärast tellimuse kinnitamist."
+      }
+    },
+    "shipping": {
+      "title": "Tarne ja Kohaletoimetamine",
+      "coverage": {
+        "title": "Tarne Leviala",
+        "description": "Me tarnime kogu Euroopas Posti (Soome Post) kaudu erinevate hindadega vastavalt sihtkohale:"
+      },
+      "zones": {
+        "baltic": "Balti riigid (Eesti, Läti, Leedu)",
+        "balticPrice": "Alates €9,90 (1-2 tööpäeva)",
+        "europe": "Euroopa Liit",
+        "europePrice": "Alates €19,90 (3-7 tööpäeva)"
+      },
+      "responsibility": {
+        "title": "Tarne Vastutus",
+        "packaging": "Tagame turvalise pakendamise kõigile saadetistele",
+        "carrier": "Kohaletoimetamist teostab Posti ja nende partnervõrgustik",
+        "tracking": "Jälgimisteave antakse kõigile saadetistele",
+        "damage": "Teatage tarnekahjustustest 48 tunni jooksul pärast kohaletoimetamist"
+      }
+    },
+    "limits": {
+      "title": "Tellimuse Piirangud ja Kitsendused",
+      "quantity": {
+        "title": "Koguse Piirangud",
+        "description": "Maksimaalselt 99 toodet ühe tellimuse kohta meie veebisaidi kaudu"
+      },
+      "bulk": {
+        "title": "Hulgiostud",
+        "description": "Tellimused üle 99 toote nõuavad erikäsitlust - võtke meiega otse ühendust"
+      },
+      "availability": {
+        "title": "Toote Saadavus",
+        "description": "Tooted sõltuvad saadavusest ja hooajalistest variatsioonidest"
+      }
+    },
+    "customer": {
+      "title": "Kliendi Kohustused",
+      "accurate": "Esitage täpsed kontakt- ja tarneandmed",
+      "communication": "Vastake kiiresti tellimuse kinnitustele ja suhtlusele",
+      "inspection": "Kontrollige tooteid kohaletoimetamisel ja teatage probleemidest kiiresti",
+      "compliance": "Järgige kohalikke impordieeskirju ja tollinõudeid",
+      "respectful": "Säilitage lugupidav suhtlus meie meeskonnaga"
+    },
+    "liability": {
+      "title": "Vastutuse Piiramine",
+      "general": "Meie vastutus on piiratud Soome seadusega lubatud maksimumini. Püüdleme suurepärase teeninduse poole, kuid ei saa garanteerida katkematut kättesaadavust.",
+      "limitations": {
+        "title": "Konkreetsed Piirangud",
+        "indirect": "Me ei vastuta kaudsete, juhuslike ega järgnevate kahjude eest",
+        "delays": "Tarneviivitused väljaspool meie kontrolli (ilm, toll, vedaja probleemid)",
+        "thirdParty": "Kolmandate osapoolte teenusepakkujate tegevused või tegevusetused",
+        "maximum": "Koguvastutus piirdub tellimuse väärtusega"
+      }
+    },
+    "changes": {
+      "title": "Tingimuste Muudatused",
+      "content": "Me jätame endale õiguse neid tingimusi igal ajal muuta. Muudatused avaldatakse sellel lehel koos uuendatud redaktsiooni kuupäevaga. Meie teenuste jätkuv kasutamine tähendab muudetud tingimuste aktsepteerimist."
+    },
+    "law": {
+      "title": "Kohaldatav Õigus",
+      "content": "Need tingimused alluvad Soome seadustele ja vaidlused lahendatakse Soome kohtutes. Püüame lahendada kõik probleemid sõbralikult otsese suhtluse kaudu.",
+      "jurisdiction": "Jurisdiktsioon",
+      "courts": "Helsingi Ringkonnakohus, Soome",
+      "disputes": "Vaidluste Lahendamine",
+      "resolution": "Eelistatakse otsest läbirääkimist, millele järgneb vajadusel lepitamine"
+    },
+    "contact": {
+      "title": "Kontaktandmed",
+      "content": "Kui teil on küsimusi nende kasutustingimuste kohta, võtke meiega ühendust alloleva teabe kaudu:",
+      "email": "Kirjuta Meile",
+      "phone": "Helista Meile"
+    }
+  },
+  "cookies": {
+    "title": "Küpsiste Poliitika",
+    "subtitle": "Kuidas me kasutame küpsiseid teie sirvimiskogemuse parandamiseks",
+    "lastUpdated": "Viimati uuendatud",
+    "seo": {
+      "title": "Küpsiste Poliitika - Minikauppa Veebisaidi Küpsised & Jälgimine",
+      "description": "Uurige, kuidas Minikauppa kasutab küpsiseid teie veebisaidi kogemuse parandamiseks. Hallake oma küpsiste eelistusi ja privaatsusseadeid."
+    },
+    "what": {
+      "title": "Mis On Küpsised?",
+      "content": "Küpsised on väikesed tekstifailid, mis salvestatakse teie seadmesse, kui külastate meie veebisaiti. Need aitavad meil pakkuda teile paremat sirvimiskogemust, meeles pidades teie eelistusi ja võimaldades veebisaidi funktsionaalsust. Küpsised ei sisalda teavet, mis teid isiklikult tuvastab."
+    },
+    "usage": {
+      "title": "Kuidas Me Kasutame Küpsiseid",
+      "description": "Me kasutame küpsiseid teie kogemuse parandamiseks meie veebisaidil, teie eelistuste meeldejätmiseks ja asjakohase teabe pakkumiseks.",
+      "note": "Oluline",
+      "noteContent": "Praegu töötame minimaalsete küpsistega. Enamik funktsioone on kliendipoolsed ilma jälgimiseta."
+    },
+    "types": {
+      "title": "Küpsiste Tüübid, Mida Me Kasutame",
+      "essential": {
+        "title": "Olulised Küpsised",
+        "status": "Alati Aktiivsed",
+        "description": "Need küpsised on vajalikud veebisaidi korrektseks toimimiseks. Neid ei saa keelata, kuna need on olulised põhilise veebisaidi funktsionaalsuse jaoks.",
+        "examples": {
+          "title": "Näited hõlmavad",
+          "language": "Keele eelistus (salvestatud lokaalselt)",
+          "session": "Seansi haldamine vormide jaoks",
+          "cart": "Ostukorvi funktsionaalsus (kohalik salvestusruum)",
+          "security": "Põhiline turvalisus ja pettuse ennetamine"
+        }
+      },
+      "functional": {
+        "title": "Funktsionaalsed Küpsised",
+        "status": "Praegu Keelatud",
+        "description": "Need küpsised parandavad funktsionaalsust ja isikupärastamist. Need võivad olla seatud meie või kolmandate osapoolte pakkujate poolt, kelle teenuseid me kasutame.",
+        "examples": {
+          "title": "Näited hõlmaksid",
+          "preferences": "Täiustatud kasutaja eelistused",
+          "location": "Asukohapõhised teenuste täiustused",
+          "accessibility": "Juurdepääsetavuse funktsioonide seaded",
+          "forms": "Vormi väljade eeltäitmine"
+        }
+      },
+      "analytics": {
+        "title": "Analüütika Küpsised",
+        "status": "Praegu Keelatud",
+        "description": "Need aitaksid meil mõista, kuidas külastajad meie veebisaiti kasutavad, kogudes anonüümset teavet liiklusmustrite ja kasutaja käitumise kohta.",
+        "examples": {
+          "title": "Näited hõlmaksid",
+          "visitors": "Külastajate arv ja lehekülgede vaatamised",
+          "popular": "Populaarseimad leheküljed ja tooted",
+          "performance": "Veebisaidi laadimisajad ja jõudlus",
+          "errors": "Vigade jälgimine ja silumine"
+        }
+      },
+      "marketing": {
+        "title": "Turundusküpsised",
+        "status": "Ei Kasutata",
+        "description": "Me praegu ei kasuta turundusküpsiseid ega jälgimispikseid reklaami eesmärkidel.",
+        "note": "Turunduse Jälgimine Puudub",
+        "noteContent": "Me ei kasuta reklaamiküpsiseid, sotsiaalmeedia piksleid ega turunduse automatiseerimise tööriistu."
+      }
+    },
+    "duration": {
+      "title": "Küpsiste Kestus",
+      "session": {
+        "title": "Seansi Küpsised",
+        "description": "Kustutatakse brauseri sulgemisel. Kasutatakse oluliste funktsioonide jaoks nagu keelevalik ja vormi andmed."
+      },
+      "persistent": {
+        "title": "Püsivad Küpsised",
+        "description": "Jäävad teie seadmesse kuni aegumiseni või käsitsi kustutamiseni. Kasutatakse eelistuste meeldejätmiseks külastuste vahel."
+      }
+    },
+    "management": {
+      "title": "Küpsiste Haldamine",
+      "description": "Saate küpsiseid kontrollida oma brauseri seadete kaudu. Pange tähele, et teatud küpsiste keelamine võib mõjutada veebisaidi funktsionaalsust.",
+      "browsers": {
+        "title": "Brauseri Juhised",
+        "chrome": "Google Chrome",
+        "chromeInstructions": "Seaded > Privaatsus ja turvalisus > Küpsised",
+        "firefox": "Mozilla Firefox",
+        "firefoxInstructions": "Suvandid > Privaatsus & Turvalisus > Küpsised",
+        "safari": "Safari",
+        "safariInstructions": "Eelistused > Privaatsus > Küpsised",
+        "edge": "Microsoft Edge",
+        "edgeInstructions": "Seaded > Küpsised ja saidi load"
+      },
+      "warning": {
+        "title": "Oluline",
+        "content": "Oluliste küpsiste keelamine võib takistada veebisaidi korrektset toimimist, sealhulgas keelevalikut ja vormide esitamist."
+      }
+    },
+    "thirdParty": {
+      "title": "Kolmandate Osapoolte Teenused",
+      "description": "Me kasutame minimaalselt kolmandate osapoolte teenuseid. Rakendamisel võivad tarne- ja maksetöötlus hõlmata meie partnerite küpsiseid.",
+      "services": {
+        "title": "Praegused Teenused",
+        "posti": {
+          "title": "Tarneteenused",
+          "description": "Võivad kasutada küpsiseid tarnekulude arvutamisel ja pakkide jälgimisel"
+        },
+        "payment": {
+          "title": "Makseprotsessorid",
+          "description": "Turvalised maksevormid võivad kasutada küpsiseid pettuse ennetamiseks ja tehingute töötlemiseks"
+        }
+      }
+    },
+    "updates": {
+      "title": "Küpsiste Poliitika Uuendused",
+      "content": "Me võime seda küpsiste poliitikat perioodiliselt uuendada, et kajastada muutusi meie praktikates või muudel töö-, juriidilistel või regulatiivsetel põhjustel. Kontrollige seda lehekülge regulaarselt uuenduste osas."
+    },
+    "contact": {
+      "title": "Küpsiste Küsimused?",
+      "description": "Kui teil on küsimusi meie küpsiste kasutamise või selle küpsiste poliitika kohta, võtke meiega ühendust:",
+      "email": {
+        "title": "E-post"
+      },
+      "address": {
+        "title": "Aadress"
+      },
+      "button": "Võta Meiega Ühendust"
+    }
+  },
+  "navbar": {
+    "back": "Tagasi",
+    "home": "Avaleht"
+  },
+  "formInput": {
+    "required": "on nõutud",
+    "invalidEmail": "Sisestage kehtiv e-posti aadress",
+    "invalidPhone": "Sisestage kehtiv telefoninumber",
+    "looksGood": "Tundub hea!",
+    "validPostalCode": "Sisestage kehtiv postiindeks (4-6 numbrit)"
+  },
+  "errorBoundary": {
+    "title": "Midagi läks valesti",
+    "message": "Vabandust, midagi läks valesti. Värskendage lehte või proovige hiljem uuesti.",
+    "refresh": "Värskenda Lehte"
+  },
+  "loading": {
+    "title": "Laadimine",
+    "message": "Laadimine..."
+  },
+  "payment": {
+    "preOrder": "EELTELLIMUS",
+    "productAmount": "Toote Summa:",
+    "shipping": "Tarne:",
+    "total": "Kokku:",
+    "securePayment": "Turvaline Makse",
+    "securePaymentDesc": "Saate sisestada oma andmed turvaliselt",
+    "customerInfo": "Kliendi Andmed",
+    "fullName": "Täisnimi",
+    "fullNamePlaceholder": "Teie täisnimi",
+    "email": "E-post",
+    "emailPlaceholder": "näide@email.com",
+    "address": "Aadress",
+    "addressPlaceholder": "Teie täielik aadress",
+    "city": "Linn",
+    "cityPlaceholder": "Linn",
+    "postalCode": "Postiindeks",
+    "postalCodePlaceholder": "12345",
+    "phone": "Telefon",
+    "phonePlaceholder": "+372 123 4567",
+    "shippingSelection": "Tarne Valik",
+    "shippingInfo": "Tarne Teave",
+    "country": "Riik",
+    "selectCountry": "Vali riik",
+    "standardShipping": "Tavaline Tarne",
+    "expressShipping": "Ekspress Tarne",
+    "fasterDelivery": "Kiirem kohaletoimetamine",
+    "classicPayment": "Klassikaline Makse",
+    "testModeNotice": "* Makseprotsess on praegu testrežiimis. Päris makse aktiveeritakse peagi.",
+    "paymentReceived": "Makse Vastu Võetud!",
+    "orderProcessing": "Teie tellimust töödeldakse",
+    "productTitle": "Mahe Tatratee",
+    "productSubtitle": "Kvaliteetne Taimetee, Kofeiinivaba",
+    "deliveryTime": {
+      "days1-2": "1-2 tööpäeva",
+      "days1-3": "1-3 tööpäeva",
+      "days2-4": "2-4 tööpäeva",
+      "days3-5": "3-5 tööpäeva",
+      "days3-7": "3-7 tööpäeva",
+      "days4-6": "4-6 tööpäeva",
+      "days4-10": "4-10 tööpäeva",
+      "days5-7": "5-7 tööpäeva"
+    },
+    "countries": {
+      "finland": "Soome",
+      "estonia": "Eesti",
+      "latvia": "Läti",
+      "lithuania": "Leedu",
+      "germany": "Saksamaa",
+      "austria": "Austria",
+      "belgium": "Belgia",
+      "denmark": "Taani",
+      "france": "Prantsusmaa",
+      "netherlands": "Holland",
+      "sweden": "Rootsi",
+      "norway": "Norra",
+      "ireland": "Iirimaa",
+      "luxembourg": "Luksemburg",
+      "italy": "Itaalia",
+      "spain": "Hispaania",
+      "portugal": "Portugal",
+      "greece": "Kreeka",
+      "czechRepublic": "Tšehhi",
+      "poland": "Poola",
+      "romania": "Rumeenia",
+      "bulgaria": "Bulgaaria",
+      "croatia": "Horvaatia",
+      "slovenia": "Sloveenia",
+      "slovakia": "Slovakkia",
+      "hungary": "Ungari",
+      "cyprus": "Küpros",
+      "malta": "Malta",
+      "unitedKingdom": "Suurbritannia",
+      "switzerland": "Šveits",
+      "iceland": "Island",
+      "liechtenstein": "Liechtenstein",
+      "albania": "Albaania",
+      "andorra": "Andorra",
+      "bosniaHerzegovina": "Bosnia ja Hertsegoviina",
+      "moldova": "Moldova",
+      "montenegro": "Montenegro",
+      "northMacedonia": "Põhja-Makedoonia",
+      "serbia": "Serbia",
+      "turkey": "Türgi",
+      "ukraine": "Ukraina",
+      "kosovo": "Kosovo"
+    },
+    "customsNote": "Toll/käibemaks tasub saaja",
+    "packageSize": "Paki Suurus:",
+    "packageSizeInfo": "Arvutatakse automaatselt koguse põhjal",
+    "alert": {
+      "initializeFailed": "Makse initsialiseerimine ebaõnnestus. Proovige uuesti.",
+      "paymentFailed": "Makse ebaõnnestus: {error}"
+    },
+    "klarnaInfo": {
+      "title": "Maksa turvaliselt Klarna'ga",
+      "description": "Krediit-/pangakaardid, pangaülekanne või Maksa hiljem valikud saadaval."
+    },
+    "securityNotice": "Teie makseteave on krüpteeritud ja turvaline",
+    "paymentSection": "Makse",
+    "productBadge": "100% Tatra",
+    "businessDays": "tööpäeva",
+    "perPackage": "pakendi kohta"
+  },
+  "shippingModal": {
+    "title": "Tarne Teave",
+    "subtitle": "Kohaletoimetamine Soomest Euroopasse",
+    "packageInfo": {
+      "title": "Paki Teave",
+      "category": "Paki Kategooria:",
+      "categoryValue": "XXS (3 x 25 x 35 cm, maks. 2 kg)",
+      "minSize": "Minimaalne Suurus:",
+      "minSizeValue": "3 x 15 x 25 cm",
+      "weight": "Kaal:",
+      "weightValue": "100g (miinimumnõue täidetud)",
+      "vat": "Käibemaks:",
+      "vatValue": "0% mitte-EL riikidele"
+    },
+    "shippingRatesTitle": "Tarnekulud ja Kohaletoimetamise Ajad",
+    "zones": {
+      "baltic": {
+        "name": "Balti Riigid",
+        "countries": "Eesti, Läti, Leedu",
+        "deliveryTime": "1-2 tööpäeva"
+      },
+      "zone1": {
+        "name": "Tsoon 1",
+        "countries": "Saksamaa, Austria, Belgia, Taani, Prantsusmaa, Holland, Rootsi, Norra",
+        "deliveryTime": "3-5 tööpäeva"
+      },
+      "zone2": {
+        "name": "Tsoon 2",
+        "countries": "Itaalia, Hispaania, Portugal, Kreeka, Tšehhi, Poola",
+        "deliveryTime": "4-6 tööpäeva"
+      },
+      "zone3": {
+        "name": "Tsoon 3-4",
+        "countries": "Ida-Euroopa ja teised kaugemad Euroopa riigid",
+        "deliveryTime": "5-7 tööpäeva"
+      }
+    },
+    "shippingTypes": {
+      "standard": "Tavaline Tarne",
+      "postalParcel": "Postipakk",
+      "express": "Ekspress Tarne",
+      "expressParcel": "Ekspresspakk"
+    },
+    "importantNotes": {
+      "title": "Olulised Märkused:",
+      "note1": "Kasutage OmaPosti äppi või posti.fi/send odavaimaks tarneks",
+      "note2": "Kõiki saadetisi saab jälgida Ship24 kaudu",
+      "note3": "Balti riigid on kõige ökonoomsem valik (€9,90)",
+      "note4": "Tsoon 1-2 riikidel on keskmise taseme tasud (€19,90 - €22,90)"
+    }
+  },
+  "tartaryBuckwheatTea": {
+    "topBar": {
+      "shipsAcrossEurope": "Tarne üle Euroopa",
+      "safePaymentWithKlarna": "Turvaline makse Klarnaga"
+    },
+    "header": {
+      "brand": "Minikauppa",
+      "benefits": "Eelised",
+      "taste": "Maitse",
+      "howToBrew": "Kuidas Valmistada",
+      "shipping": "Tarne",
+      "faq": "KKK"
+    },
+    "hero": {
+      "badge": "100% Tatari Tatar",
+      "title": "Tatari Tatratee Kofeiinivaba",
+      "subtitle": "Kogege röstitud tatraterakeste autentset maitset. Traditsiooniline Põhjala stiilis tervisetee loomulikult magusate, röstitud toonidega.",
+      "badges": {
+        "caffeineFree": "Kofeiinivaba",
+        "roastedNutty": "Röstitud & pähklise maitsega",
+        "pack100g": "100g pakk"
+      },
+      "price": {
+        "inclVAT": "koos käibemaksuga"
+      },
+      "quantity": "Kogus:",
+      "addToCart": "Lisa Ostukorvi",
+      "premiumQuality": "Kvaliteet"
+    },
+    "trustRow": {
+      "secureCheckout": "Turvaline makse",
+      "payWithKlarna": "Maksa Klarnaga",
+      "euWideShipping": "EL-i üleselt tarne"
+    },
+    "benefits": {
+      "label": "Miks valida seda",
+      "title": "Õrn rituaal, igal ajal päeval",
+      "subtitle": "Loomulikult kofeiinivaba, rikas antioksüdantide poolest ja ideaalne teadlike hetkede jaoks.",
+      "cards": {
+        "caffeineFree": {
+          "title": "Kofeiinivaba mugavus",
+          "description": "Nautige igal ajal — hommikul, pärastlõunal või enne magamaminekut — ilma oma und mõjutamata."
+        },
+        "mindfulMoments": {
+          "title": "Teadlikud hetked",
+          "description": "Lihtne rituaal aeglustamiseks, hingamiseks ja millegi sooja ja rahustava nautimiseks."
+        },
+        "naturallyNourishing": {
+          "title": "Loomulikult toitev",
+          "description": "Valmistatud röstitud tatari tatraterakestest, tervislikust taimsest koostisosast."
+        },
+        "glutenFree": {
+          "title": "Allergeeni märkus",
+          "description": "Toodetud rajatises, kus töödeldakse ka gluteeni sisaldavaid teravilju, sojaube ja pähkleid."
+        }
+      }
+    },
+    "taste": {
+      "label": "MAITSE & AROOM",
+      "title": "Röstitud, soe, kergelt magus",
+      "description": "Kujutage ette värskelt röstitud teravilja lohutavat lõhna koos peenikese meelaadse magususega. Tatari tatrateelil on maane, maandav maitse, mis on ainulaadselt rahuldav.",
+      "notes": {
+        "roastedGrain": "Röstitud teravili",
+        "honeyUndertones": "Meetoonid",
+        "nuttyFinish": "Pähklise maitse lõpp",
+        "earthyWarmth": "Maane soojus"
+      },
+      "servingSuggestions": {
+        "label": "SERVEERIMISSOOVITUSED",
+        "hot": "Kuum — Klassikaline ja rahustav, ideaalne hubastel õhtutel",
+        "iced": "Jäine — Värskendav ja kerge, ideaalne soojadel päevadel",
+        "withHoney": "Tilgake mett lisaks magususe jaoks"
+      }
+    },
+    "howToBrew": {
+      "label": "LIHTNE VALMISTAMINE",
+      "title": "Kuidas Valmistada",
+      "subtitle": "Ideaalse tassi tegemine on lihtne. Järgige neid lihtsaid samme maitsva tee saamiseks iga kord.",
+      "steps": {
+        "measure": {
+          "title": "Mõõtke",
+          "description": "Lisage 1-2 supilusikatäit teed tassi kohta (250ml)"
+        },
+        "heatWater": {
+          "title": "Kuumutage vett",
+          "description": "Kuumutage vesi 90-100°C-ni (just keemispunktist allpool)"
+        },
+        "steep": {
+          "title": "Laske tõmmata",
+          "description": "Valage vesi tee peale ja laske tõmmata 3-5 minutit"
+        },
+        "enjoy": {
+          "title": "Nautige",
+          "description": "Kurnake ja nautige oma kuldset, aromaatset teed"
+        }
+      },
+      "proTip": {
+        "label": "Pro nipp:",
+        "text": "Võite samu teelehti uuesti pruulida 2-3 korda! Iga infusioon toob esile veidi erinevaid maitsenüansse."
+      }
+    },
+    "shipping": {
+      "label": "TARNE & TAGASTUSED",
+      "title": "Tarne Teave",
+      "cards": {
+        "europeWide": {
+          "title": "Euroopa-ülene kohaletoimetamine",
+          "description": "Me tarnime kõikidesse EL-i riikidesse. Kohaletoimetamise ajad varieeruvad sihtkoha järgi."
+        },
+        "tracked": {
+          "title": "Jälgitavad saadetised",
+          "description": "Kõik tellimused sisaldavad jälgimist, et saaksite oma pakki jälgida."
+        },
+        "easyReturns": {
+          "title": "Lihtsad tagastused",
+          "description": "Pole rahul? Võtke meiega ühendust 14 päeva jooksul probleemivabaks tagastuseks."
+        }
+      }
+    },
+    "faq": {
+      "label": "Levinud Küsimused",
+      "title": "Korduma Kippuvad Küsimused",
+      "questions": {
+        "whatIsTartaryBuckwheat": {
+          "question": "Mis on tatari tatratee?",
+          "answer": "Tatari tatratee valmistatakse röstitud tatari tatraterakestest (seemnetest). See on traditsiooniline jook, mida nauditakse kogu Ida-Aasias, tuntud oma erilise pähklise, röstitud maitse poolest. Vaatamata nimele pole tatar seotud nisuga — see on tegelikult seeme lillekuiva taime perekonnast, mis on seotud rabarberga."
+        },
+        "containsCaffeine": {
+          "question": "Kas see sisaldab kofeiini?",
+          "answer": "Ei, tatari tatratee on 100% kofeiinivaba. Võite seda nautida igal ajal päeval või öösel, muretsemata, et see mõjutab teie und või energiataset."
+        },
+        "taste": {
+          "question": "Milline on selle maitse?",
+          "answer": "Tatari tatrateelil on soe, röstitud maitse pähkliste alatoonidega ja peenikese loomuliku magususega, mis meenutab mett. See on maane ja lohutav — paljud kirjeldavad seda sarnasena röstitud odraga või röstitud hommikusöögihelbetega."
+        },
+        "glutenFree": {
+          "question": "Kas see on gluteenivaba?",
+          "answer": "Tatar on loomulikult gluteenivaba — see on seeme, mitte nisu. Siiski toodetakse seda toodet rajatises, kus töödeldakse ka gluteeni sisaldavaid teravilju, sojaube ja pähkleid, seega võib see sisaldada nende allergeenide jälgi."
+        },
+        "shipping": {
+          "question": "Kuhu te tarnite?",
+          "answer": "Me tarnime üle Euroopa kõikidesse EL-i riikidesse. Kohaletoimetamise ajad varieeruvad sõltuvalt teie sihtkohast. Saate jälgimisteabe, kui teie tellimus saadetakse, et saaksite oma pakki jälgida."
+        },
+        "payment": {
+          "question": "Milliseid maksemeetodeid te aktsepteerite?",
+          "answer": "Me pakume turvalisi makseid Klarna kaudu, mis võimaldab teil maksta krediit-/deebetkaardiga, pangaülekandega või paindlike maksevõimalustega nagu Maksa Hiljem. Kõik tehingud on krüpteeritud ja turvalised."
+        },
+        "storage": {
+          "question": "Kuidas peaksin teed säilitama?",
+          "answer": "Säilitage oma tatrateed jahedas, kuivas kohas eemal otsesest päikesevalgusest. Hoidke pakend suletuna kasutuskordade vahel, et säilitada värskus. Õigesti säilitatuna püsib see värske kuni 12 kuud."
+        }
+      }
+    },
+    "finalCta": {
+      "label": "VALMIS PROOVIMA?",
+      "title": "Tatari Tatratee",
+      "description": "100g • TatariTatar • Kofeiinivaba",
+      "addToCart": "Lisa Ostukorvi",
+      "shippingInfo": "Tarne üle Euroopa • Turvaline makse Klarnaga"
+    },
+    "footer": {
+      "brand": "Minikauppa",
+      "description": "Toome tatratee iidse traditsiooni kaasaegsesse ellu. Lihtne, tervislik ja jätkusuutlik.",
+      "quickLinks": {
+        "title": "Kiirlingid",
+        "shop": "Pood",
+        "giftSets": "Kinkekomplektid",
+        "accessories": "Tarvikud",
+        "about": "Meist",
+        "contact": "Kontakt",
+        "soon": "Peagi"
+      },
+      "legal": {
+        "title": "Juriidiline",
+        "privacyPolicy": "Privaatsuspoliitika",
+        "termsOfService": "Kasutustingimused",
+        "cookiePolicy": "Küpsiste Poliitika",
+        "returns": "Tagastused",
+        "shipping": "Tarne"
+      },
+      "copyright": "© 2026 minikauppa.fi. Kõik õigused kaitstud.",
+      "acceptedPayments": "Aktsepteeritud maksed:"
+    }
+  },
+  "returns": {
+    "title": "Tagastused & Tagasimaksed",
+    "subtitle": "Tagastuspoliitika toiduainete ja eeltellimuste jaoks",
+    "lastUpdated": "Viimati uuendatud",
+    "seo": {
+      "title": "Tagastuspoliitika - Minikauppa Toiduohutus & Tagastustingimused",
+      "description": "Mõistke Minikauppa tagastuspoliitikat toiduainete, eeltellimuste ja tagasimaksete tingimuste kohta. Toiduohutuse juhised kaasatud."
+    },
+    "notice": {
+      "title": "Oluline Teade - Eeltellimuse Süsteem",
+      "preorder": "Kõik tellimused meie veebisaidi kaudu on eeltellimused. Võtame klientidega ühendust saadavuse, hindade ja tarnedetailide kinnitamiseks enne maksete töötlemist või saadetiste saatmist.",
+      "contact": "Kuna tooteid ei saadeta ilma eelneva kinnituseta, saab enamikku tagastusolukordi vältida meie eeltellimuse konsultatsiooniprotsessi kaudu."
+    },
+    "policy": {
+      "title": "Tagastuspoliitika Ülevaade",
+      "description": "Toiduainete olemuse ja terviseeeskirjade tõttu juhindub meie tagastuspoliitika toiduohutuse standarditest ja EL-i määrustest. Oleme pühendunud kliendi rahulolule, säilitades samal ajal kõrgeimaid ohutusstandardeid."
+    },
+    "conditions": {
+      "title": "Tagastustingimused",
+      "foodSafety": {
+        "title": "Toiduohutuse Piirangud",
+        "description": "Tervise- ja ohutuskaalutlustel ei saa teatud toiduaineid pärast saatmist tagastada:",
+        "nonReturnable": {
+          "title": "Mittetagastatavad tooted",
+          "opened": "Avatud või kahjustatud pakendiga tooted",
+          "consumed": "Osaliselt tarbitud tooted",
+          "expired": "Aegunud tooted",
+          "contaminated": "Saastunud või valesti hoiustatud tooted"
+        }
+      },
+      "acceptable": {
+        "title": "Aktsepteeritud Tagastused",
+        "description": "Me aktsepteerime tagastusi ja pakume tagasimakseid järgmistes olukordades:",
+        "cases": {
+          "title": "Kehtivad tagastusjuhtumid",
+          "damaged": "Tarne käigus kahjustatud tooted (fotodokumentatsiooniga)",
+          "wrong": "Meie vea tõttu saadetud valed tooted",
+          "defective": "Defektsed või riknenud tooted saabumisel",
+          "expired": "Juba aegununa saabunud tooted"
+        }
+      }
+    },
+    "process": {
+      "title": "Tagastusprotsess",
+      "step1": {
+        "title": "Võtke Esmalt Meiega Ühendust",
+        "description": "Kirjutage või helistage 48 tunni jooksul pärast kohaletoimetamist"
+      },
+      "step2": {
+        "title": "Esitage Üksikasjad",
+        "description": "Lisage fotod, tellimuse info ja probleemi kirjeldus"
+      },
+      "step3": {
+        "title": "Oodake Juhiseid",
+        "description": "Anname konkreetsed tagastusjuhised ja tagasimakse üksikasjad"
+      }
+    },
+    "information": {
+      "title": "Nõutav Tagastusteave",
+      "description": "Tagastuse kohta meiega ühendust võttes esitage protsessi kiirendamiseks järgmine teave:",
+      "required": {
+        "title": "Nõutavad Üksikasjad",
+        "orderNumber": "Tellimuse number või viide",
+        "orderDate": "Tellimuse ja kohaletoimetamise kuupäev",
+        "products": "Konkreetsed mõjutatud tooted",
+        "reason": "Üksikasjalik tagastuse põhjus",
+        "photos": "Selged fotod toodetest ja pakendist",
+        "contact": "Eelistatud kontaktimeetod lahendamiseks"
+      }
+    },
+    "timeframes": {
+      "title": "Tagastuse Ajaraamid",
+      "reporting": {
+        "title": "Probleemidest Teatamine",
+        "description": "Kõigist probleemidest tuleb teatada 48 tunni jooksul pärast kohaletoimetamist. See tagab, et saame probleeme kiiresti lahendada ja säilitada tootekvaliteedi standardeid.",
+        "note": "Kriitiline",
+        "noteContent": "Toiduohutus nõuab kvaliteediprobleemidest kiiret teatamist."
+      },
+      "processing": {
+        "title": "Tagastuste Töötlemine",
+        "description": "Kui oleme saanud teie tagastustaotluse nõutava teabega, püüame probleemi lahendada 2-3 tööpäeva jooksul.",
+        "note": "Kiire Lahendus",
+        "noteContent": "Enamik probleeme lahendatakse 24 tunni jooksul tööajal."
+      }
+    },
+    "refunds": {
+      "title": "Tagasimaksepoliitika",
+      "description": "Tagasimaksed töödeldakse vastavalt kasutatud maksemeetodile ja tagastuse olemusele:",
+      "eligible": {
+        "title": "Tagasimakse Sisaldab",
+        "productCost": "Täielik tootehind",
+        "originalShipping": "Algsed tarnekulud (meie vea korral)",
+        "taxes": "Kõik kehtivad maksud ja tasud"
+      },
+      "notEligible": {
+        "title": "Ei Ole Tagasimakstav",
+        "returnShipping": "Tagastuse tarnekulud (välja arvatud meie vea korral)",
+        "processing": "Maksetöötluse tasud",
+        "convenience": "Mugavuse või meelemuutuse tagastused"
+      },
+      "processing": {
+        "title": "Töötlemise Aeg",
+        "description": "3-5 tööpäeva pärast heakskiitu. Tagasimaksed ilmuvad krediidina teie algsel maksemeetodil."
+      }
+    },
+    "shipping": {
+      "title": "Tagastuse Tarne",
+      "description": "Tagastuse tarnekulud ja vastutus sõltuvad tagastuse põhjusest:",
+      "responsibilities": {
+        "title": "Tarne Vastutus",
+        "company": {
+          "title": "Meie Maksame Tarne Kui",
+          "defective": "Tooted on defektsed või riknenud",
+          "wrong": "Saadetud valed tooted",
+          "damaged": "Kahju tekkis tarne käigus"
+        },
+        "customer": {
+          "title": "Klient Maksab Kui",
+          "change": "Meelemuutus (harv toiduainete puhul)",
+          "satisfaction": "Isiklikud maitse-eelistused",
+          "convenience": "Mugavuse tagastused (kui lubatud)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Tagastuse Kontaktandmed",
+      "returns": {
+        "title": "Tagastuste Osakond",
+        "hours": "Saadaval E-R, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Vajate Abi?",
+        "description": "Meie klienditeeninduse meeskond on siin, et aidata lahendada probleeme kiiresti ja õiglaselt.",
+        "email": "Kirjuta Tagastuste Kohta",
+        "call": "Helista Kohe"
+      }
+    },
+    "finalNote": {
+      "title": "Kliendi Rahulolu",
+      "content": "Kuigi toiduohutuse eeskirjad piiravad meie võimet teatud tagastusi aktsepteerida, oleme pühendunud kliendi rahulolule. Enamikku probleeme saab lahendada meie eeltellimuse konsultatsiooniprotsessi kaudu. Me seisame oma toodete kvaliteedi taga ja töötame teiega koos õiglase lahenduse leidmiseks."
+    }
+  },
+  "shipping": {
+    "title": "Tarneinfo",
+    "subtitle": "Üksikasjalikud tarnehinnad ja -ajad Euroopas",
+    "seo": {
+      "title": "Tarneinfo - Minikauppa Tarnehinnad & Ajad",
+      "description": "Vaadake üksikasjalikke tarnehindisid ja -aegu Minikauppa tellimustele Euroopas. Posti lepinguhinnaga kohaletoimetamine kodumaal ja rahvusvaheliselt."
+    },
+    "tabs": {
+      "domestic": "Kodumaised",
+      "nordic": "Põhjamaad",
+      "europe": "Euroopa",
+      "calculator": "Kalkulaator"
+    },
+    "domestic": {
+      "title": "Kodumaised tarned (Soome)",
+      "description": "Kiire ja usaldusväärne tarnimine Soomes",
+      "services": {
+        "priority": {
+          "name": "Priority",
+          "delivery": "1 tööpäev",
+          "description": "Kiireim kodumaane tarnimine"
+        },
+        "economy": {
+          "name": "Economy",
+          "delivery": "2-3 tööpäeva",
+          "description": "Kuluefektiivne valik"
+        }
+      }
+    },
+    "nordic": {
+      "title": "Põhjamaad",
+      "description": "Tarnimine Rootsi, Norra, Taani ja Islandile",
+      "services": {
+        "priority": {
+          "name": "Priority",
+          "delivery": "2-4 tööpäeva"
+        },
+        "economy": {
+          "name": "Economy",
+          "delivery": "3-5 tööpäeva"
+        }
+      }
+    },
+    "europe": {
+      "title": "Euroopa tarned",
+      "description": "Tarnimine üle Euroopa Posti kaudu",
+      "zones": {
+        "zone1": {
+          "name": "Tsoon 1",
+          "countries": "Belgia, Taani, Eesti, Prantsusmaa, Itaalia, Läti, Leedu, Luksemburg, Holland, Austria, Poola, Portugal, Saksamaa, Hispaania, Tšehhi, Ungari",
+          "delivery": "3-7 tööpäeva"
+        },
+        "zone2": {
+          "name": "Tsoon 2",
+          "countries": "Bulgaaria, Iirimaa, Horvaatia, Rumeenia, Slovakkia, Sloveenia, Ühendkuningriik",
+          "delivery": "4-8 tööpäeva"
+        },
+        "zone3": {
+          "name": "Tsoon 3",
+          "countries": "Kreeka, Küpros, Malta",
+          "delivery": "5-10 tööpäeva"
+        }
+      }
+    },
+    "parcelConnect": {
+      "title": "Parcel Connect",
+      "description": "Alternatiivne tarnevalik Euroopa sihtkohtadesse",
+      "delivery": "5-12 tööpäeva",
+      "note": "Saadaval valitud sihtkohtadele"
+    },
+    "calculator": {
+      "title": "Tarne kalkulaator",
+      "description": "Hinnake tarnekulusid paketi kaalu põhjal",
+      "weight": "Paketi kaal",
+      "selectService": "Valige tarneteenus hinnangulise hinna nägemiseks",
+      "estimatedCost": "Hinnanguline maksumus",
+      "deliveryTime": "Hinnanguline tarneaeg"
+    },
+    "extras": {
+      "title": "Lisateenused",
+      "cashOnDelivery": {
+        "name": "Ostja maksab",
+        "description": "Makske paketi kättesaamisel"
+      },
+      "insurance": {
+        "name": "Kindlustus",
+        "description": "Lisakaitse teie saadetisele"
+      },
+      "fragile": {
+        "name": "Õrn käsitsemine",
+        "description": "Eriline hoolitsus õrnate toodete jaoks"
+      }
+    },
+    "notes": {
+      "title": "Olulised märkused",
+      "tracking": "Kõik saadetised sisaldavad jälgimist",
+      "customs": "Rahvusvahelistele tellimustele võivad rakenduda tollimaksud",
+      "delivery": "Tarneajad on hinnangulised ja võivad varieeruda",
+      "contact": "Võtke meiega ühendust massi- või eritarnevajaduste korral"
+    }
+  },
+  "klarnaConfirmation": {
+    "loading": "Tellimuse kinnituse laadimine...",
+    "error": {
+      "title": "Tellimuse Viga",
+      "returnHome": "Tagasi Avalehele"
+    },
+    "success": {
+      "title": "Tellimus Kinnitatud!",
+      "continueShopping": "Jätka Ostlemist"
+    },
+    "navbar": {
+      "back": "Tagasi",
+      "home": "Avaleht",
+      "theme": "Teema",
+      "selectTheme": "Vali Teema",
+      "language": "Eesti"
+    }
+  },
+  "cookieConsent": {
+    "title": "Küpsiste Seaded",
+    "close": "Sulge",
+    "description": "Kasutame küpsiseid teie sirvimiskogemuse parandamiseks ja veebisaidi liikluse analüüsimiseks Google Analyticsi kaudu. Teie privaatsus on meile oluline - kõik andmed on anonüümitud.",
+    "essentialTitle": "Olulised Küpsised (Alati Aktiivsed)",
+    "essentialDescription": "Nõutavad veebisaidi korrektseks toimimiseks (ostukorv, keele-eelistused).",
+    "analyticsTitle": "Analüütika Küpsised (Google Analytics)",
+    "analyticsDescription": "Aitavad meil mõista, kuidas külastajad meie veebisaidiga suhtlevad. Kõik IP-aadressid on anonüümitud.",
+    "showDetails": "Näita üksikasju",
+    "hideDetails": "Peida üksikasjad",
+    "acceptAll": "Aktsepteeri Kõik Küpsised",
+    "rejectAnalytics": "Keeldu Analüütikast",
+    "policyText": "Jätkates meie saidi kasutamist, nõustute meie",
+    "cookiePolicy": "Küpsiste Poliitikaga",
+    "and": "ja",
+    "privacyPolicy": "Privaatsuspoliitikaga"
+  },
+  "creditCard": {
+    "title": "Kaardi Andmed",
+    "cardNumber": "Kaardi Number",
+    "cardNumberPlaceholder": "1234 5678 9012 3456",
+    "cardHolder": "Kaardi Omaniku Nimi",
+    "cardHolderPlaceholder": "TEIE NIMI",
+    "month": "Kuu",
+    "year": "Aasta",
+    "cvv": "CVV",
+    "expires": "Aegub",
+    "cardHolderLabel": "Kaardi Omanik",
+    "authorizedSignature": "Volitatud Allkiri",
+    "securityNote": "Teie kaardiandmed on kaitstud 256-bitise SSL krüpteeringuga. Teie andmed on turvalised ja neid ei säilitata."
+  },
+  "truckDeliveryButton": {
+    "orderButton": "Esita Tellimus",
+    "orderWithPrice": "Esita Tellimus - €{price}",
+    "delivering": "Teie Tellimus On Teel...",
+    "orderReceived": "Eeltellimus Vastu Võetud!"
+  },
+  "klarnaCheckoutModal": {
+    "loading": {
+      "title": "Makse ettevalmistamine...",
+      "subtitle": "Palun oodake, kuni laadime teie maksevõimalused."
+    },
+    "error": {
+      "title": "Makse Viga",
+      "goBack": "Mine Tagasi",
+      "tryAgain": "Proovi Uuesti"
+    },
+    "security": "Klarna makse · Krüpteeritud ühendus"
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "buckwheat": {
+    "title": "Bio Pohanikový Čaj",
+    "newProduct": "NOVÝ PRODUKT",
+    "subtitle": "Prvotřídní Bylinný Čaj, Bez Kofeinu",
+    "description": "Čistý bio pohanikový čaj pochazení z netknutých vysocin východní Evropy. Tento přirozeně bezkofeninový bylinný čaj nabízí bohatou, ořechovou chuť se zemnitými podtony. Bohatý na rutin a antioxidanty, podporuje kardiovaskulární zdraví a poskytuje uklidujíci, na wellness zaměřený pitný zážitek.",
+    "features": {
+      "organic": "100% Bio",
+      "caffeineFree": "Bez Kofeinu",
+      "premium": "Prvotřídní Kvalita",
+      "antioxidants": "Bohatý na Antioxidanty"
+    },
+    "seo": {
+      "title": "Bio Pohanikový Čaj - Prvotřídní Bezkofeninový Bylinný Čaj",
+      "description": "Objevte náš prvotřídní bio pohanikový čaj. Bez kofeinu, bohatý na antioxidanty, s přirozeně ořechovou chutí. Perfektní pro wellness a relaxaci.",
+      "keywords": "pohanikový čaj, bio čaj, bez kofeinu, bylinný čaj, antioxidanty, rutin, wellness čaj"
+    }
+  },
+  "nuts": {
+    "title": "Prvotřídní Smíšené Ořechy",
+    "newProduct": "NOVÝ PRODUKT",
+    "subtitle": "Pražené a Solené, Vysoký Obsah Bílkovin",
+    "description": "Pečlivě sestavovaný výběr prvotřídních ořechů včetně mandlí, kešu ořechů, vlaských ořechů a lísků. Odborně pražené a lehce osolené k dokonalosti. Bohaté na zdravé tuky, bílkoviny a zásadní nerostu. Perfektní pro svacinu, zábavu nebo přidání do vašich oblíbených receptů.",
+    "features": {
+      "premium": "Prvotřídní Výběr",
+      "protein": "Vysoký Obsah Bílkovin",
+      "healthy": "Zdravé pro Srdce",
+      "natural": "Úplně Přirozené"
+    },
+    "seo": {
+      "title": "Prvotřídní Smíšené Ořechy - Pražené a Solené Ořechy Výběr",
+      "description": "Objevte náš prvotřídní výběr smíšených ořechů. Vysoký obsah bílkovin, zdravé tuky pro srdce, odborně pražené a lehce osolené. Perfektní pro zdravé svaciny.",
+      "keywords": "smíšené ořechy, prvotřídní ořechy, pražené ořechy, zdravé svaciny, bílkoviny, mandle, kešu, vlaské ořechy"
+    }
+  },
+  "pismaniye": {
+    "title": "Tradiční Turecká Pismaniye",
+    "newProduct": "NOVÝ PRODUKT",
+    "subtitle": "Ručně Točená Cukrová Vata, Autentický Recept",
+    "description": "Zažijte jemné umění tradiční turecké Pismaniye, staletou cukrovinku vyrobenou z jemné mouky a cukru, ručně točenou do ethereálních bavlněných vláken. Tato autentická sladká delikatesa se okamžitě rozpustí na jazyku a nabídne jedinečnou texturu a jemnou sladkost, která byla oceňována po generace v Turecku.",
+    "features": {
+      "traditional": "Tradiční Recept",
+      "handSpun": "Ručně Točená",
+      "authentic": "Autenticky Turecká",
+      "premium": "Prvotřídní Kvalita"
+    },
+    "seo": {
+      "title": "Tradiční Turecká Pismaniye - Autentická Ručně Točená Cukrová Vata",
+      "description": "Objevte autentickou tureckou Pismaniye, ručně točenou cukrovou vatu vyrobenou tradičními metodami. Jemná, sladká cukrovinka, která se rozpustí na jazyku.",
+      "keywords": "pismaniye, turecké sladkosti, cukrová vata, tradiční sladkosti, turecká cukrovinka, ručně točené sladkosti"
+    }
+  },
+  "cart": {
+    "addedToCart": "Přidáno do košíku!",
+    "proceedToPayment": "Pokračovat k platbě",
+    "continueToPayment": "Dokončete nákup",
+    "inStock": "Skladem - Rychlé doručení",
+    "sizeSelection": "Výběr velikosti",
+    "quantity": "Množství",
+    "totalAmount": "Celková částka",
+    "packageSize": "Velikost Balení",
+    "premiumPack": "Prvotřídní Balení"
+  },
+  "returns": {
+    "title": "Vracení a Refundace",
+    "subtitle": "Politika vracení pro potravinářské produkty a předobjednávky",
+    "lastUpdated": "Poslední aktualizace",
+    "seo": {
+      "title": "Politika Vracení - Bezpečnost Potravin a Podmínky Vracení Minikauppa",
+      "description": "Pochopte politiku vracení Minikauppa pro potravinářské produkty, předobjednávky a podmínky refundace. Obsahuje směrnice pro bezpečnost potravin."
+    },
+    "notice": {
+      "title": "Důležité Oznámení - Systém Předobjednávek",
+      "preorder": "Všechny objednávky prostřednictvím našich webových stránek jsou předobjednávky. Kontaktujeme zákazníky pro potvrzení dostupnosti, cen a podrobností dodání před zpracováním jakýchkoli plateb nebo zásilek.",
+      "contact": "Protože žádné produkty nejsou zasílány bez předchozího potvrzení, většině situací vracení lze předejít prostřednictvím našeho procesu konzultace předobjednávek."
+    },
+    "policy": {
+      "title": "Přehled Politiky Vracení",
+      "description": "Vzhledem k povaze potravinářských produktů a zdravotních předpisů se naše politika vracení řídí standardy bezpečnosti potravin a předpisy EU. Jsme oddáni spokojenosti zákazníků při zachování nejvyšších bezpečnostních standardů."
+    },
+    "conditions": {
+      "title": "Podmínky Vracení",
+      "foodSafety": {
+        "title": "Omezení Bezpečnosti Potravin",
+        "description": "Z důvodů zdraví a bezpečnosti nelze některé potravinářské produkty vrátit po odeslání:",
+        "nonReturnable": {
+          "title": "Nevrátitelné položky",
+          "opened": "Produkty s otevřenými nebo poškozenými obaly",
+          "consumed": "Částečně spotřebované produkty",
+          "expired": "Produkty po datu spotřeby",
+          "contaminated": "Produkty vystavené kontaminaci nebo nesprávně skladované"
+        }
+      },
+      "acceptable": {
+        "title": "Přijatelná Vracení",
+        "description": "Přijímáme vracení a poskytujeme refundace v následujících situacích:",
+        "cases": {
+          "title": "Platné případy vracení",
+          "damaged": "Produkty poškozené během přepravy (s fotografickým důkazem)",
+          "wrong": "Nesprávné produkty zaslané naší chybou",
+          "defective": "Vadné nebo zkažené produkty při příjezdu",
+          "expired": "Produkty, které dorazily již prošlé"
+        }
+      }
+    },
+    "process": {
+      "title": "Proces Vracení",
+      "step1": {
+        "title": "Nejprve Nás Kontaktujte",
+        "description": "Pošlete e-mail nebo zavolejte do 48 hodin od dodání"
+      },
+      "step2": {
+        "title": "Poskytněte Podrobnosti",
+        "description": "Uveďte fotografie, informace o objednávce a popis problému"
+      },
+      "step3": {
+        "title": "Čekejte na Pokyny",
+        "description": "Poskytneme konkrétní pokyny pro vracení a podrobnosti refundace"
+      }
+    },
+    "information": {
+      "title": "Požadované Informace pro Vracení",
+      "description": "Při kontaktování nás ohledně vracení poskytněte následující informace pro urychlení procesu:",
+      "required": {
+        "title": "Požadované Podrobnosti",
+        "orderNumber": "Číslo objednávky nebo reference",
+        "orderDate": "Datum objednávky a dodání",
+        "products": "Konkrétní postižené produkty",
+        "reason": "Podrobný důvod vracení",
+        "photos": "Jasné fotografie produktů a obalů",
+        "contact": "Preferovaný způsob kontaktu pro řešení"
+      }
+    },
+    "timeframes": {
+      "title": "Časové Rámce Vracení",
+      "reporting": {
+        "title": "Hlášení Problémů",
+        "description": "Všechny problémy musí být nahlášeny do 48 hodin od dodání. To zajišťuje, že můžeme rychle řešit problémy a udržovat standardy kvality produktů.",
+        "note": "Kritické",
+        "noteContent": "Bezpečnost potravin vyžaduje rychlé hlášení jakýchkoli problémů s kvalitou."
+      },
+      "processing": {
+        "title": "Zpracování Vracení",
+        "description": "Jakmile obdržíme vaši žádost o vracení s požadovanými informacemi, snažíme se problém vyřešit do 2-3 pracovních dnů.",
+        "note": "Rychlé Řešení",
+        "noteContent": "Většina problémů je vyřešena do 24 hodin během pracovní doby."
+      }
+    },
+    "refunds": {
+      "title": "Politika Refundace",
+      "description": "Refundace jsou zpracovávány podle použité platební metody a povahy vracení:",
+      "eligible": {
+        "title": "Refundace Zahrnuje",
+        "productCost": "Plnou cenu produktu",
+        "originalShipping": "Původní poštovné (pokud je to naše chyba)",
+        "taxes": "Všechny příslušné daně a poplatky"
+      },
+      "notEligible": {
+        "title": "Nelze Refundovat",
+        "returnShipping": "Náklady na zpáteční poštovné (pokud to není naše chyba)",
+        "processing": "Poplatky za zpracování plateb",
+        "convenience": "Vracení z pohodlí nebo změny názoru"
+      },
+      "processing": {
+        "title": "Doba Zpracování",
+        "description": "3-5 pracovních dnů po schválení. Refundace se zobrazují jako kredit na vaší původní platební metodě."
+      }
+    },
+    "shipping": {
+      "title": "Zpáteční Poštovné",
+      "description": "Náklady na zpáteční poštovné a odpovědnost závisí na důvodu vracení:",
+      "responsibilities": {
+        "title": "Odpovědnost za Poštovné",
+        "company": {
+          "title": "Platíme Poštovné Když",
+          "defective": "Produkty jsou vadné nebo zkažené",
+          "wrong": "Byly zaslány nesprávné položky",
+          "damaged": "Poškození nastalo během přepravy"
+        },
+        "customer": {
+          "title": "Zákazník Platí Když",
+          "change": "Změna názoru (vzácné u potravin)",
+          "satisfaction": "Osobní chuťové preference",
+          "convenience": "Vracení z pohodlí (pokud povoleno)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Kontaktní Informace pro Vracení",
+      "returns": {
+        "title": "Oddělení Vracení",
+        "hours": "Dostupné Po-Pá, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Potřebujete Pomoc?",
+        "description": "Náš tým zákaznického servisu je zde, aby pomohl rychle a spravedlivě vyřešit jakékoli problémy.",
+        "email": "E-mail Vracení",
+        "call": "Zavolat Nyní"
+      }
+    },
+    "finalNote": {
+      "title": "Spokojenost Zákazníka",
+      "content": "I když předpisy o bezpečnosti potravin omezují naši schopnost přijímat určitá vracení, jsme oddáni spokojenosti zákazníků. Většinu problémů lze vyřešit prostřednictvím našeho procesu konzultace předobjednávek. Stojíme si za kvalitou našich produktů a budeme s vámi spolupracovat na nalezení spravedlivého řešení."
+    }
+  }
+}

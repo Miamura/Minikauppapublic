@@ -1,0 +1,206 @@
+{
+  "buckwheat": {
+    "title": "Té de Trigo Sarraceno Orgánico",
+    "newProduct": "NUEVO PRODUCTO",
+    "subtitle": "Tisana Premium, Sin Cafeína",
+    "description": "Té de trigo sarraceno orgánico puro procedente de las tierras altas vírgenes de Europa del Este. Esta tisana naturalmente libre de cafeína ofrece un sabor rico y a nuez con matices terrosos. Rico en rutina y antioxidantes, apoya la salud cardiovascular y proporciona una experiencia de bebida relajante centrada en el bienestar.",
+    "features": {
+      "organic": "100% Orgánico",
+      "caffeineFree": "Sin Cafeína",
+      "premium": "Grado Premium",
+      "antioxidants": "Rico en Antioxidantes"
+    },
+    "seo": {
+      "title": "Té de Trigo Sarraceno Orgánico - Tisana Premium Sin Cafeína",
+      "description": "Descubre nuestro té de trigo sarraceno orgánico premium. Sin cafeína, rico en antioxidantes, con sabor naturalmente a nuez. Perfecto para bienestar y relajación.",
+      "keywords": "té trigo sarraceno, té orgánico, sin cafeína, tisana, antioxidantes, rutina, té bienestar"
+    }
+  },
+  "nuts": {
+    "title": "Mezcla de Frutos Secos Premium",
+    "newProduct": "NUEVO PRODUCTO",
+    "subtitle": "Tostados & Salados, Ricos en Proteínas",
+    "description": "Una selección cuidadosamente curada de frutos secos premium incluyendo almendras, anacardos, nueces y avellanas. Expertamente tostados y ligeramente salados a la perfección. Ricos en grasas saludables, proteínas y minerales esenciales. Perfectos para picar, entretenimiento o añadir a tus recetas favoritas.",
+    "features": {
+      "premium": "Selección Premium",
+      "protein": "Rico en Proteínas",
+      "healthy": "Saludable para el Corazón",
+      "natural": "Completamente Natural"
+    },
+    "seo": {
+      "title": "Mezcla de Frutos Secos Premium - Selección de Frutos Secos Tostados & Salados",
+      "description": "Descubre nuestra selección de frutos secos premium. Ricos en proteínas, grasas saludables, expertamente tostados y ligeramente salados. Perfecto para picar saludablemente.",
+      "keywords": "mezcla frutos secos, frutos secos premium, frutos secos tostados, snacks saludables, proteínas, almendras, anacardos, nueces"
+    }
+  },
+  "pismaniye": {
+    "title": "Pismaniye Turco Tradicional",
+    "newProduct": "NUEVO PRODUCTO",
+    "subtitle": "Algodón de Azúcar Hecho a Mano, Receta Auténtica",
+    "description": "Experimenta el delicado arte del Pismaniye turco tradicional, una confección centenaria hecha con harina fina y azúcar, hilada a mano en hilos etéreos como algodón. Esta auténtica delicia dulce se derrite instantáneamente en tu lengua, ofreciendo una textura única y dulzura sutil que ha sido apreciada durante generaciones en Turquía.",
+    "features": {
+      "traditional": "Receta Tradicional",
+      "handSpun": "Hecho a Mano",
+      "authentic": "Auténtico Turco",
+      "premium": "Calidad Premium"
+    },
+    "seo": {
+      "title": "Pismaniye Turco Tradicional - Auténtico Algodón de Azúcar Hecho a Mano",
+      "description": "Descubre el auténtico Pismaniye turco, algodón de azúcar hecho a mano con métodos tradicionales. Confección delicada y dulce que se derrite en tu lengua.",
+      "keywords": "pismaniye, dulce turco, algodón de azúcar, dulces tradicionales, confección turca, dulce hecho a mano"
+    }
+  },
+  "cart": {
+    "addedToCart": "¡Añadido al carrito!",
+    "proceedToPayment": "Proceder al pago",
+    "continueToPayment": "Completa tu compra",
+    "inStock": "En stock - Entrega rápida",
+    "sizeSelection": "Selección de tamaño",
+    "quantity": "Cantidad",
+    "totalAmount": "Importe total",
+    "packageSize": "Tamaño del paquete",
+    "premiumPack": "Paquete Premium"
+  },
+  "returns": {
+    "title": "Devoluciones y Reembolsos",
+    "subtitle": "Política de devoluciones para productos alimentarios y pedidos anticipados",
+    "lastUpdated": "Última actualización",
+    "seo": {
+      "title": "Política de Devoluciones - Seguridad Alimentaria y Condiciones de Devolución Minikauppa",
+      "description": "Comprende la política de devoluciones de Minikauppa para productos alimentarios, pedidos anticipados y condiciones de reembolso. Incluye pautas de seguridad alimentaria."
+    },
+    "notice": {
+      "title": "Aviso Importante - Sistema de Pedidos Anticipados",
+      "preorder": "Todos los pedidos a través de nuestro sitio web son pedidos anticipados. Contactamos a los clientes para confirmar disponibilidad, precios y detalles de entrega antes de procesar cualquier pago o envío.",
+      "contact": "Dado que no se envían productos sin confirmación previa, la mayoría de situaciones de devolución se pueden evitar a través de nuestro proceso de consulta de pedidos anticipados."
+    },
+    "policy": {
+      "title": "Resumen de la Política de Devoluciones",
+      "description": "Debido a la naturaleza de los productos alimentarios y las regulaciones sanitarias, nuestra política de devoluciones se rige por los estándares de seguridad alimentaria y las regulaciones de la UE. Estamos comprometidos con la satisfacción del cliente mientras mantenemos los más altos estándares de seguridad."
+    },
+    "conditions": {
+      "title": "Condiciones de Devolución",
+      "foodSafety": {
+        "title": "Restricciones de Seguridad Alimentaria",
+        "description": "Por razones de salud y seguridad, ciertos productos alimentarios no pueden ser devueltos una vez enviados:",
+        "nonReturnable": {
+          "title": "Artículos no retornables",
+          "opened": "Productos con envases abiertos o dañados",
+          "consumed": "Productos parcialmente consumidos",
+          "expired": "Productos que han pasado su fecha de caducidad",
+          "contaminated": "Productos expuestos a contaminantes o almacenados incorrectamente"
+        }
+      },
+      "acceptable": {
+        "title": "Devoluciones Aceptables",
+        "description": "Aceptaremos devoluciones y proporcionaremos reembolsos en las siguientes situaciones:",
+        "cases": {
+          "title": "Casos de devolución válidos",
+          "damaged": "Productos dañados durante el envío (con evidencia fotográfica)",
+          "wrong": "Productos incorrectos enviados por nuestro error",
+          "defective": "Productos defectuosos o deteriorados al llegar",
+          "expired": "Productos que llegaron ya caducados"
+        }
+      }
+    },
+    "process": {
+      "title": "Proceso de Devolución",
+      "step1": {
+        "title": "Contáctanos Primero",
+        "description": "Envía un email o llama dentro de las 48 horas de la entrega"
+      },
+      "step2": {
+        "title": "Proporciona Detalles",
+        "description": "Incluye fotos, información del pedido y descripción del problema"
+      },
+      "step3": {
+        "title": "Espera Instrucciones",
+        "description": "Te proporcionaremos instrucciones específicas de devolución y detalles del reembolso"
+      }
+    },
+    "information": {
+      "title": "Información Requerida para Devolución",
+      "description": "Al contactarnos sobre una devolución, por favor proporciona la siguiente información para acelerar el proceso:",
+      "required": {
+        "title": "Detalles Requeridos",
+        "orderNumber": "Número de pedido o referencia",
+        "orderDate": "Fecha del pedido y entrega",
+        "products": "Productos específicos afectados",
+        "reason": "Razón detallada para la devolución",
+        "photos": "Fotos claras de productos y embalaje",
+        "contact": "Método de contacto preferido para la resolución"
+      }
+    },
+    "timeframes": {
+      "title": "Plazos de Devolución",
+      "reporting": {
+        "title": "Reportar Problemas",
+        "description": "Todos los problemas deben reportarse dentro de las 48 horas de la entrega. Esto nos asegura que podamos abordar los problemas rápidamente y mantener los estándares de calidad del producto.",
+        "note": "Crítico",
+        "noteContent": "La seguridad alimentaria requiere un reporte rápido de cualquier problema de calidad."
+      },
+      "processing": {
+        "title": "Procesar Devoluciones",
+        "description": "Una vez que recibamos tu solicitud de devolución con la información requerida, buscamos resolver el problema dentro de 2-3 días laborables.",
+        "note": "Resolución Rápida",
+        "noteContent": "La mayoría de problemas se resuelven dentro de 24 horas durante horario comercial."
+      }
+    },
+    "refunds": {
+      "title": "Política de Reembolsos",
+      "description": "Los reembolsos se procesan según el método de pago utilizado y la naturaleza de la devolución:",
+      "eligible": {
+        "title": "El Reembolso Incluye",
+        "productCost": "Costo completo del producto",
+        "originalShipping": "Costos de envío original (si es nuestro error)",
+        "taxes": "Todos los impuestos y tarifas aplicables"
+      },
+      "notEligible": {
+        "title": "No Reembolsable",
+        "returnShipping": "Costos de envío de devolución (a menos que sea nuestro error)",
+        "processing": "Tarifas de procesamiento de pago",
+        "convenience": "Devoluciones por conveniencia o cambio de opinión"
+      },
+      "processing": {
+        "title": "Tiempo de Procesamiento",
+        "description": "3-5 días laborables después de la aprobación. Los reembolsos aparecen como crédito en tu método de pago original."
+      }
+    },
+    "shipping": {
+      "title": "Envío de Devolución",
+      "description": "Los costos de envío de devolución y responsabilidades dependen de la razón de la devolución:",
+      "responsibilities": {
+        "title": "Responsabilidad del Envío",
+        "company": {
+          "title": "Pagamos el Envío Cuando",
+          "defective": "Los productos están defectuosos o deteriorados",
+          "wrong": "Se enviaron artículos incorrectos",
+          "damaged": "Ocurrió daño durante el envío"
+        },
+        "customer": {
+          "title": "El Cliente Paga Cuando",
+          "change": "Cambio de opinión (raro para productos alimentarios)",
+          "satisfaction": "Preferencias de gusto personal",
+          "convenience": "Devoluciones por conveniencia (si se permite)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Información de Contacto para Devoluciones",
+      "returns": {
+        "title": "Departamento de Devoluciones",
+        "hours": "Disponible Lun-Vie, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "¿Necesitas Ayuda?",
+        "description": "Nuestro equipo de servicio al cliente está aquí para ayudar a resolver cualquier problema de manera rápida y justa.",
+        "email": "Email de Devoluciones",
+        "call": "Llamar Ahora"
+      }
+    },
+    "finalNote": {
+      "title": "Satisfacción del Cliente",
+      "content": "Aunque las regulaciones de seguridad alimentaria limitan nuestra capacidad de aceptar ciertas devoluciones, estamos comprometidos con la satisfacción del cliente. La mayoría de problemas se pueden resolver a través de nuestro proceso de consulta de pedidos anticipados. Respaldamos la calidad de nuestros productos y trabajaremos contigo para encontrar una solución justa."
+    }
+  }
+}

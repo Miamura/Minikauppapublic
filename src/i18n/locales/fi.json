@@ -1,0 +1,1231 @@
+{
+  "footer": {
+    "ourProducts": "Tuotteemme",
+    "description": "Premium-luomutuotteita ympäri maailmaa. Käsin valittuja laadukkaita raaka-aineita terveytesi ja hyvinvointisi tueksi.",
+    "address": "Helsinki, Suomi",
+    "hours": "Ma-Pe: 9:00-17:00",
+    "quickLinks": "Pikalinkit",
+    "contact": "Ota yhteyttä",
+    "about": "Tietoa meistä",
+    "faq": "UKK",
+    "shipping": "Toimitustiedot",
+    "returns": "Palautukset",
+    "orderInfo": "Tilaustiedot",
+    "maxQuantity": "Tilausrajat",
+    "maxQuantityText": "Enintään 99 tuotetta per tilaus",
+    "bulkOrders": "Tukkutilaukset",
+    "bulkOrdersText": "Yli 100 tuotetta, ota yhteyttä erikoishinnoittelua varten",
+    "preOrders": "Ennakkotilaukset",
+    "preOrdersText": "Kaikki tilaukset ovat ennakkotilauksia, otamme sinuun yhteyttä",
+    "rights": "Kaikki oikeudet pidätetään.",
+    "privacy": "Tietosuojakäytäntö",
+    "terms": "Käyttöehdot",
+    "cookies": "Evästekäytäntö"
+  },
+  "about": {
+    "title": "Tietoa Minikaupasta",
+    "subtitle": "Premium-luomutuotteita ympäri maailmaa",
+    "seo": {
+      "title": "Tietoa Minikaupasta - Premium-luomutuotteet ja hyvinvointiruoat",
+      "description": "Tutustu Minikaupan missioon tuoda premium-luomutuotteita ympäri maailmaa. Laatua, hyvinvointia ja aitoja makuja.",
+      "keywords": "tietoa minikaupasta, luomutuotteet, premium-ruoat, hyvinvointi, laadukkaat raaka-aineet"
+    },
+    "story": {
+      "title": "Tarinamme",
+      "content": "Minikauppa perustettiin yksinkertaisella missiolla: tuoda sinulle parhaita luomu- ja premium-tuotteita ympäri maailmaa. Uskomme, että laadukkaat raaka-aineet ja perinteiset menetelmät luovat aidommat ja terveellisimmät ruokakokemukset. Itä-Euroopan ylänköjen luomutattariteetä perinteiseen turkkilaiseen pişmaniyeen, jonka valmistavat mestarikäsityöläiset – jokainen kokoelmamme tuote on huolellisesti valittu poikkeuksellisen laadun ja aidon maun perusteella."
+    },
+    "values": {
+      "title": "Arvomme",
+      "quality": {
+        "title": "Premium-laatu",
+        "content": "Hankimme vain parhaita raaka-aineita ja tuotteita, työskennellen suoraan luotettujen toimittajien kanssa, jotka jakavat sitoutumisemme erinomaisuuteen."
+      },
+      "authenticity": {
+        "title": "Aidot perinteet",
+        "content": "Kunnioitamme perinteisiä menetelmiä ja reseptejä, säilyttäen aidot maut ja tekniikat, jotka on siirretty sukupolvelta toiselle."
+      },
+      "sustainability": {
+        "title": "Kestävä hankinta",
+        "content": "Priorisoimme ympäristövastuullista hankintaa ja tuemme tuottajia, jotka välittävät planeetasta ja yhteisöistään."
+      },
+      "wellness": {
+        "title": "Terveys ja hyvinvointi",
+        "content": "Jokainen tarjoamamme tuote on valittu terveytesi ja hyvinvointisi mielessä pitäen, tarjoten luonnollista ja terveellistä ravintoa."
+      },
+      "global": {
+        "title": "Globaali hankinta",
+        "content": "Hankimme aitoja tuotteita niiden alkuperämaista, työskennellen suoraan perinteisten tuottajien kanssa maailmanlaajuisesti."
+      },
+      "personal": {
+        "title": "Henkilökohtainen palvelu",
+        "content": "Tarjoamme henkilökohtaista asiakaspalvelua ja rakennamme kestäviä suhteita asiakkaisiimme maailmanlaajuisesti."
+      },
+      "care": {
+        "title": "Huolenpito ja tarkkuus",
+        "content": "Jokainen tilaus saa täyden huomiomme valinnasta toimitukseen, varmistaen täydellisen tyytyväisyytesi."
+      }
+    },
+    "products": {
+      "title": "Tuotteemme",
+      "organic": {
+        "title": "Luomutattaritee",
+        "description": "Premium-kofeiiniton yrttitee Itä-Euroopan ylänköiltä, rikas antioksidanteista ja hyvinvointieduista."
+      },
+      "nuts": {
+        "title": "Premium-pähkinäsekoitus",
+        "description": "Taidokkaasti paahdettu valikoima manteleita, cashewpähkinöitä, saksanpähkinöitä ja hasselpähkinöitä, täydellinen terveelliseen naposteluun."
+      },
+      "sweets": {
+        "title": "Perinteinen turkkilainen pişmaniye",
+        "description": "Aito käsin kehrätty hattaramainen makeinen, valmistettu perinteisin menetelmin, herkullinen turkkilainen erikoisuus."
+      }
+    },
+    "mission": {
+      "title": "Missiomme",
+      "content": "Tehdä premium-, aito- ja terveellisistä tuotteista kaikkien saatavilla samalla tukien perinteisiä tuottajia ja kestäviä käytäntöjä maailmanlaajuisesti."
+    },
+    "team": {
+      "title": "Tiimimme",
+      "content": "Olemme intohimoinen tiimi ruokaharrastajia, hyvinvoinnin puolestapuhujia ja laatuasiantuntijoita, jotka ovat omistautuneet tuomaan sinulle parhaita tuotteita ympäri maailmaa. Tiimimme testaa ja hyväksyy henkilökohtaisesti jokaisen tarjoamamme tuotteen."
+    }
+  },
+  "contact": {
+    "title": "Ota yhteyttä",
+    "subtitle": "Ota yhteyttä tukkutilauksista, erikoistoiveista tai kysymyksistä",
+    "seo": {
+      "title": "Ota yhteyttä - Minikauppa tukkutilaukset ja erikoistoiveet",
+      "description": "Ota yhteyttä Minikauppaan yli 99 tuotteen tukkutilauksista, erikoistuotetoiveista ja ennakkotilaustiedoista. Nopea vastaus taattu."
+    },
+    "email": {
+      "title": "Lähetä sähköpostia",
+      "description": "Vastaamme 24 tunnin sisällä"
+    },
+    "phone": {
+      "title": "Soita meille",
+      "description": "Ma-Pe, 9:00-17:00 EET"
+    },
+    "address": {
+      "title": "Käy luonamme",
+      "street": "Yrityspuisto, Suite 100",
+      "city": "00100 Helsinki, Suomi"
+    },
+    "hours": {
+      "title": "Aukioloajat",
+      "weekdays": "Ma-Pe: 9:00-17:00",
+      "weekend": "La-Su: Suljettu"
+    },
+    "bulk": {
+      "title": "Tukkutilaukset",
+      "description": "Erikoishinnoittelu ja ehdot suurille tilauksille:",
+      "minimum": "Vähintään 100 tuotetta",
+      "discount": "Määräalennukset saatavilla",
+      "shipping": "Ilmainen toimitus tukkutilauksille"
+    },
+    "form": {
+      "title": "Lähetä meille viesti",
+      "success": "Viesti lähetetty!",
+      "successMessage": "Otamme sinuun yhteyttä pian.",
+      "orderType": "Tilaustyyppi",
+      "bulkOrder": "Tukkutilaus (100+ tuotetta)",
+      "bulkOrderDesc": "Erikoishinnoittelu suurille määrille",
+      "preOrder": "Ennakkotilaustiedot",
+      "preOrderDesc": "Saat ilmoituksen kun tuotteet ovat saatavilla",
+      "name": "Koko nimi",
+      "namePlaceholder": "Syötä koko nimesi",
+      "email": "Sähköpostiosoite",
+      "emailPlaceholder": "sinun@sahkoposti.fi",
+      "subject": "Aihe",
+      "subjectPlaceholder": "Miten voimme auttaa?",
+      "message": "Viesti",
+      "messagePlaceholder": "Kerro tarpeistasi, määrävaatimuksista tai kysymyksistäsi...",
+      "submit": "Lähetä viesti"
+    }
+  },
+  "privacy": {
+    "title": "Tietosuojakäytäntö",
+    "subtitle": "Miten keräämme, käytämme ja suojaamme henkilötietojasi",
+    "lastUpdated": "Viimeksi päivitetty",
+    "seo": {
+      "title": "Tietosuojakäytäntö - Minikauppa tietosuoja ja GDPR-yhteensopivuus",
+      "description": "Lue miten Minikauppa suojaa yksityisyyttäsi. GDPR-yhteensopiva tietosuojakäytäntö, joka kattaa tietojen keräämisen, käytön ja oikeutesi."
+    },
+    "introduction": {
+      "title": "Johdanto",
+      "content": "Minikauppa Oy ('me', 'meidän') on sitoutunut suojaamaan ja kunnioittamaan yksityisyyttäsi. Tämä tietosuojakäytäntö selittää, miten keräämme, käytämme ja suojaamme henkilötietojasi, kun vierailet verkkosivustollamme tai käytät palveluitamme. Sijaitsemme Suomessa ja noudatamme yleistä tietosuoja-asetusta (GDPR) ja Suomen tietosuojalakeja."
+    },
+    "collection": {
+      "title": "Keräämämme tiedot",
+      "personal": {
+        "title": "Henkilötiedot",
+        "name": "Koko nimi ja yhteystiedot",
+        "email": "Sähköpostiosoite viestintää ja tilauksia varten",
+        "phone": "Puhelinnumero tilauspäivityksiä ja asiakaspalvelua varten",
+        "address": "Toimitusosoite toimitusta varten"
+      },
+      "order": {
+        "title": "Tilaustiedot",
+        "products": "Tilatut tuotteet ja määrät",
+        "quantity": "Tilaustoiveet ja erikoispyynnöt",
+        "shipping": "Toimitus- ja kuljetustiedot",
+        "communication": "Viestintähistoria ja asiakaspalveluvuorovaikutukset"
+      }
+    },
+    "usage": {
+      "title": "Miten käytämme tietojasi",
+      "processOrders": "Käsittelemme ja täytämme ennakkotilauksesi ja ostoksesi",
+      "communication": "Viestimme kanssasi tilauksistasi ja tarjoamme asiakastukea",
+      "shipping": "Järjestämme tuotteidesi toimituksen ja kuljetuksen",
+      "customerService": "Tarjoamme asiakaspalvelua ja ratkaisemme mahdolliset ongelmat",
+      "improvements": "Parannamme palveluitamme ja verkkosivustomme toiminnallisuutta"
+    },
+    "protection": {
+      "title": "Tietosuoja ja turvallisuus",
+      "content": "Toteutamme asianmukaiset tekniset ja organisatoriset toimenpiteet henkilötietojesi turvallisuuden varmistamiseksi. Tietosi säilytetään turvallisesti ja pääsy on rajoitettu vain valtuutetulle henkilökunnalle.",
+      "measures": "Turvatoimenpiteet sisältävät",
+      "ssl": "SSL-salaus kaikelle tiedonsiirrolla",
+      "secure": "Turvalliset palvelimet ja tietokannat säännöllisillä varmuuskopioilla",
+      "limited": "Rajoitetut pääsynhallintamenetelmät ja henkilökunnan koulutus",
+      "regular": "Säännölliset tietoturvatarkastukset ja päivitykset"
+    },
+    "sharing": {
+      "title": "Kolmansien osapuolien jakaminen",
+      "content": "Emme myy, vaihda tai muuten siirrä henkilötietojasi kolmansille osapuolille paitsi alla kuvatulla tavalla. Voimme jakaa tietojasi luotettujen palveluntarjoajien kanssa, jotka auttavat meitä liiketoimintamme hoitamisessa.",
+      "partners": "Palvelukumppaneihin kuuluvat",
+      "partnersList": "Posti (toimitus), maksunvälittäjät ja sähköpostipalveluntarjoajat"
+    },
+    "rights": {
+      "title": "Oikeutesi (GDPR)",
+      "access": {
+        "title": "Oikeus pääsyyn",
+        "content": "Pyydä kopio hallussamme olevista henkilötiedoistasi"
+      },
+      "correction": {
+        "title": "Oikeus oikaisuun",
+        "content": "Pyydä virheellisten henkilötietojen korjaamista"
+      },
+      "deletion": {
+        "title": "Oikeus poistamiseen",
+        "content": "Pyydä henkilötietojesi poistamista"
+      },
+      "objection": {
+        "title": "Oikeus vastustaa",
+        "content": "Vastusta henkilötietojesi käsittelyä"
+      }
+    },
+    "contact": {
+      "title": "Ota yhteyttä tietosuoja-asioissa",
+      "dataController": "Rekisterinpitäjä",
+      "questions": "Tietosuojakysymyksiä?",
+      "questionsContent": "Jos sinulla on kysymyksiä tästä tietosuojakäytännöstä tai siitä, miten käsittelemme henkilötietojasi, älä epäröi ottaa meihin yhteyttä.",
+      "contactUs": "Ota yhteyttä"
+    }
+  },
+  "terms": {
+    "title": "Käyttöehdot",
+    "subtitle": "Palveluidemme käytön oikeudelliset ehdot",
+    "lastUpdated": "Viimeksi päivitetty",
+    "seo": {
+      "title": "Käyttöehdot - Minikauppa oikeudelliset ehdot ja säännöt",
+      "description": "Lue Minikaupan käyttöehdot, jotka kattavat ennakkotilaukset, toimituksen, maksuehdot ja asiakkaan vastuut."
+    },
+    "acceptance": {
+      "title": "Ehtojen hyväksyminen",
+      "content": "Käyttämällä Minikaupan verkkosivustoa ja palveluja hyväksyt ja sitoudut noudattamaan tämän sopimuksen ehtoja. Jos et suostu noudattamaan tämän sopimuksen ehtoja, sinulla ei ole lupaa käyttää tätä verkkosivustoa ja palveluitamme."
+    },
+    "company": {
+      "title": "Yritystiedot",
+      "name": "Yrityksen nimi",
+      "address": "Rekisteröity osoite",
+      "businessId": "Y-tunnus",
+      "vatNumber": "ALV-numero",
+      "email": "Sähköposti",
+      "phone": "Puhelin"
+    },
+    "products": {
+      "title": "Tuotteet ja palvelut",
+      "description": "Erikoistumme premium-luomu- ja erikoiselintarvikkeisiin, jotka on hankittu ympäri maailmaa. Kaikki tuotteet on huolellisesti valittu laadun ja aitouden perusteella.",
+      "organic": {
+        "title": "Luomuteet",
+        "description": "Premium-kofeiinitonnat yrttiteet"
+      },
+      "nuts": {
+        "title": "Premium-pähkinät",
+        "description": "Korkealaatuiset pähkinäsekoitukset ja terveelliset välipalat"
+      },
+      "sweets": {
+        "title": "Perinteiset makeiset",
+        "description": "Aidot turkkilaiset ja eurooppalaiset makeiset"
+      }
+    },
+    "preorders": {
+      "title": "Ennakkotilausjärjestelmä",
+      "important": "Tärkeää: Kaikki tilaukset ovat ennakkotilauksia",
+      "process": "Otamme yhteyttä asiakkaisiin ennakkotilauspyyntöjen vastaanottamisen jälkeen",
+      "contact": "Saatavuus ja hinnoittelu vahvistetaan sähköpostitse tai puhelimitse",
+      "availability": "Tuotteet eivät välttämättä ole aina heti saatavilla",
+      "pricing": "Lopullinen hinnoittelu voi vaihdella nykyisten markkinaolosuhteiden mukaan",
+      "cancellation": "Ennakkotilaukset voidaan peruuttaa ennen lopullista vahvistusta"
+    },
+    "pricing": {
+      "title": "Hinnoittelu ja maksaminen",
+      "structure": {
+        "title": "Hintarakenne",
+        "euro": "Kaikki hinnat on ilmoitettu euroissa (€) sisältäen ALV:n tarvittaessa",
+        "vat": "ALV-prosentit vaihtelevat kohdemaan mukaan EU:n sisällä",
+        "shipping": "Toimituskulut lasketaan erikseen kohteen perusteella",
+        "changes": "Hinnat voivat muuttua ilman ennakkoilmoitusta"
+      },
+      "methods": {
+        "title": "Maksutavat",
+        "description": "Turvallinen maksunkäsittely luotettujen rahoituskumppaneiden kautta. Maksu veloitetaan vasta tilauksen vahvistamisen jälkeen."
+      }
+    },
+    "shipping": {
+      "title": "Toimitus ja kuljetus",
+      "coverage": {
+        "title": "Toimitusalue",
+        "description": "Toimitamme kaikkialle Eurooppaan Postin (Suomen Posti) kautta vaihtelevilla hinnoilla kohteen mukaan:"
+      },
+      "zones": {
+        "baltic": "Baltian maat (Viro, Latvia, Liettua)",
+        "balticPrice": "Alkaen 9,90 € (1-2 arkipäivää)",
+        "europe": "Euroopan unioni",
+        "europePrice": "Alkaen 19,90 € (3-7 arkipäivää)"
+      },
+      "responsibility": {
+        "title": "Toimitusvastuut",
+        "packaging": "Varmistamme turvallisen pakkauksen kaikille lähetyksille",
+        "carrier": "Toimituksen hoitaa Posti ja heidän kumppaniverkostonsa",
+        "tracking": "Seurantatiedot toimitetaan kaikille lähetyksille",
+        "damage": "Ilmoita toimitusvaurioista 48 tunnin kuluessa toimituksesta"
+      }
+    },
+    "limits": {
+      "title": "Tilausrajat ja rajoitukset",
+      "quantity": {
+        "title": "Määrärajat",
+        "description": "Enintään 99 tuotetta per tilaus verkkosivustomme kautta"
+      },
+      "bulk": {
+        "title": "Tukkutilaukset",
+        "description": "Yli 99 tuotteen tilaukset vaativat erikoiskäsittelyä - ota yhteyttä suoraan"
+      },
+      "availability": {
+        "title": "Tuotteiden saatavuus",
+        "description": "Tuotteet ovat saatavuuden ja kausivaihteluiden alaisia"
+      }
+    },
+    "customer": {
+      "title": "Asiakkaan vastuut",
+      "accurate": "Anna tarkat yhteystiedot ja toimitusosoite",
+      "communication": "Vastaa nopeasti tilausvahvistuksiin ja viesteihin",
+      "inspection": "Tarkasta tuotteet toimituksen yhteydessä ja ilmoita ongelmista nopeasti",
+      "compliance": "Noudata paikallisia tuontisäännöksiä ja tullivaatimuksia",
+      "respectful": "Ylläpidä kunnioittavaa viestintää tiimimme kanssa"
+    },
+    "liability": {
+      "title": "Vastuunrajoitus",
+      "general": "Vastuumme on rajoitettu Suomen lain sallimaan enimmäismäärään. Pyrimme tarjoamaan erinomaista palvelua, mutta emme voi taata keskeytyksetöntä saatavuutta.",
+      "limitations": {
+        "title": "Erityiset rajoitukset",
+        "indirect": "Emme ole vastuussa epäsuorista, satunnaisista tai seurannaisvahingoista",
+        "delays": "Toimitusviivestyksistä, jotka eivät ole hallinnassamme (sää, tulli, kuljettajaongelmat)",
+        "thirdParty": "Kolmansien osapuolien palveluntarjoajien toimista tai laiminlyönneistä",
+        "maximum": "Kokonaisvastuu rajoitettu tilauksen arvoon"
+      }
+    },
+    "changes": {
+      "title": "Ehtojen muutokset",
+      "content": "Pidätämme oikeuden muuttaa näitä ehtoja milloin tahansa. Muutokset julkaistaan tällä sivulla päivitetyllä versiointipäivämäärällä. Palveluidemme jatkuva käyttö merkitsee muutettujen ehtojen hyväksymistä."
+    },
+    "law": {
+      "title": "Sovellettava laki",
+      "content": "Näihin ehtoihin sovelletaan Suomen lakia ja mahdolliset riidat ratkaistaan Suomen tuomioistuimissa. Pyrimme ratkaisemaan kaikki asiat sovinnollisesti suoran viestinnän kautta.",
+      "jurisdiction": "Tuomioistuin",
+      "courts": "Helsingin käräjäoikeus, Suomi",
+      "disputes": "Riitojenratkaisu",
+      "resolution": "Ensisijaisesti suora neuvottelu, tarvittaessa sovittelu"
+    },
+    "contact": {
+      "title": "Yhteystiedot",
+      "content": "Jos sinulla on kysymyksiä näistä käyttöehdoista, ota yhteyttä alla olevien tietojen kautta:",
+      "email": "Lähetä sähköpostia",
+      "phone": "Soita meille"
+    }
+  },
+  "cookies": {
+    "title": "Evästekäytäntö",
+    "subtitle": "Miten käytämme evästeitä parantaaksemme selailukokemustasi",
+    "lastUpdated": "Viimeksi päivitetty",
+    "seo": {
+      "title": "Evästekäytäntö - Minikauppa verkkosivuston evästeet ja seuranta",
+      "description": "Lue miten Minikauppa käyttää evästeitä parantaakseen verkkosivustokokemustasi. Hallinnoi evästeasetuksiasi ja yksityisyysasetuksiasi."
+    },
+    "what": {
+      "title": "Mitä evästeet ovat?",
+      "content": "Evästeet ovat pieniä tekstitiedostoja, jotka tallennetaan laitteellesi, kun vierailet verkkosivustollamme. Ne auttavat meitä tarjoamaan sinulle paremman selailukokemuksen muistamalla asetuksesi ja mahdollistamalla verkkosivuston toiminnallisuuden. Evästeet eivät sisällä mitään henkilökohtaisesti tunnistavaa tietoa."
+    },
+    "usage": {
+      "title": "Miten käytämme evästeitä",
+      "description": "Käytämme evästeitä parantaaksemme kokemustasi verkkosivustollamme, muistaaksemme asetuksesi ja tarjotaksemme olennaista tietoa.",
+      "note": "Tärkeää",
+      "noteContent": "Toimimme tällä hetkellä minimaalisilla evästeillä. Suurin osa toiminnallisuudesta on asiakaspuolella ilman seurantaa."
+    },
+    "types": {
+      "title": "Käyttämämme evästetyypit",
+      "essential": {
+        "title": "Välttämättömät evästeet",
+        "status": "Aina aktiivinen",
+        "description": "Nämä evästeet ovat välttämättömiä verkkosivuston asianmukaiselle toiminnalle. Niitä ei voi poistaa käytöstä, koska ne ovat olennaisia verkkosivuston perustoiminnallisuudelle.",
+        "examples": {
+          "title": "Esimerkkejä ovat",
+          "language": "Kieliasetus (tallennettu paikallisesti)",
+          "session": "Istunnonhallinta lomakkeille",
+          "cart": "Ostoskorin toiminnallisuus (paikallinen tallennus)",
+          "security": "Perusturvallisuus ja petosten estäminen"
+        }
+      },
+      "functional": {
+        "title": "Toiminnalliset evästeet",
+        "status": "Tällä hetkellä pois käytöstä",
+        "description": "Nämä evästeet parantavat toiminnallisuutta ja personointia. Ne voivat olla meidän tai kolmansien osapuolien palveluntarjoajien asettamia.",
+        "examples": {
+          "title": "Esimerkkejä olisivat",
+          "preferences": "Laajennetut käyttäjäasetukset",
+          "location": "Sijaintiin perustuvat palveluparannukset",
+          "accessibility": "Esteettömyysominaisuuksien asetukset",
+          "forms": "Lomakekenttien esitäyttö"
+        }
+      },
+      "analytics": {
+        "title": "Analytiikkaevästeet",
+        "status": "Tällä hetkellä pois käytöstä",
+        "description": "Nämä auttaisivat meitä ymmärtämään, miten kävijät käyttävät verkkosivustoamme keräämällä anonyymiä tietoa liikennemalleista ja käyttäjäkäyttäytymisestä.",
+        "examples": {
+          "title": "Esimerkkejä olisivat",
+          "visitors": "Kävijöiden ja sivukatseluiden määrä",
+          "popular": "Suosituimmat sivut ja tuotteet",
+          "performance": "Verkkosivuston latausajat ja suorituskyky",
+          "errors": "Virheiden seuranta ja virheenkorjaus"
+        }
+      },
+      "marketing": {
+        "title": "Markkinointievästeet",
+        "status": "Ei käytössä",
+        "description": "Emme tällä hetkellä käytä markkinointievästeitä tai seurantapikseleitä mainontaa varten.",
+        "note": "Ei markkinointiseurantaa",
+        "noteContent": "Emme käytä mainontaevästeitä, sosiaalisen median pikseleitä tai markkinoinnin automaatiotyökaluja."
+      }
+    },
+    "duration": {
+      "title": "Evästeiden kesto",
+      "session": {
+        "title": "Istuntoevästeet",
+        "description": "Poistuvat kun suljet selaimesi. Käytetään olennaisiin toimintoihin kuten kielivalintaan ja lomaketietoihin."
+      },
+      "persistent": {
+        "title": "Pysyvät evästeet",
+        "description": "Säilyvät laitteellasi vanhentumiseen tai manuaaliseen poistoon asti. Käytetään asetusten muistamiseen käyntien välillä."
+      }
+    },
+    "management": {
+      "title": "Evästeiden hallinta",
+      "description": "Voit hallita evästeitä selaimesi asetuksista. Huomaa, että tiettyjen evästeiden poistaminen käytöstä voi vaikuttaa verkkosivuston toiminnallisuuteen.",
+      "browsers": {
+        "title": "Selainohjeet",
+        "chrome": "Google Chrome",
+        "chromeInstructions": "Asetukset > Tietosuoja ja turvallisuus > Evästeet",
+        "firefox": "Mozilla Firefox",
+        "firefoxInstructions": "Asetukset > Tietosuoja ja turvallisuus > Evästeet",
+        "safari": "Safari",
+        "safariInstructions": "Asetukset > Tietosuoja > Evästeet",
+        "edge": "Microsoft Edge",
+        "edgeInstructions": "Asetukset > Evästeet ja sivustooikeudet"
+      },
+      "warning": {
+        "title": "Tärkeää",
+        "content": "Välttämättömien evästeiden poistaminen käytöstä voi estää verkkosivuston asianmukaisen toiminnan, mukaan lukien kielivalinta ja lomakkeiden lähetys."
+      }
+    },
+    "thirdParty": {
+      "title": "Kolmansien osapuolien palvelut",
+      "description": "Käytämme vähän kolmansien osapuolien palveluja. Käyttöönoton yhteydessä toimitus- ja maksunkäsittely voi sisältää kumppaneidemme evästeitä.",
+      "services": {
+        "title": "Nykyiset palvelut",
+        "posti": {
+          "title": "Posti (Toimitus)",
+          "description": "Voi käyttää evästeitä toimituskulujen laskemiseen ja pakettien seurantaan"
+        },
+        "payment": {
+          "title": "Maksunkäsittelijät",
+          "description": "Turvalliset maksulomakkeet voivat käyttää evästeitä petosten estämiseen ja tapahtumien käsittelyyn"
+        }
+      }
+    },
+    "updates": {
+      "title": "Evästekäytännön päivitykset",
+      "content": "Voimme päivittää tätä evästekäytäntöä ajoittain käytäntöjemme muutosten tai muiden toiminnallisten, oikeudellisten tai sääntelysyiden vuoksi. Tarkista tämä sivu säännöllisesti päivitysten varalta."
+    },
+    "contact": {
+      "title": "Evästekysymyksiä?",
+      "description": "Jos sinulla on kysymyksiä evästeiden käytöstämme tai tästä evästekäytännöstä, ota yhteyttä:",
+      "email": {
+        "title": "Sähköposti"
+      },
+      "address": {
+        "title": "Osoite"
+      },
+      "button": "Ota yhteyttä"
+    }
+  },
+  "navbar": {
+    "back": "Takaisin",
+    "home": "Etusivu"
+  },
+  "formInput": {
+    "required": "on pakollinen",
+    "invalidEmail": "Syötä kelvollinen sähköpostiosoite",
+    "invalidPhone": "Syötä kelvollinen puhelinnumero",
+    "looksGood": "Näyttää hyvältä!",
+    "validPostalCode": "Syötä kelvollinen postinumero (4-6 numeroa)"
+  },
+  "errorBoundary": {
+    "title": "Jotain meni pieleen",
+    "message": "Pahoittelut, jotain meni pieleen. Päivitä sivu tai yritä myöhemmin uudelleen.",
+    "refresh": "Päivitä sivu"
+  },
+  "loading": {
+    "title": "Ladataan",
+    "message": "Ladataan..."
+  },
+  "payment": {
+    "preOrder": "ENNAKKOTILAUS",
+    "productAmount": "Tuotteiden summa:",
+    "shipping": "Toimitus:",
+    "total": "Yhteensä:",
+    "securePayment": "Turvallinen maksu",
+    "securePaymentDesc": "Voit syöttää tietosi turvallisesti",
+    "secureCheckout": "Turvallinen kassa",
+    "secure": "Turvallinen",
+    "tracked": "Seurattu",
+    "euShipping": "EU-toimitus",
+    "back": "Takaisin",
+    "home": "Etusivu",
+    "theme": "Teema",
+    "selectTheme": "Valitse teema",
+    "customerInfo": "Asiakastiedot",
+    "fullName": "Koko nimi",
+    "fullNamePlaceholder": "Koko nimesi",
+    "email": "Sähköposti",
+    "emailPlaceholder": "esimerkki@sahkoposti.fi",
+    "address": "Osoite",
+    "addressPlaceholder": "Täydellinen osoitteesi",
+    "city": "Kaupunki",
+    "cityPlaceholder": "Kaupunki",
+    "postalCode": "Postinumero",
+    "postalCodePlaceholder": "12345",
+    "phone": "Puhelin",
+    "phonePlaceholder": "+358 123 456 7890",
+    "shippingSelection": "Toimituksen valinta",
+    "shippingInfo": "Toimitustiedot",
+    "viewAllOptions": "Näytä kaikki vaihtoehdot",
+    "completeOrder": "Viimeistele tilaus",
+    "quantity": "Määrä",
+    "totalWeight": "Kokonaispaino",
+    "subtotal": "Välisumma",
+    "inclVAT": "sis. ALV",
+    "country": "Maa",
+    "selectCountry": "Valitse maa",
+    "standardShipping": "Normaalitoimitus",
+    "expressShipping": "Pikatoimitus",
+    "fasterDelivery": "Nopeampi toimitus",
+    "classicPayment": "Perinteinen maksu",
+    "testModeNotice": "* Maksuprosessi on tällä hetkellä testitilassa. Todellinen maksu aktivoituu pian.",
+    "paymentReceived": "Maksu vastaanotettu!",
+    "orderProcessing": "Tilaustasi käsitellään",
+    "productTitle": "Luomutattaritee",
+    "productSubtitle": "Premium-yrttitee, kofeiiniton",
+    "deliveryTime": {
+      "days1-2": "1-2 arkipäivää",
+      "days1-3": "1-3 arkipäivää",
+      "days2-4": "2-4 arkipäivää",
+      "days3-5": "3-5 arkipäivää",
+      "days3-7": "3-7 arkipäivää",
+      "days4-6": "4-6 arkipäivää",
+      "days4-10": "4-10 arkipäivää",
+      "days5-7": "5-7 arkipäivää"
+    },
+    "countries": {
+      "finland": "Suomi",
+      "estonia": "Viro",
+      "latvia": "Latvia",
+      "lithuania": "Liettua",
+      "germany": "Saksa",
+      "austria": "Itävalta",
+      "belgium": "Belgia",
+      "denmark": "Tanska",
+      "france": "Ranska",
+      "netherlands": "Alankomaat",
+      "sweden": "Ruotsi",
+      "norway": "Norja",
+      "ireland": "Irlanti",
+      "luxembourg": "Luxemburg",
+      "italy": "Italia",
+      "spain": "Espanja",
+      "portugal": "Portugali",
+      "greece": "Kreikka",
+      "czechRepublic": "Tšekki",
+      "poland": "Puola",
+      "romania": "Romania",
+      "bulgaria": "Bulgaria",
+      "croatia": "Kroatia",
+      "slovenia": "Slovenia",
+      "slovakia": "Slovakia",
+      "hungary": "Unkari",
+      "cyprus": "Kypros",
+      "malta": "Malta",
+      "unitedKingdom": "Yhdistynyt kuningaskunta",
+      "switzerland": "Sveitsi",
+      "iceland": "Islanti",
+      "liechtenstein": "Liechtenstein",
+      "albania": "Albania",
+      "andorra": "Andorra",
+      "bosniaHerzegovina": "Bosnia ja Hertsegovina",
+      "moldova": "Moldova",
+      "montenegro": "Montenegro",
+      "northMacedonia": "Pohjois-Makedonia",
+      "serbia": "Serbia",
+      "turkey": "Turkki",
+      "ukraine": "Ukraina",
+      "kosovo": "Kosovo"
+    },
+    "customsNote": "Tulli/ALV vastaanottajan maksettavana",
+    "packageSize": "Paketin koko:",
+    "packageSizeInfo": "Lasketaan automaattisesti määrän perusteella",
+    "alert": {
+      "initializeFailed": "Maksun alustaminen epäonnistui. Yritä uudelleen.",
+      "paymentFailed": "Maksu epäonnistui: {error}"
+    },
+    "klarnaInfo": {
+      "title": "Maksa turvallisesti Klarnalla",
+      "description": "Luotto-/pankkikortit, pankkisiirto tai Maksa myöhemmin -vaihtoehdot saatavilla."
+    },
+    "securityNotice": "Maksutietosi on salattu ja turvallinen",
+    "paymentSection": "Maksu",
+    "productBadge": "100% Tattaritee",
+    "businessDays": "arkipäivää",
+    "perPackage": "per pakkaus"
+  },
+  "shippingModal": {
+    "title": "Toimitustiedot",
+    "subtitle": "Toimitus Suomesta Eurooppaan",
+    "packageInfo": {
+      "title": "Pakettitiedot",
+      "category": "Pakettikategoria:",
+      "categoryValue": "XXS (3 x 25 x 35 cm, max. 2 kg)",
+      "minSize": "Minimikoko:",
+      "minSizeValue": "3 x 15 x 25 cm",
+      "weight": "Paino:",
+      "weightValue": "100g (vähimmäisvaatimus täytetty)",
+      "vat": "ALV:",
+      "vatValue": "0% EU:n ulkopuolisille maille"
+    },
+    "shippingRatesTitle": "Toimituskulut ja toimitusajat",
+    "zones": {
+      "baltic": {
+        "name": "Baltian maat",
+        "countries": "Viro, Latvia, Liettua",
+        "deliveryTime": "1-2 arkipäivää"
+      },
+      "zone1": {
+        "name": "Vyöhyke 1",
+        "countries": "Saksa, Itävalta, Belgia, Tanska, Ranska, Alankomaat, Ruotsi, Norja",
+        "deliveryTime": "3-5 arkipäivää"
+      },
+      "zone2": {
+        "name": "Vyöhyke 2",
+        "countries": "Italia, Espanja, Portugali, Kreikka, Tšekki, Puola",
+        "deliveryTime": "4-6 arkipäivää"
+      },
+      "zone3": {
+        "name": "Vyöhyke 3-4",
+        "countries": "Itä-Eurooppa ja muut kaukaiset Euroopan maat",
+        "deliveryTime": "5-7 arkipäivää"
+      }
+    },
+    "shippingTypes": {
+      "standard": "Normaalitoimitus",
+      "postalParcel": "Postipaketti",
+      "express": "Pikatoimitus",
+      "expressParcel": "Pikapaketti"
+    },
+    "importantNotes": {
+      "title": "Tärkeitä huomautuksia:",
+      "note1": "Käytä OmaPosti-sovellusta tai posti.fi/send edullisimpaan toimitukseen",
+      "note2": "Kaikkia toimituksia voi seurata Ship24-palvelulla",
+      "note3": "Baltian maat ovat edullisin vaihtoehto (9,90 €)",
+      "note4": "Vyöhykkeen 1-2 mailla on keskitason maksut (19,90 € - 22,90 €)"
+    }
+  },
+  "tartaryBuckwheatTea": {
+    "topBar": {
+      "shipsAcrossEurope": "Toimitamme kaikkialle Eurooppaan",
+      "safePaymentWithKlarna": "Turvallinen maksu Klarnalla"
+    },
+    "header": {
+      "brand": "Minikauppa",
+      "benefits": "Hyödyt",
+      "taste": "Maku",
+      "howToBrew": "Valmistusohje",
+      "shipping": "Toimitus",
+      "faq": "UKK"
+    },
+    "hero": {
+      "badge": "100% Tattaritee",
+      "title": "Tattaritee kofeiiniton",
+      "subtitle": "Koe aito paahdettujen tattarisuurimoiden maku. Perinteinen pohjoismainen hyvinvointitee luontaisesti makealla, paahdetulla maulla.",
+      "badges": {
+        "caffeineFree": "Kofeiiniton",
+        "roastedNutty": "Paahdettu ja pähkinäinen",
+        "pack100g": "100g pakkaus"
+      },
+      "price": {
+        "inclVAT": "sis. ALV"
+      },
+      "quantity": "Määrä:",
+      "addToCart": "Lisää ostoskoriin",
+      "premiumQuality": "Premium-laatu"
+    },
+    "trustRow": {
+      "secureCheckout": "Turvallinen maksu",
+      "payWithKlarna": "Maksa Klarnalla",
+      "euWideShipping": "Toimitus koko EU:n alueelle"
+    },
+    "benefits": {
+      "label": "Miksi valita",
+      "title": "Lempeä rituaali, mihin aikaan tahansa",
+      "subtitle": "Luonnollisesti kofeiiniton, rikas antioksidanteista ja täydellinen tietoisiin hetkiin.",
+      "cards": {
+        "caffeineFree": {
+          "title": "Kofeiiniton mukavuus",
+          "description": "Nauti milloin tahansa — aamulla, iltapäivällä tai ennen nukkumaanmenoa — vaikuttamatta uneen."
+        },
+        "mindfulMoments": {
+          "title": "Tietoiset hetket",
+          "description": "Yksinkertainen rituaali hidastaa, hengittää syvään ja nauttia jostakin lämpimästä ja rauhoittavasta."
+        },
+        "naturallyNourishing": {
+          "title": "Luonnollisesti ravitseva",
+          "description": "Valmistettu paahdetuista tattarisuurimoista - terveellinen, kasvipohjainen raaka-aine."
+        },
+        "glutenFree": {
+          "title": "Allergeenihuomautus",
+          "description": "Valmistettu tiloissa, joissa käsitellään myös gluteenia sisältäviä viljoja, soijaa ja pähkinöitä."
+        }
+      }
+    },
+    "taste": {
+      "label": "MAKU JA TUOKSU",
+      "title": "Paahdettu, lämmin, hieman makea",
+      "description": "Kuvittele tuoreiden paahdettujen jyvien lohduttava tuoksu hienovaraisella hunajamaisella makeudella. Tattariteellä on maanläheinen, maadoittava maku, joka on ainutlaatuisen tyydyttävä.",
+      "notes": {
+        "roastedGrain": "Paahdettu jyvä",
+        "honeyUndertones": "Hunajan vivahteet",
+        "nuttyFinish": "Pähkinäinen jälkimaku",
+        "earthyWarmth": "Maanläheinen lämpö"
+      },
+      "servingSuggestions": {
+        "label": "TARJOILUSUOSITUKSET",
+        "hot": "Kuuma — Klassinen ja rauhoittava, täydellinen viihtyisiin iltoihin",
+        "iced": "Jäillä — Virkistävä ja kevyt, ihanteellinen lämpimiin päiviin",
+        "withHoney": "Hunajan tippaa kanssa lisämakeutta varten"
+      }
+    },
+    "howToBrew": {
+      "label": "YKSINKERTAINEN VALMISTUS",
+      "title": "Valmistusohjeet",
+      "subtitle": "Täydellisen kupin valmistaminen on helppoa. Seuraa näitä yksinkertaisia ohjeita herkulliseen juomaan joka kerta.",
+      "steps": {
+        "measure": {
+          "title": "Mittaa",
+          "description": "Lisää 1-2 ruokalusikallista teetä per kuppi (250ml)"
+        },
+        "heatWater": {
+          "title": "Kuumenna vesi",
+          "description": "Kuumenna vesi 90-100°C:een (juuri kiehuvaksi)"
+        },
+        "steep": {
+          "title": "Hautua",
+          "description": "Kaada vesi teen päälle ja anna hautua 3-5 minuuttia"
+        },
+        "enjoy": {
+          "title": "Nauti",
+          "description": "Siivilöi ja nauti kultaisesta, aromaattisesta teestäsi"
+        }
+      },
+      "proTip": {
+        "label": "Ammattivinkki:",
+        "text": "Voit hauduttaa samat teelehdet 2-3 kertaa! Jokainen haudutuslehti tuo esiin hieman erilaisia makuvivahteita."
+      }
+    },
+    "shipping": {
+      "label": "TOIMITUS JA PALAUTUKSET",
+      "title": "Toimitustiedot",
+      "cards": {
+        "europeWide": {
+          "title": "Toimitus kaikkialle Eurooppaan",
+          "description": "Toimitamme kaikkiin EU-maihin. Toimitusajat vaihtelevat kohteen mukaan."
+        },
+        "tracked": {
+          "title": "Seuratut lähetykset",
+          "description": "Kaikki tilaukset sisältävät seurannan, jotta voit seurata pakettisi."
+        },
+        "easyReturns": {
+          "title": "Helpot palautukset",
+          "description": "Etkö ole tyytyväinen? Ota yhteyttä 14 päivän sisällä vaivattomasta palautuksesta."
+        }
+      }
+    },
+    "faq": {
+      "label": "Yleisiä kysymyksiä",
+      "title": "Usein kysytyt kysymykset",
+      "questions": {
+        "whatIsTartaryBuckwheat": {
+          "question": "Mikä on tattaritee?",
+          "answer": "Tattaritee valmistetaan paahdetuista tattarisuurimoista (siemenistä). Se on perinteinen juoma, josta nautitaan kaikkialla Itä-Aasiassa, tunnettu erottuvasta pähkinäisestä, paahdetusta maustaan. Nimestä huolimatta tattari ei liity vehnään, vaan se on itse asiassa siemen kukkivasta kasvista, joka on sukua raparperia."
+        },
+        "containsCaffeine": {
+          "question": "Sisältääkö se kofeiinia?",
+          "answer": "Ei, tattaritee on 100% kofeiiniton. Voit nauttia siitä mihin aikaan päivästä tai yöstä tahansa ilman huolta sen vaikutuksista uneen tai energiatasoihin."
+        },
+        "taste": {
+          "question": "Miltä se maistuu?",
+          "answer": "Tattariteellä on lämmin, paahdettu maku pähkinäisillä vivahteilla ja hienovaraisella luontaisella makeudella, joka muistuttaa hunajaa. Se on maanläheinen ja lohduttava, monet ihmiset kuvailevat sitä samanlaiseksi kuin paahdettu ohra tai paahdettu aamiaismuro."
+        },
+        "glutenFree": {
+          "question": "Onko se gluteeniton?",
+          "answer": "Tattari on luonnollisesti gluteeniton, se on siemen, ei vehnä. Tämä tuote on kuitenkin valmistettu tiloissa, joissa käsitellään myös gluteenia sisältäviä viljoja, soijaa ja pähkinöitä, joten se saattaa sisältää jäämiä näistä allergeeneista"
+        },
+        "shipping": {
+          "question": "Minne toimitatte?",
+          "answer": "Toimitamme kaikkialle Eurooppaan kaikkiin EU-maihin. Toimitusajat vaihtelevat kohteen mukaan. Saat seurantatiedot tilauksen lähettyä, jotta voit seurata pakettisi."
+        },
+        "payment": {
+          "question": "Mitä maksutapoja hyväksytte?",
+          "answer": "Tarjoamme turvallisia maksuja Klarnan kautta, jonka avulla voit maksaa luotto-/pankkikorteilla, pankkisiirrolla tai joustavilla maksuvaihtoehdoilla kuten Maksa myöhemmin. Kaikki tapahtumat on salattu ja turvattu."
+        },
+        "storage": {
+          "question": "Miten minun pitäisi säilyttää teetä?",
+          "answer": "Säilytä tattariteetäsi viileässä, kuivassa paikassa poissa suorasta auringonvalosta. Pidä pakkaus suljettuna käyttökertojen välillä tuoreuden säilyttämiseksi. Asianmukaisesti säilytettynä se pysyy tuoreena jopa 12 kuukautta."
+        }
+      }
+    },
+    "finalCta": {
+      "label": "VALMIS KOKEILEMAAN?",
+      "title": "Tattaritee",
+      "description": "100g • Tattari • Kofeiiniton",
+      "addToCart": "Lisää ostoskoriin",
+      "shippingInfo": "Toimitus kaikkialle Eurooppaan • Turvallinen maksu Klarnalla"
+    },
+    "footer": {
+      "brand": "Minikauppa",
+      "description": "Tuomme muinaisen tattariteen perinteen moderniin elämään. Yksinkertaista, terveellistä ja kestävää.",
+      "quickLinks": {
+        "title": "Pikalinkit",
+        "shop": "Kauppa",
+        "giftSets": "Lahjapaketit",
+        "accessories": "Tarvikkeet",
+        "about": "Tietoa",
+        "contact": "Yhteystiedot",
+        "soon": "Pian"
+      },
+      "legal": {
+        "title": "Laillisuus",
+        "privacyPolicy": "Tietosuojakäytäntö",
+        "termsOfService": "Käyttöehdot",
+        "cookiePolicy": "Evästekäytäntö",
+        "returns": "Palautukset",
+        "shipping": "Toimitus"
+      },
+      "copyright": "© 2026 minikauppa.fi. Kaikki oikeudet pidätetään.",
+      "acceptedPayments": "Hyväksytyt maksutavat:"
+    }
+  },
+  "returns": {
+    "title": "Palautukset ja hyvitykset",
+    "subtitle": "Elintarvikkeiden ja ennakkotilausten palautuskäytäntö",
+    "lastUpdated": "Viimeksi päivitetty",
+    "seo": {
+      "title": "Palautuskäytäntö - Minikauppa elintarviketurvallisuus ja palautusehdot",
+      "description": "Tutustu Minikaupan palautuskäytäntöön elintarvikkeille, ennakkotilauksille ja hyvitysehdoille. Elintarviketurvallisuusohjeet mukana."
+    },
+    "notice": {
+      "title": "Tärkeä huomautus - Ennakkotilausjärjestelmä",
+      "preorder": "Kaikki verkkosivustomme kautta tehdyt tilaukset ovat ennakkotilauksia. Otamme yhteyttä asiakkaisiin vahvistaaksemme saatavuuden, hinnoittelun ja toimitustiedot ennen maksujen tai lähetysten käsittelyä.",
+      "contact": "Koska tuotteita ei lähetetä ilman ennakkovahvistusta, useimmat palautustilanteet voidaan välttää ennakkotilauksen konsultointiprosessin kautta."
+    },
+    "policy": {
+      "title": "Palautuskäytännön yleiskatsaus",
+      "description": "Elintarvikkeiden luonteen ja terveyssäännösten vuoksi palautuskäytäntöämme ohjaavat elintarviketurvallisuusstandardit ja EU-säädökset. Olemme sitoutuneet asiakastyytyväisyyteen säilyttäen korkeimmat turvallisuusstandardit."
+    },
+    "conditions": {
+      "title": "Palautusehdot",
+      "foodSafety": {
+        "title": "Elintarviketurvallisuusrajoitukset",
+        "description": "Terveys- ja turvallisuussyistä tiettyjä elintarvikkeita ei voi palauttaa lähetyksen jälkeen:",
+        "nonReturnable": {
+          "title": "Ei-palautettavat tuotteet",
+          "opened": "Tuotteet, joiden pakkaus on avattu tai vaurioitunut",
+          "consumed": "Osittain kulutetut tuotteet",
+          "expired": "Tuotteet, joiden viimeinen käyttöpäivä on umpeutunut",
+          "contaminated": "Tuotteet, jotka ovat altistuneet saastumiselle tai joita on säilytetty väärin"
+        }
+      },
+      "acceptable": {
+        "title": "Hyväksyttävät palautukset",
+        "description": "Hyväksymme palautuksia ja tarjoamme hyvityksiä seuraavissa tilanteissa:",
+        "cases": {
+          "title": "Kelvolliset palautustapaukset",
+          "damaged": "Toimituksen aikana vaurioituneet tuotteet (valokuvatodisteiden kera)",
+          "wrong": "Väärät tuotteet lähetetty meidän virheestämme",
+          "defective": "Vialliset tai pilaantuneet tuotteet saapuessa",
+          "expired": "Tuotteet, jotka saapuivat jo vanhentuneina"
+        }
+      }
+    },
+    "process": {
+      "title": "Palautusprosessi",
+      "step1": {
+        "title": "Ota ensin yhteyttä",
+        "description": "Lähetä sähköpostia tai soita 48 tunnin kuluessa toimituksesta"
+      },
+      "step2": {
+        "title": "Anna yksityiskohdat",
+        "description": "Sisällytä valokuvat, tilaustiedot ja ongelman kuvaus"
+      },
+      "step3": {
+        "title": "Odota ohjeita",
+        "description": "Annamme tarkat palautusohjeet ja hyvitystiedot"
+      }
+    },
+    "information": {
+      "title": "Vaaditut palautustiedot",
+      "description": "Kun otat yhteyttä palautuksesta, anna seuraavat tiedot prosessin nopeuttamiseksi:",
+      "required": {
+        "title": "Vaaditut tiedot",
+        "orderNumber": "Tilausnumero tai viite",
+        "orderDate": "Tilaus- ja toimituspäivä",
+        "products": "Kyseiset tuotteet",
+        "reason": "Yksityiskohtainen syy palautukselle",
+        "photos": "Selkeät valokuvat tuotteista ja pakkauksesta",
+        "contact": "Ensisijainen yhteydenottotapa ratkaisua varten"
+      }
+    },
+    "timeframes": {
+      "title": "Palautusaikataulut",
+      "reporting": {
+        "title": "Ongelmien ilmoittaminen",
+        "description": "Kaikki ongelmat on ilmoitettava 48 tunnin kuluessa toimituksesta. Tämä varmistaa, että voimme käsitellä ongelmat nopeasti ja ylläpitää tuotteiden laatustandardeja.",
+        "note": "Kriittinen",
+        "noteContent": "Elintarviketurvallisuus vaatii nopean ilmoituksen kaikista laatuongelmista."
+      },
+      "processing": {
+        "title": "Palautusten käsittely",
+        "description": "Kun olemme vastaanottaneet palautuspyyntösi vaadittuine tietoineen, pyrimme ratkaisemaan asian 2-3 arkipäivän kuluessa.",
+        "note": "Nopea ratkaisu",
+        "noteContent": "Useimmat ongelmat ratkaistaan 24 tunnin sisällä aukioloaikoina."
+      }
+    },
+    "refunds": {
+      "title": "Hyvityskäytäntö",
+      "description": "Hyvitykset käsitellään käytetyn maksutavan ja palautuksen luonteen mukaan:",
+      "eligible": {
+        "title": "Hyvitys sisältää",
+        "productCost": "Täysi tuotteen hinta",
+        "originalShipping": "Alkuperäiset toimituskulut (jos meidän virheemme)",
+        "taxes": "Kaikki sovellettavat verot ja maksut"
+      },
+      "notEligible": {
+        "title": "Ei hyvitettävää",
+        "returnShipping": "Palautuksen toimituskulut (ellei meidän virheemme)",
+        "processing": "Maksunkäsittelymaksut",
+        "convenience": "Mukavuus- tai mielenmuutospalautukset"
+      },
+      "processing": {
+        "title": "Käsittelyaika",
+        "description": "3-5 arkipäivää hyväksynnän jälkeen. Hyvitykset näkyvät hyvityksenä alkuperäisessä maksutavassasi."
+      }
+    },
+    "shipping": {
+      "title": "Palautustoimitus",
+      "description": "Palautuksen toimituskulut ja vastuut riippuvat palautuksen syystä:",
+      "responsibilities": {
+        "title": "Toimitusvastuu",
+        "company": {
+          "title": "Me maksamme toimituksen kun",
+          "defective": "Tuotteet ovat viallisia tai pilaantuneita",
+          "wrong": "Väärät tuotteet lähetettiin",
+          "damaged": "Vaurio tapahtui toimituksen aikana"
+        },
+        "customer": {
+          "title": "Asiakas maksaa kun",
+          "change": "Mielenmuutos (harvinainen elintarvikkeille)",
+          "satisfaction": "Henkilökohtaiset makumieltymykset",
+          "convenience": "Mukavuuspalautukset (jos sallittu)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Palautusten yhteystiedot",
+      "returns": {
+        "title": "Palautusosasto",
+        "hours": "Saatavilla ma-pe, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Tarvitsetko apua?",
+        "description": "Asiakaspalvelutiimimme on täällä auttaakseen ratkaisemaan kaikki ongelmat nopeasti ja oikeudenmukaisesti.",
+        "email": "Lähetä sähköpostia palautuksista",
+        "call": "Soita nyt"
+      }
+    },
+    "finalNote": {
+      "title": "Asiakastyytyväisyys",
+      "content": "Vaikka elintarviketurvallisuussäädökset rajoittavat kykyämme hyväksyä tiettyjä palautuksia, olemme sitoutuneet asiakastyytyväisyyteen. Useimmat ongelmat voidaan ratkaista ennakkotilauksen konsultointiprosessin kautta. Seisomme tuotteidemme laadun takana ja työskentelemme kanssasi löytääksemme oikeudenmukaisen ratkaisun."
+    }
+  },
+  "shipping": {
+    "title": "Toimitustiedot",
+    "subtitle": "Yksityiskohtaiset toimitushinnat ja -ajat Euroopassa",
+    "seo": {
+      "title": "Toimitustiedot - Minikauppa Toimitus hinnat ja ajat",
+      "description": "Katso yksityiskohtaiset toimitushinnat ja -ajat Minikauppa-tilauksille Euroopassa. Postin sopimushinnat kotimaan ja kansainvälisille toimituksille."
+    },
+    "tabs": {
+      "domestic": "Kotimainen",
+      "nordic": "Pohjoismaat",
+      "europe": "Eurooppa",
+      "calculator": "Laskuri"
+    },
+    "domestic": {
+      "title": "Kotimainen toimitus (Suomi)",
+      "description": "Nopea ja luotettava toimitus Suomessa",
+      "services": {
+        "priority": {
+          "name": "Priority",
+          "delivery": "1 arkipäivä",
+          "description": "Nopein kotimainen toimitus"
+        },
+        "economy": {
+          "name": "Economy",
+          "delivery": "2-3 arkipäivää",
+          "description": "Kustannustehokas vaihtoehto"
+        }
+      }
+    },
+    "nordic": {
+      "title": "Pohjoismaat",
+      "description": "Toimitus Ruotsiin, Norjaan, Tanskaan ja Islantiin",
+      "services": {
+        "priority": {
+          "name": "Priority",
+          "delivery": "2-4 arkipäivää"
+        },
+        "economy": {
+          "name": "Economy",
+          "delivery": "3-5 arkipäivää"
+        }
+      }
+    },
+    "europe": {
+      "title": "Euroopan toimitus",
+      "description": "Toimitus Eurooppaan Postin kautta",
+      "zones": {
+        "zone1": {
+          "name": "Vyöhyke 1",
+          "countries": "Belgia, Tanska, Viro, Ranska, Italia, Latvia, Liettua, Luxemburg, Alankomaat, Itävalta, Puola, Portugali, Saksa, Espanja, Tšekki, Unkari",
+          "delivery": "3-7 arkipäivää"
+        },
+        "zone2": {
+          "name": "Vyöhyke 2",
+          "countries": "Bulgaria, Irlanti, Kroatia, Romania, Slovakia, Slovenia, Yhdistynyt kuningaskunta",
+          "delivery": "4-8 arkipäivää"
+        },
+        "zone3": {
+          "name": "Vyöhyke 3",
+          "countries": "Kreikka, Kypros, Malta",
+          "delivery": "5-10 arkipäivää"
+        }
+      }
+    },
+    "parcelConnect": {
+      "title": "Parcel Connect",
+      "description": "Vaihtoehtoinen toimitusvaihtoehto Euroopan kohteisiin",
+      "delivery": "5-12 arkipäivää",
+      "note": "Saatavilla valituille kohteille"
+    },
+    "calculator": {
+      "title": "Toimituksen laskuri",
+      "description": "Arvioi toimituskulut paketin painon perusteella",
+      "weight": "Paketin paino",
+      "selectService": "Valitse toimituspalvelu nähdäksesi arvioidun hinnan",
+      "estimatedCost": "Arvioitu hinta",
+      "deliveryTime": "Arvioitu toimitus"
+    },
+    "extras": {
+      "title": "Lisäpalvelut",
+      "cashOnDelivery": {
+        "name": "Postiennakko",
+        "description": "Maksa kun vastaanotat paketin"
+      },
+      "insurance": {
+        "name": "Vakuutus",
+        "description": "Lisäsuoja lähetyksellesi"
+      },
+      "fragile": {
+        "name": "Särkyvän tavaran käsittely",
+        "description": "Erityishuolenpito herkille tuotteille"
+      }
+    },
+    "notes": {
+      "title": "Tärkeät huomautukset",
+      "tracking": "Kaikki lähetykset sisältävät seurannan",
+      "customs": "Kansainvälisiin tilauksiin voi kohdistua tullimaksuja",
+      "delivery": "Toimitusajat ovat arvioita ja voivat vaihdella",
+      "contact": "Ota yhteyttä massa- tai erikoistoimitusvaatimuksista"
+    }
+  },
+  "klarnaConfirmation": {
+    "loading": "Ladataan tilausvahvistusta...",
+    "error": {
+      "title": "Tilausvirhe",
+      "returnHome": "Palaa etusivulle"
+    },
+    "success": {
+      "title": "Tilaus vahvistettu!",
+      "continueShopping": "Jatka ostoksia"
+    },
+    "navbar": {
+      "back": "Takaisin",
+      "home": "Etusivu",
+      "theme": "Teema",
+      "selectTheme": "Valitse teema",
+      "language": "Suomi"
+    }
+  },
+  "cookieConsent": {
+    "title": "Evästeasetukset",
+    "close": "Sulje",
+    "description": "Käytämme evästeitä parantaaksemme selailukokemustasi ja analysoidaksemme verkkosivuston liikennettä Google Analyticsin kautta. Yksityisyytesi on meille tärkeä - kaikki tiedot anonymisoidaan.",
+    "essentialTitle": "Välttämättömät evästeet (aina aktiivinen)",
+    "essentialDescription": "Vaaditaan verkkosivuston asianmukaiselle toiminnalle (ostoskori, kieliasetukset).",
+    "analyticsTitle": "Analytiikkaevästeet (Google Analytics)",
+    "analyticsDescription": "Auttavat meitä ymmärtämään, miten kävijät vuorovaikuttavat verkkosivustomme kanssa. Kaikki IP-osoitteet anonymisoidaan.",
+    "showDetails": "Näytä yksityiskohdat",
+    "hideDetails": "Piilota yksityiskohdat",
+    "acceptAll": "Hyväksy kaikki evästeet",
+    "rejectAnalytics": "Hylkää analytiikka",
+    "policyText": "Jatkamalla sivustomme käyttöä hyväksyt",
+    "cookiePolicy": "Evästekäytännön",
+    "and": "ja",
+    "privacyPolicy": "Tietosuojakäytännön"
+  },
+  "creditCard": {
+    "title": "Korttitiedot",
+    "cardNumber": "Kortin numero",
+    "cardNumberPlaceholder": "1234 5678 9012 3456",
+    "cardHolder": "Kortinhaltijan nimi",
+    "cardHolderPlaceholder": "NIMESI",
+    "month": "Kuukausi",
+    "year": "Vuosi",
+    "cvv": "CVV",
+    "expires": "Voimassa",
+    "cardHolderLabel": "Kortinhaltija",
+    "authorizedSignature": "Valtuutettu allekirjoitus",
+    "securityNote": "Korttitietosi on suojattu 256-bittisellä SSL-salauksella. Tietosi ovat turvassa eikä niitä tallenneta."
+  },
+  "truckDeliveryButton": {
+    "orderButton": "Tee tilaus",
+    "orderWithPrice": "Tee tilaus - €{price}",
+    "delivering": "Tilauksesi on matkalla...",
+    "orderReceived": "Ennakkotilaus vastaanotettu!"
+  },
+  "klarnaCheckoutModal": {
+    "loading": {
+      "title": "Valmistellaan kassaa...",
+      "subtitle": "Odota hetki, kun ladataan maksuvaihtoehtoja."
+    },
+    "error": {
+      "title": "Maksuvirhe",
+      "goBack": "Takaisin",
+      "tryAgain": "Yritä uudelleen"
+    },
+    "security": "Klarna-kassa · Salattu yhteys"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Tutustu web-kehitysprojekteihini ja digitaalisiin ratkaisuihini",
+    "seo": {
+      "title": "Portfolio - Minikauppa",
+      "description": "Katso portfolioni web-kehitysprojekteista, verkkokaupparatkaisuista ja digitaalisista kokemuksista.",
+      "keywords": "portfolio, web-kehitys, verkkokauppa, react kehittäjä, frontend kehittäjä"
+    },
+    "skills": {
+      "title": "Tekniset Taidot",
+      "frontend": {
+        "title": "Frontend-kehitys",
+        "description": "Responsiivisten ja interaktiivisten käyttöliittymien rakentaminen"
+      },
+      "ecommerce": {
+        "title": "Verkkokaupparatkaisut",
+        "description": "Integroidut maksujärjestelmät ja kansainvälinen toimitus"
+      },
+      "design": {
+        "title": "UI/UX Suunnittelu",
+        "description": "Kauniiden ja käyttäjäystävällisten käyttöliittymien luominen"
+      }
+    },
+    "projects": {
+      "title": "Esitellyt Projektit",
+      "subtitle": "Valikoima viimeaikaisia töitäni",
+      "viewProject": "Katso projekti",
+      "minikauppa": {
+        "category": "Verkkokauppa",
+        "description": "Moderni verkkokauppa-alusta tattariteelle, jossa kansainvälinen toimitus yli 12 maahan, Klarna-maksuintegraatio ja täysi monikielinen tuki (8 kieltä)."
+      },
+      "fintu": {
+        "category": "Web-kehitys",
+        "description": "Ammattimainen yritysverkkosivusto modernilla designilla ja responsiivisella asettelulla."
+      },
+      "tarvex": {
+        "category": "Web-kehitys",
+        "description": "Yritysverkkosivusto, jossa puhdas design ja optimoitu käyttäjäkokemus."
+      }
+    },
+    "cta": {
+      "title": "Tehdään Yhteistyötä",
+      "description": "Kiinnostunut yhteistyöstä projektissa? Ota yhteyttä ja luodaan jotain upeaa.",
+      "button": "Ota Yhteyttä"
+    },
+    "education": {
+      "title": "Koulutus",
+      "degree1": {
+        "title": "Business College Helsinki",
+        "school": "Aikuinenopetus",
+        "period": "2024 - 2025",
+        "description": "Liiketoimintakoulutus ja ammatillinen kehitys."
+      },
+      "degree2": {
+        "title": "Helsingin yliopisto",
+        "school": "Akademiset valmiudet",
+        "period": "2023 - 2024",
+        "description": "Akateeminen valmius ja yliopistoon valmistautuminen."
+      },
+      "degree3": {
+        "title": "Tietojenkäsittelytieteen kandidaatin tutkinto",
+        "school": "Selcuk University",
+        "period": "2015 - 2021",
+        "description": "Keskittyi web-kehitykseen, ohjelmistotekniikkaan ja tietojenkäsittelytieteen perusteisiin."
+      }
+    }
+  }
+}

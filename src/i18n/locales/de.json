@@ -1,0 +1,325 @@
+{
+  "buckwheat": {
+    "title": "Bio Buchweizen-Tee",
+    "newProduct": "NEUES PRODUKT",
+    "subtitle": "Premium Kräutertee, Koffeinfrei",
+    "description": "Reiner Bio-Buchweizen-Tee aus den unberührten Hochländern Osteuropas. Dieser natürlich koffeinfreie Kräutertee bietet einen reichen, nussigen Geschmack mit erdigen Untertönen. Reich an Rutin und Antioxidantien unterstützt er die Herz-Kreislauf-Gesundheit und bietet ein beruhigendes, wellness-fokussiertes Trinkerlebnis.",
+    "features": {
+      "organic": "100% Bio",
+      "caffeineFree": "Koffeinfrei",
+      "premium": "Premium Qualität",
+      "antioxidants": "Reich an Antioxidantien"
+    },
+    "seo": {
+      "title": "Bio Buchweizen-Tee - Premium Koffeinfreier Kräutertee",
+      "description": "Entdecken Sie unseren Premium-Bio-Buchweizen-Tee. Koffeinfrei, reich an Antioxidantien, mit natürlich nussigem Geschmack. Perfekt für Wellness und Entspannung.",
+      "keywords": "Buchweizen-Tee, Bio-Tee, koffeinfrei, Kräutertee, Antioxidantien, Rutin, Wellness-Tee"
+    }
+  },
+  "nuts": {
+    "title": "Premium Nussmischung",
+    "newProduct": "NEUES PRODUKT",
+    "subtitle": "Geröstet & Gesalzen, Proteinreich",
+    "description": "Eine sorgfältig kuratierte Auswahl premium Nüsse inklusive Mandeln, Cashews, Walnüsse und Haselnüsse. Expertenhaft geröstet und leicht gesalzen zur Perfektion. Reich an gesunden Fetten, Protein und essentiellen Mineralien. Perfekt zum Snacken, für Gäste oder zum Hinzufügen zu Ihren Lieblingsrezepten.",
+    "features": {
+      "premium": "Premium Auswahl",
+      "protein": "Proteinreich",
+      "healthy": "Herzgesund",
+      "natural": "Ganz Natürlich"
+    },
+    "seo": {
+      "title": "Premium Nussmischung - Geröstete & Gesalzene Nussauswahl",
+      "description": "Entdecken Sie unsere Premium Nussmischung. Proteinreich, herzgesunde Fette, expertenhaft geröstet und leicht gesalzen. Perfekt für gesundes Snacken.",
+      "keywords": "Nussmischung, Premium Nüsse, geröstete Nüsse, gesunde Snacks, Protein, Mandeln, Cashews, Walnüsse"
+    }
+  },
+  "pismaniye": {
+    "title": "Traditionelles Türkisches Pismaniye",
+    "newProduct": "NEUES PRODUKT",
+    "subtitle": "Handgesponnene Zuckerwatte, Authentisches Rezept",
+    "description": "Erleben Sie die delikate Kunst des traditionellen türkischen Pismaniye, einer jahrhundertealten Süßware aus feinem Mehl und Zucker, handgesponnen zu himmlischen baumwollartigen Fäden. Diese authentische süße Delikatesse schmilzt sofort auf der Zunge und bietet eine einzigartige Textur und subtile Süße, die über Generationen in der Türkei geschätzt wird.",
+    "features": {
+      "traditional": "Traditionelles Rezept",
+      "handmade": "Handgesponnen",
+      "authentic": "Authentisch Türkisch",
+      "premium": "Premium Qualität"
+    },
+    "seo": {
+      "title": "Traditionelles Türkisches Pismaniye - Authentische Handgesponnene Zuckerwatte",
+      "description": "Entdecken Sie authentisches türkisches Pismaniye, handgesponnene Zuckerwatte nach traditioneller Methode. Delikate, süße Konfekt, die auf der Zunge schmilzt.",
+      "keywords": "Pismaniye, türkische Süßigkeiten, Zuckerwatte, traditionelle Süßwaren, türkische Konfekt, handgesponnene Süßigkeiten"
+    }
+  },
+  "cart": {
+    "addedToCart": "In den Warenkorb gelegt!",
+    "proceedToPayment": "Zur Zahlung gehen",
+    "continueToPayment": "Ihren Kauf abschließen",
+    "inStock": "Auf Lager - Schnelle Lieferung",
+    "sizeSelection": "Größenauswahl",
+    "quantity": "Menge",
+    "totalAmount": "Gesamtbetrag",
+    "packageSize": "Packungsgröße",
+    "premiumPack": "Premium Packung"
+  },
+  "about": {
+    "title": "Über Minikauppa",
+    "subtitle": "Premium Bio-Produkte aus aller Welt",
+    "seo": {
+      "title": "Über Minikauppa - Premium Bio-Produkte & Wellness-Lebensmittel",
+      "description": "Erfahren Sie mehr über Minikauppas Mission, Premium-Bio-Produkte aus aller Welt zu bringen. Qualität, Wellness und authentische Aromen."
+    },
+    "story": {
+      "title": "Unsere Geschichte",
+      "content": "Minikauppa wurde mit einer einfachen Mission gegründet: Ihnen die feinsten Bio- und Premium-Produkte aus aller Welt zu bringen. Wir glauben, dass Qualitätszutaten und traditionelle Methoden die authentischsten und gesündesten Lebensmittelerlebnisse schaffen."
+    },
+    "values": {
+      "title": "Unsere Werte",
+      "quality": {
+        "title": "Premium Qualität",
+        "content": "Wir beziehen nur die feinsten Zutaten und Produkte und arbeiten direkt mit vertrauenswürdigen Lieferanten zusammen."
+      },
+      "authenticity": {
+        "title": "Authentische Traditionen",
+        "content": "Wir ehren traditionelle Methoden und Rezepte und bewahren authentische Geschmäcker und Techniken."
+      },
+      "sustainability": {
+        "title": "Nachhaltige Beschaffung",
+        "content": "Wir priorisieren umweltverantwortliche Beschaffung und unterstützen Produzenten, die sich um den Planeten sorgen."
+      },
+      "wellness": {
+        "title": "Gesundheit & Wellness",
+        "content": "Jedes Produkt wird mit Blick auf Ihre Gesundheit und Ihr Wohlbefinden ausgewählt."
+      },
+      "global": {
+        "title": "Globale Beschaffung",
+        "content": "Wir beschaffen authentische Produkte aus ihren Ursprungsländern und arbeiten direkt mit traditionellen Produzenten weltweit."
+      },
+      "personal": {
+        "title": "Persönlicher Service",
+        "content": "Wir bieten personalisierten Kundenservice und bauen dauerhafte Beziehungen zu unseren Kunden weltweit auf."
+      },
+      "care": {
+        "title": "Sorgfalt & Aufmerksamkeit",
+        "content": "Jede Bestellung erhält unsere volle Aufmerksamkeit, von der Auswahl bis zur Lieferung."
+      }
+    },
+    "products": {
+      "title": "Unsere Produkte",
+      "organic": {
+        "title": "Bio Buchweizen-Tee",
+        "description": "Premium koffeinfreier Kräutertee aus osteuropäischen Hochländern, reich an Antioxidantien."
+      },
+      "nuts": {
+        "title": "Premium Nussmischung",
+        "description": "Expertenhaft geröstete Auswahl von Mandeln, Cashews, Walnüssen und Haselnüssen."
+      },
+      "sweets": {
+        "title": "Traditionelles Türkisches Pismaniye",
+        "description": "Authentische handgesponnene Zuckerwatte nach traditioneller Methode."
+      }
+    },
+    "mission": {
+      "title": "Unsere Mission",
+      "content": "Premium, authentische und gesunde Produkte für alle zugänglich zu machen und dabei traditionelle Produzenten zu unterstützen."
+    },
+    "team": {
+      "title": "Unser Team",
+      "content": "Wir sind ein leidenschaftliches Team von Lebensmittelenthusiasten und Qualitätsexperten."
+    }
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Kontaktieren Sie uns für Großbestellungen, individuelle Anfragen oder Fragen",
+    "seo": {
+      "title": "Kontakt - Minikauppa Großbestellungen & Individuelle Anfragen",
+      "description": "Kontaktieren Sie Minikauppa für Großbestellungen über 99 Artikel, individuelle Produktanfragen und Vorbestellungsinformationen."
+    },
+    "email": {
+      "title": "E-Mail senden",
+      "description": "Wir antworten innerhalb von 24 Stunden"
+    },
+    "phone": {
+      "title": "Anrufen",
+      "description": "Mo-Fr, 9:00-17:00 EET"
+    },
+    "address": {
+      "title": "Besuchen Sie uns",
+      "street": "Business Park, Suite 100",
+      "city": "00100 Helsinki, Finnland"
+    },
+    "hours": {
+      "title": "Geschäftszeiten",
+      "weekdays": "Mo-Fr: 9:00-17:00",
+      "weekend": "Sa-So: Geschlossen"
+    },
+    "bulk": {
+      "title": "Großbestellungen",
+      "description": "Spezielle Preise und Konditionen für große Bestellungen:",
+      "minimum": "100+ Artikel minimum",
+      "discount": "Mengenrabatte verfügbar",
+      "customization": "Individuelle Verpackungsoptionen",
+      "shipping": "Kostenloser Versand bei Großbestellungen"
+    },
+    "form": {
+      "title": "Nachricht senden",
+      "success": "Nachricht gesendet!",
+      "successMessage": "Wir melden uns bald bei Ihnen.",
+      "orderType": "Bestelltyp",
+      "bulkOrder": "Großbestellung (100+ Artikel)",
+      "bulkOrderDesc": "Spezielle Preise für große Mengen",
+      "preOrder": "Vorbestellung Information",
+      "preOrderDesc": "Benachrichtigung wenn Produkte verfügbar sind",
+      "name": "Vollständiger Name",
+      "namePlaceholder": "Ihren vollständigen Namen eingeben",
+      "email": "E-Mail Adresse",
+      "emailPlaceholder": "ihre@email.com",
+      "subject": "Betreff",
+      "subjectPlaceholder": "Womit können wir Ihnen helfen?",
+      "message": "Nachricht",
+      "messagePlaceholder": "Teilen Sie uns Ihre Bedürfnisse, Mengenanforderungen oder Fragen mit...",
+      "submit": "Nachricht senden"
+    }
+  },
+  "returns": {
+    "title": "Rücksendungen & Rückerstattungen",
+    "subtitle": "Rücksendepolitik für Lebensmittelprodukte und Vorbestellungen",
+    "lastUpdated": "Zuletzt aktualisiert",
+    "seo": {
+      "title": "Rücksendepolitik - Lebensmittelsicherheit & Rücksendebedingungen Minikauppa",
+      "description": "Verstehen Sie Minikauppas Rücksendepolitik für Lebensmittelprodukte, Vorbestellungen und Rückerstattungsbedingungen. Enthält Richtlinien zur Lebensmittelsicherheit."
+    },
+    "notice": {
+      "title": "Wichtiger Hinweis - Vorbestellungssystem",
+      "preorder": "Alle Bestellungen über unsere Website sind Vorbestellungen. Wir kontaktieren Kunden zur Bestätigung von Verfügbarkeit, Preisen und Lieferdetails bevor wir Zahlungen oder Versendungen bearbeiten.",
+      "contact": "Da keine Produkte ohne vorherige Bestätigung versendet werden, können die meisten Rücksendungssituationen durch unseren Vorbestellungsberatungsprozess vermieden werden."
+    },
+    "policy": {
+      "title": "Überblick der Rücksendepolitik",
+      "description": "Aufgrund der Natur von Lebensmittelprodukten und Gesundheitsvorschriften wird unsere Rücksendepolitik von Lebensmittelsicherheitsstandards und EU-Vorschriften bestimmt. Wir sind der Kundenzufriedenheit verpflichtet und halten dabei höchste Sicherheitsstandards ein."
+    },
+    "conditions": {
+      "title": "Rücksendebedingungen",
+      "foodSafety": {
+        "title": "Lebensmittelsicherheitsbeschränkungen",
+        "description": "Aus Gesundheits- und Sicherheitsgründen können bestimmte Lebensmittelprodukte nach dem Versand nicht zurückgegeben werden:",
+        "nonReturnable": {
+          "title": "Nicht rücksendbare Artikel",
+          "opened": "Produkte mit geöffneten oder beschädigten Verpackungen",
+          "consumed": "Teilweise konsumierte Produkte",
+          "expired": "Produkte nach Ablaufdatum",
+          "contaminated": "Produkten die Schadstoffen ausgesetzt oder unsachgemäß gelagert wurden"
+        }
+      },
+      "acceptable": {
+        "title": "Akzeptable Rücksendungen",
+        "description": "Wir akzeptieren Rücksendungen und gewähren Rückerstattungen in folgenden Situationen:",
+        "cases": {
+          "title": "Gültige Rücksendungsfälle",
+          "damaged": "Während des Versands beschädigte Produkte (mit fotografischem Beweis)",
+          "wrong": "Falsche Produkte durch unseren Fehler gesendet",
+          "defective": "Defekte oder verdorbene Produkte bei Ankunft",
+          "expired": "Produkte die bereits abgelaufen ankamen"
+        }
+      }
+    },
+    "process": {
+      "title": "Rücksendeprozess",
+      "step1": {
+        "title": "Kontaktieren Sie uns zuerst",
+        "description": "Per E-Mail oder Telefon innerhalb von 48 Stunden nach Lieferung"
+      },
+      "step2": {
+        "title": "Details angeben",
+        "description": "Fotos, Bestellinformationen und Problembeschreibung einschließen"
+      },
+      "step3": {
+        "title": "Auf Anweisungen warten",
+        "description": "Wir stellen spezifische Rücksendeanweisungen und Rückerstattungsdetails bereit"
+      }
+    },
+    "information": {
+      "title": "Erforderliche Rücksendeinformationen",
+      "description": "Wenn Sie uns bezüglich einer Rücksendung kontaktieren, geben Sie bitte folgende Informationen an, um den Prozess zu beschleunigen:",
+      "required": {
+        "title": "Erforderliche Details",
+        "orderNumber": "Bestellnummer oder Referenz",
+        "orderDate": "Bestelldatum und Lieferdatum",
+        "products": "Spezifische betroffene Produkte",
+        "reason": "Detaillierter Grund für die Rücksendung",
+        "photos": "Klare Fotos von Produkten und Verpackung",
+        "contact": "Bevorzugte Kontaktmethode für die Lösung"
+      }
+    },
+    "timeframes": {
+      "title": "Rücksendezeiträume",
+      "reporting": {
+        "title": "Probleme melden",
+        "description": "Alle Probleme müssen innerhalb von 48 Stunden nach Lieferung gemeldet werden. Dies stellt sicher, dass wir Probleme schnell angehen und Produktqualitätsstandards beibehalten können.",
+        "note": "Kritisch",
+        "noteContent": "Lebensmittelsicherheit erfordert prompte Meldung von Qualitätsproblemen."
+      },
+      "processing": {
+        "title": "Rücksendungen bearbeiten",
+        "description": "Sobald wir Ihre Rücksendeanfrage mit den erforderlichen Informationen erhalten, zielen wir darauf ab, das Problem innerhalb von 2-3 Werktagen zu lösen.",
+        "note": "Schnelle Lösung",
+        "noteContent": "Die meisten Probleme werden innerhalb von 24 Stunden während der Geschäftszeiten gelöst."
+      }
+    },
+    "refunds": {
+      "title": "Rückerstattungspolitik",
+      "description": "Rückerstattungen werden je nach verwendeter Zahlungsmethode und Art der Rücksendung bearbeitet:",
+      "eligible": {
+        "title": "Rückerstattung beinhaltet",
+        "productCost": "Vollständige Produktkosten",
+        "originalShipping": "Ursprüngliche Versandkosten (bei unserem Fehler)",
+        "taxes": "Alle anwendbaren Steuern und Gebühren"
+      },
+      "notEligible": {
+        "title": "Nicht rückerstattungsfähig",
+        "returnShipping": "Rücksendekosten (außer bei unserem Fehler)",
+        "processing": "Zahlungsbearbeitungsgebühren",
+        "convenience": "Bequemlichkeits- oder Meinungsänderungsrücksendungen"
+      },
+      "processing": {
+        "title": "Bearbeitungszeit",
+        "description": "3-5 Werktage nach Genehmigung. Rückerstattungen erscheinen als Gutschrift auf Ihrer ursprünglichen Zahlungsmethode."
+      }
+    },
+    "shipping": {
+      "title": "Rücksendeversand",
+      "description": "Rücksendekosten und Verantwortlichkeiten hängen vom Grund der Rücksendung ab:",
+      "responsibilities": {
+        "title": "Versandverantwortung",
+        "company": {
+          "title": "Wir zahlen Versand wenn",
+          "defective": "Produkte defekt oder verdorben sind",
+          "wrong": "Falsche Artikel gesendet wurden",
+          "damaged": "Schäden während des Versands auftraten"
+        },
+        "customer": {
+          "title": "Kunde zahlt wenn",
+          "change": "Meinungsänderung (selten bei Lebensmitteln)",
+          "satisfaction": "Persönliche Geschmackspräferenzen",
+          "convenience": "Bequemlichkeitsrücksendungen (falls erlaubt)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Kontaktinformationen für Rücksendungen",
+      "returns": {
+        "title": "Rücksendungsabteilung",
+        "hours": "Verfügbar Mo-Fr, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Brauchen Sie Hilfe?",
+        "description": "Unser Kundendienstteam ist da, um jedes Problem schnell und fair zu lösen.",
+        "email": "Rücksendung E-Mail",
+        "call": "Jetzt anrufen"
+      }
+    },
+    "finalNote": {
+      "title": "Kundenzufriedenheit",
+      "content": "Während Lebensmittelsicherheitsvorschriften unsere Fähigkeit beschränken, bestimmte Rücksendungen zu akzeptieren, sind wir der Kundenzufriedenheit verpflichtet. Die meisten Probleme können durch unseren Vorbestellungsberatungsprozess gelöst werden. Wir stehen hinter der Qualität unserer Produkte und werden mit Ihnen zusammenarbeiten, um eine faire Lösung zu finden."
+    }
+  }
+}

@@ -1,0 +1,1272 @@
+{
+  "footer": {
+    "ourProducts": "Våre Produkter",
+    "description": "Premiumprodukter fra hele verden. Håndplukkede kvalitetsingredienser for din helse og velvære.",
+    "address": "Helsinki, Finland",
+    "hours": "Man-Fre: 9:00-17:00",
+    "quickLinks": "Hurtiglenker",
+    "contact": "Kontakt Oss",
+    "about": "Om Oss",
+    "faq": "Vanlige Spørsmål",
+    "shipping": "Fraktinfo",
+    "returns": "Returer",
+    "orderInfo": "Bestillingsinformasjon",
+    "maxQuantity": "Bestillingsgrenser",
+    "maxQuantityText": "Maksimalt 99 varer per enkelt bestilling",
+    "bulkOrders": "Storbestillinger",
+    "bulkOrdersText": "For 100+ varer, kontakt oss for spesialpriser",
+    "preOrders": "Forhåndsbestillinger",
+    "preOrdersText": "Alle bestillinger er forhåndsbestillinger, vi kontakter deg",
+    "rights": "Alle rettigheter forbeholdt.",
+    "privacy": "Personvernpolicy",
+    "terms": "Vilkår for Bruk",
+    "cookies": "Informasjonskapselpolicy"
+  },
+  "about": {
+    "title": "Om Minikauppa",
+    "subtitle": "Premiumprodukter fra hele verden",
+    "seo": {
+      "title": "Om Minikauppa - Premium Økologiske Produkter & Helsekost",
+      "description": "Lær om Minikauppas oppdrag om å bringe premiumprodukter fra hele verden. Kvalitet, velvære og autentiske smaker.",
+      "keywords": "om minikauppa, økologiske produkter, premiummat, velvære, kvalitetsingredienser"
+    },
+    "story": {
+      "title": "Vår Historie",
+      "content": "Minikauppa ble grunnlagt med et enkelt oppdrag: å bringe deg nøye utvalgte premiumprodukter fra hele verden. Vi tror at fantastiske ingredienser og gjennomtenkt innkjøp skaper de mest autentiske hverdagsopplevelsene. Fra naturlig koffeinfri tatarisk bokhvetete med en varm smak, er hvert produkt i vår kolleksjon valgt for sin eksepsjonelle kvalitet og ekte smak."
+    },
+    "values": {
+      "title": "Våre Verdier",
+      "quality": {
+        "title": "Premiumkvalitet",
+        "content": "Vi velger kun de fineste ingrediensene og produktene, og jobber direkte med pålitelige leverandører som deler vårt engasjement for dyktighet."
+      },
+      "authenticity": {
+        "title": "Autentiske Tradisjoner",
+        "content": "Vi ærer tradisjonelle metoder og oppskrifter, og bevarer de autentiske smakene og teknikkene som er gått i arv gjennom generasjoner."
+      },
+      "sustainability": {
+        "title": "Bærekraftig Innkjøp",
+        "content": "Vi prioriterer miljøansvarlig innkjøp og støtter produsenter som bryr seg om planeten og sine lokalsamfunn."
+      },
+      "wellness": {
+        "title": "Helse & Velvære",
+        "content": "Hvert produkt vi tilbyr er valgt med din helse og ditt velvære i tankene, og gir naturlig, sunn næring."
+      },
+      "global": {
+        "title": "Global Innkjøp",
+        "content": "Vi henter autentiske produkter fra deres opprinnelsesland og jobber direkte med tradisjonelle produsenter over hele verden."
+      },
+      "personal": {
+        "title": "Personlig Service",
+        "content": "Vi tilbyr personlig kundeservice og bygger varige relasjoner med våre kunder over hele verden."
+      },
+      "care": {
+        "title": "Omsorg & Oppmerksomhet",
+        "content": "Hver bestilling får vår fulle oppmerksomhet, fra utvalg til levering, for å sikre din fullstendige tilfredshet."
+      }
+    },
+    "products": {
+      "title": "Våre Produkter",
+      "organic": {
+        "title": "Økologisk Bokhvetete",
+        "description": "Premium koffeinfri urtete fra østeuropeiske høyland, rik på antioksidanter og helsefordeler."
+      },
+      "nuts": {
+        "title": "Premium Blandede Nøtter",
+        "description": "Ekspert-ristede utvalg av mandler, cashewnøtter, valnøtter og hasselnøtter, perfekt for sunn snacking."
+      },
+      "sweets": {
+        "title": "Tradisjonell Tyrkisk Pismaniye",
+        "description": "Autentisk håndspunnet sukkerspinnkonfekt laget med tradisjonelle metoder, en delikat tyrkisk delikatesse."
+      }
+    },
+    "mission": {
+      "title": "Vårt Oppdrag",
+      "content": "Å gjøre premium, autentiske og sunne produkter tilgjengelige for alle, samtidig som vi støtter tradisjonelle produsenter og bærekraftige praksiser over hele verden."
+    },
+    "team": {
+      "title": "Vårt Team",
+      "content": "Vi er et lidenskapelig team av matentusiaster, helseadvokater og kvalitetseksperter dedikert til å bringe deg de beste produktene fra hele kloden. Vårt team tester og godkjenner personlig hver vare vi tilbyr."
+    }
+  },
+  "contact": {
+    "title": "Kontakt Oss",
+    "subtitle": "Kontakt oss for storbestillinger, spesialforespørsler eller spørsmål",
+    "seo": {
+      "title": "Kontakt Oss - Minikauppa Storbestillinger & Spesialforespørsler",
+      "description": "Kontakt Minikauppa for storbestillinger over 99 varer, produktforespørsler og forhåndsbestillingsinformasjon. Rask respons garantert."
+    },
+    "email": {
+      "title": "E-post Oss",
+      "description": "Vi svarer innen 24 timer"
+    },
+    "phone": {
+      "title": "Ring Oss",
+      "description": "Man-Fre, 9:00-17:00 EET"
+    },
+    "address": {
+      "title": "Besøk Oss",
+      "street": "Niittyläntie 3",
+      "city": "00620 Helsinki, Finland"
+    },
+    "hours": {
+      "title": "Åpningstider",
+      "weekdays": "Man-Fre: 11:00-17:00",
+      "weekend": "Lør-Søn: Stengt"
+    },
+    "bulk": {
+      "title": "Storbestillinger",
+      "description": "Spesialpriser og vilkår for store bestillinger:",
+      "minimum": "Minimum 100+ varer",
+      "discount": "Volumrabatter tilgjengelig",
+      "shipping": "Gratis frakt på storbestillinger"
+    },
+    "form": {
+      "title": "Send Oss En Melding",
+      "success": "Melding Sendt!",
+      "successMessage": "Vi kommer tilbake snart.",
+      "orderType": "Bestillingstype",
+      "bulkOrder": "Storbestilling (100+ varer)",
+      "bulkOrderDesc": "Spesialpriser for store mengder",
+      "preOrder": "Forhåndsbestillingsinformasjon",
+      "preOrderDesc": "Få beskjed når produkter er tilgjengelige",
+      "name": "Fullt Navn",
+      "namePlaceholder": "Skriv inn ditt fulle navn",
+      "email": "E-postadresse",
+      "emailPlaceholder": "din@email.com",
+      "subject": "Emne",
+      "subjectPlaceholder": "Hva kan vi hjelpe deg med?",
+      "message": "Melding",
+      "messagePlaceholder": "Fortell oss om dine behov, mengdekrav eller spørsmål du har...",
+      "submit": "Send Melding"
+    }
+  },
+  "faq": {
+    "title": "Vanlige Spørsmål",
+    "subtitle": "Finn svar på vanlige spørsmål om våre produkter, bestillinger og tjenester",
+    "seo": {
+      "title": "FAQ - Minikauppa Vanlige Spørsmål & Kundestøtte",
+      "description": "Få svar på vanlige spørsmål om Minikauppa produkter, bestilling, frakt og kundestøtte."
+    },
+    "categories": {
+      "orders": {
+        "title": "Bestillinger & Forhåndsbestillinger",
+        "questions": {
+          "preorder": {
+            "question": "Hvordan fungerer forhåndsbestillinger?",
+            "answer": "Alle våre bestillinger er forhåndsbestillinger. Etter at du har lagt inn en bestilling, kontakter vi deg innen 24 timer for å bekrefte tilgjengelighet, arrangere betaling og gi leveringsdetaljer."
+          },
+          "quantity": {
+            "question": "Hvilke mengdegrenser finnes?",
+            "answer": "For vanlige bestillinger kan du bestille opptil 99 varer. For mengder på 100 eller mer, kontakt oss for bulkpriser og spesielle arrangementer."
+          },
+          "cancel": {
+            "question": "Kan jeg kansellere min forhåndsbestilling?",
+            "answer": "Ja, du kan kansellere din forhåndsbestilling når som helst før vi bekrefter bestillingen og arrangerer betaling. Kontakt oss så snart som mulig."
+          },
+          "confirmation": {
+            "question": "Når mottar jeg ordrebekreftelse?",
+            "answer": "Du mottar en e-postbekreftelse umiddelbart etter at du har lagt inn din bestilling. Vi kontakter deg deretter innen 24 timer for å bekrefte produkttilgjengelighet og arrangere neste trinn."
+          }
+        }
+      },
+      "shipping": {
+        "title": "Frakt & Levering",
+        "questions": {
+          "countries": {
+            "question": "Hvilke land sender dere til?",
+            "answer": "Vi sender primært innenfor Den europeiske union og til Finlands naboland. For spesifikk landtilgjengelighet, kontakt oss med din plassering."
+          },
+          "delivery": {
+            "question": "Hvor lang tid tar leveringen?",
+            "answer": "Levering tar vanligvis 3-7 virkedager innen Finland og 5-14 virkedager til andre EU-land, avhengig av destinasjon og fraktmetode."
+          },
+          "tracking": {
+            "question": "Kan jeg spore min bestilling?",
+            "answer": "Ja, når din bestilling er sendt, gir vi deg et sporingsnummer slik at du kan følge pakkens fremgang."
+          },
+          "damage": {
+            "question": "Hva hvis min bestilling ankommer skadet?",
+            "answer": "Hvis din bestilling ankommer skadet, kontakt oss umiddelbart med bilder av skaden. Vi arrangerer en erstatning eller full refusjon så raskt som mulig."
+          }
+        }
+      },
+      "products": {
+        "title": "Produkter & Kvalitet",
+        "questions": {
+          "organic": {
+            "question": "Er produktene deres virkelig økologiske?",
+            "answer": "Ja, våre økologiske produkter er sertifiserte og oppfyller strenge EU-økologiske standarder. Vi jobber direkte med sertifiserte produsenter og opprettholder fullstendig sporbarhet."
+          },
+          "freshness": {
+            "question": "Hvordan sikrer dere produktenes ferskhet?",
+            "answer": "Vi henter produkter direkte fra produsenter og opprettholder riktige lagringsforhold. De fleste produkter pakkes kort før sending for å sikre maksimal ferskhet."
+          },
+          "pismaniye": {
+            "question": "Hva er pismaniye og hvordan lages det?",
+            "answer": "Pismaniye er en tradisjonell tyrkisk konfekt laget ved å håndspinne sukker og mel til bomullslignende tråder. Vår pismaniye lages med århundregamle teknikker av mesterhåndverkere i Tyrkia."
+          },
+          "allergies": {
+            "question": "Har dere allergeninformasjon?",
+            "answer": "Ja, alle våre produkter inkluderer detaljerte ingredienslister og allergeninformasjon. Hvis du har spesifikke allergier, vennligst kontakt oss før bestilling."
+          }
+        }
+      },
+      "payment": {
+        "title": "Betaling & Priser",
+        "questions": {
+          "when": {
+            "question": "Når betaler jeg for min bestilling?",
+            "answer": "Betaling arrangeres etter at vi har bekreftet din bestilling. Vi kontakter deg med betalingsinstruksjoner og tilgjengelige metoder basert på din plassering."
+          },
+          "methods": {
+            "question": "Hvilke betalingsmetoder godtar dere?",
+            "answer": "Vi godtar bankoverføringer, kredittkort og PayPal. Tilgjengelige metoder kan variere etter land. Vi gir spesifikke alternativer ved bekreftelse av din bestilling."
+          },
+          "returns": {
+            "question": "Hva er deres returpolicy?",
+            "answer": "Vi tilbyr 14 dagers returrett for uåpnede produkter i original emballasje. Av matsikkerhetsgrunner kan åpnede produkter ikke returneres med mindre de er defekte."
+          },
+          "refunds": {
+            "question": "Hvor lang tid tar refusjoner?",
+            "answer": "Refusjoner behandles innen 3-5 virkedager etter mottak av returnerte varer. Tiden for å vises på din konto avhenger av din betalingsmetode og bank."
+          }
+        }
+      },
+      "support": {
+        "title": "Kundestøtte",
+        "questions": {
+          "contact": {
+            "question": "Hvordan kan jeg kontakte kundestøtte?",
+            "answer": "Du kan nå oss via e-post på info@minikauppa.com eller telefon +358 40 123 4567 i åpningstiden (Man-Fre, 9:00-17:00 EET). Vi svarer på e-poster innen 24 timer."
+          },
+          "bulk": {
+            "question": "Tilbyr dere mengderabatter?",
+            "answer": "Ja, vi tilbyr spesialpriser for bestillinger på 100+ varer. Kontakt oss med dine krav for et tilpasset tilbud inkludert volumrabatter og fraktarrangementer."
+          },
+          "sourcing": {
+            "question": "Kan dere finne spesifikke produkter?",
+            "answer": "Vi leter alltid etter å utvide vårt produktsortiment. Hvis du leter etter spesifikke økologiske eller spesialprodukter, kontakt oss og vi vil undersøke innkjøpsmuligheter."
+          },
+          "languages": {
+            "question": "På hvilke språk kan dere gi støtte?",
+            "answer": "Vi tilbyr kundestøtte på engelsk, finsk, tysk, fransk og flere andre europeiske språk. La oss vite ditt foretrukne språk når du kontakter oss."
+          }
+        }
+      }
+    },
+    "stillQuestions": {
+      "title": "Har du fortsatt spørsmål?",
+      "description": "Hvis du ikke kan finne det du leter etter, ikke nøl med å kontakte oss direkte:",
+      "phone": "+358 40 123 4567",
+      "email": "info@minikauppa.com",
+      "hours": "Mandag-Fredag, 9:00-17:00 EET"
+    }
+  },
+  "privacy": {
+    "title": "Personvernpolicy",
+    "subtitle": "Hvordan vi samler inn, bruker og beskytter dine personopplysninger",
+    "lastUpdated": "Sist oppdatert",
+    "seo": {
+      "title": "Personvernpolicy - Minikauppa Databeskyttelse & GDPR-overholdelse",
+      "description": "Lær hvordan Minikauppa beskytter ditt personvern. GDPR-kompatibel personvernpolicy som dekker datainnsamling, bruk og dine rettigheter."
+    },
+    "introduction": {
+      "title": "Introduksjon",
+      "content": "Minikauppa ('vi', 'vår', 'oss') er forpliktet til å beskytte og respektere ditt personvern. Denne personvernpolicyen forklarer hvordan vi samler inn, bruker og beskytter dine personopplysninger når du besøker vår nettside eller bruker våre tjenester. Vi er basert i Finland og overholder den generelle personvernforordningen (GDPR) og finske personvernlover."
+    },
+    "collection": {
+      "title": "Informasjon Vi Samler Inn",
+      "personal": {
+        "title": "Personopplysninger",
+        "name": "Fullt navn og kontaktopplysninger",
+        "email": "E-postadresse for kommunikasjon og bestillinger",
+        "phone": "Telefonnummer for ordreoppdateringer og kundeservice",
+        "address": "Leveringsadresse for fraktformål"
+      },
+      "order": {
+        "title": "Ordreinformasjon",
+        "products": "Bestilte produkter og mengder",
+        "quantity": "Ordrepreferanser og spesielle ønsker",
+        "shipping": "Frakt- og leveringsinformasjon",
+        "communication": "Kommunikasjonshistorikk og kundeserviceinteraksjoner"
+      }
+    },
+    "usage": {
+      "title": "Hvordan Vi Bruker Din Informasjon",
+      "processOrders": "Behandle og oppfylle dine forhåndsbestillinger og kjøp",
+      "communication": "Kommunisere med deg om dine bestillinger og gi kundestøtte",
+      "shipping": "Arrangere frakt og levering av dine produkter",
+      "customerService": "Gi kundeservice og løse eventuelle problemer",
+      "improvements": "Forbedre våre tjenester og nettsidefunksjonalitet"
+    },
+    "protection": {
+      "title": "Databeskyttelse & Sikkerhet",
+      "content": "Vi implementerer passende tekniske og organisatoriske tiltak for å sikre sikkerheten til dine personopplysninger. Dine data lagres sikkert og tilgang er begrenset til autorisert personell.",
+      "measures": "Sikkerhetstiltak inkluderer",
+      "ssl": "SSL-kryptering for all dataoverføring",
+      "secure": "Sikre servere og databaser med regelmessige sikkerhetskopier",
+      "limited": "Begrensede tilgangskontroller og personalopplæring",
+      "regular": "Regelmessige sikkerhetsrevisjoner og oppdateringer"
+    },
+    "sharing": {
+      "title": "Deling med Tredjeparter",
+      "content": "Vi selger, handler eller overfører ikke dine personopplysninger til tredjeparter unntatt som beskrevet nedenfor. Vi kan dele din informasjon med pålitelige tjenesteleverandører som hjelper oss med å drive vår virksomhet.",
+      "partners": "Tjenestepartnere inkluderer",
+      "partnersList": "Frakttjenester, betalingsprosessorer og e-posttjenesteleverandører"
+    },
+    "rights": {
+      "title": "Dine Rettigheter (GDPR)",
+      "access": {
+        "title": "Rett til Innsyn",
+        "content": "Be om en kopi av dine personopplysninger vi har"
+      },
+      "correction": {
+        "title": "Rett til Retting",
+        "content": "Be om retting av unøyaktige personopplysninger"
+      },
+      "deletion": {
+        "title": "Rett til Sletting",
+        "content": "Be om sletting av dine personopplysninger"
+      },
+      "objection": {
+        "title": "Rett til å Protestere",
+        "content": "Protestere mot behandling av dine personopplysninger"
+      }
+    },
+    "contact": {
+      "title": "Kontakt Oss Om Personvern",
+      "dataController": "Behandlingsansvarlig",
+      "questions": "Personvernspørsmål?",
+      "questionsContent": "Hvis du har spørsmål om denne personvernpolicyen eller hvordan vi håndterer dine personopplysninger, ikke nøl med å kontakte oss.",
+      "contactUs": "Kontakt Oss"
+    }
+  },
+  "terms": {
+    "title": "Vilkår for Bruk",
+    "subtitle": "Juridiske vilkår og betingelser for bruk av våre tjenester",
+    "lastUpdated": "Sist oppdatert",
+    "seo": {
+      "title": "Vilkår for Bruk - Minikauppa Juridiske Vilkår & Betingelser",
+      "description": "Les Minikauppas vilkår for bruk som dekker forhåndsbestillinger, frakt, betalingsvilkår og kundeansvar."
+    },
+    "acceptance": {
+      "title": "Aksept av Vilkår",
+      "content": "Ved å få tilgang til og bruke Minikauppas nettside og tjenester, aksepterer du og samtykker til å være bundet av vilkårene og bestemmelsene i denne avtalen. Hvis du ikke samtykker til å overholde vilkårene i denne avtalen, har du ikke autorisasjon til å bruke eller få tilgang til denne nettsiden og våre tjenester."
+    },
+    "company": {
+      "title": "Firmainformasjon",
+      "name": "Firmanavn",
+      "address": "Registrert Adresse",
+      "businessId": "Organisasjonsnummer",
+      "vatNumber": "MVA-nummer",
+      "email": "E-post",
+      "phone": "Telefon"
+    },
+    "products": {
+      "title": "Produkter og Tjenester",
+      "description": "Vi spesialiserer oss på premium økologiske og spesialmatprodukter fra hele verden. Alle produkter er nøye utvalgt for kvalitet og autentisitet.",
+      "organic": {
+        "title": "Økologiske Teer",
+        "description": "Premium koffeinfrie urteteer"
+      },
+      "nuts": {
+        "title": "Premium Nøtter",
+        "description": "Høykvalitets blandede nøtter og sunne snacks"
+      },
+      "sweets": {
+        "title": "Tradisjonelle Søtsaker",
+        "description": "Autentiske tyrkiske og europeiske konfekter"
+      }
+    },
+    "preorders": {
+      "title": "Forhåndsbestillingssystem",
+      "important": "Viktig: Alle bestillinger er forhåndsbestillinger",
+      "process": "Vi kontakter kunder etter å ha mottatt forhåndsbestillingsforespørsler",
+      "contact": "Tilgjengelighet og priser bekreftes via e-post eller telefon",
+      "availability": "Produkter er kanskje ikke alltid umiddelbart tilgjengelige",
+      "pricing": "Endelige priser kan variere basert på gjeldende markedsforhold",
+      "cancellation": "Forhåndsbestillinger kan kanselleres før endelig bekreftelse"
+    },
+    "pricing": {
+      "title": "Priser og Betaling",
+      "structure": {
+        "title": "Prisstruktur",
+        "euro": "Alle priser er oppgitt i Euro (€) inkludert MVA der det er aktuelt",
+        "vat": "MVA-satser varierer etter destinasjonsland innen EU",
+        "shipping": "Fraktkostnader beregnes separat basert på destinasjon",
+        "changes": "Priser kan endres uten varsel"
+      },
+      "methods": {
+        "title": "Betalingsmetoder",
+        "description": "Sikker betalingsbehandling gjennom pålitelige finansielle partnere. Betaling innkreves kun etter ordrebekreftelse."
+      }
+    },
+    "shipping": {
+      "title": "Frakt og Levering",
+      "coverage": {
+        "title": "Fraktdekning",
+        "description": "Vi sender i hele Europa via Posti (Finland Post) med varierende priser etter destinasjon:"
+      },
+      "zones": {
+        "baltic": "Baltiske land (Estland, Latvia, Litauen)",
+        "balticPrice": "Fra €9,90 (1-2 virkedager)",
+        "europe": "Den europeiske union",
+        "europePrice": "Fra €19,90 (3-7 virkedager)"
+      },
+      "responsibility": {
+        "title": "Fraktansvar",
+        "packaging": "Vi sikrer sikker emballering for alle forsendelser",
+        "carrier": "Levering håndteres av Posti og deres partnernettverk",
+        "tracking": "Sporingsinformasjon gis for alle forsendelser",
+        "damage": "Rapporter fraktskader innen 48 timer etter levering"
+      }
+    },
+    "limits": {
+      "title": "Ordregrenser og Restriksjoner",
+      "quantity": {
+        "title": "Mengdegrenser",
+        "description": "Maksimalt 99 varer per enkelt bestilling via vår nettside"
+      },
+      "bulk": {
+        "title": "Storbestillinger",
+        "description": "Bestillinger over 99 varer krever spesialhåndtering - kontakt oss direkte"
+      },
+      "availability": {
+        "title": "Produkttilgjengelighet",
+        "description": "Produkter er underlagt tilgjengelighet og sesongvariasjoner"
+      }
+    },
+    "customer": {
+      "title": "Kundeansvar",
+      "accurate": "Oppgi nøyaktig kontakt- og leveringsinformasjon",
+      "communication": "Svar raskt på ordrebekreftelser og kommunikasjon",
+      "inspection": "Inspiser produkter ved levering og rapporter problemer raskt",
+      "compliance": "Overhold lokale importregler og tollkrav",
+      "respectful": "Oppretthold respektfull kommunikasjon med vårt team"
+    },
+    "liability": {
+      "title": "Ansvarsbegrensning",
+      "general": "Vårt ansvar er begrenset til det maksimale som er tillatt under finsk lov. Vi streber etter å levere utmerket service, men kan ikke garantere uavbrutt tilgjengelighet.",
+      "limitations": {
+        "title": "Spesifikke Begrensninger",
+        "indirect": "Vi er ikke ansvarlige for indirekte, tilfeldige eller følgeskader",
+        "delays": "Fraktforsinkelser utenfor vår kontroll (vær, toll, transportørproblemer)",
+        "thirdParty": "Handlinger eller unnlatelser fra tredjeparts tjenesteleverandører",
+        "maximum": "Totalt ansvar begrenset til ordreverdien"
+      }
+    },
+    "changes": {
+      "title": "Endringer av Vilkår",
+      "content": "Vi forbeholder oss retten til å endre disse vilkårene når som helst. Endringer vil bli publisert på denne siden med en oppdatert revisjonsdato. Fortsatt bruk av våre tjenester utgjør aksept av endrede vilkår."
+    },
+    "law": {
+      "title": "Gjeldende Lov",
+      "content": "Disse vilkårene er underlagt finsk lov og eventuelle tvister vil bli løst i finske domstoler. Vi streber etter å løse alle problemer minnelig gjennom direkte kommunikasjon.",
+      "jurisdiction": "Jurisdiksjon",
+      "courts": "Helsinki Tingrett, Finland",
+      "disputes": "Tvisteløsning",
+      "resolution": "Direkte forhandling foretrekkes, etterfulgt av mekling om nødvendig"
+    },
+    "contact": {
+      "title": "Kontaktinformasjon",
+      "content": "Hvis du har spørsmål om disse vilkårene for bruk, vennligst kontakt oss med informasjonen nedenfor:",
+      "email": "E-post Oss",
+      "phone": "Ring Oss"
+    }
+  },
+  "cookies": {
+    "title": "Informasjonskapselpolicy",
+    "subtitle": "Hvordan vi bruker informasjonskapsler for å forbedre din nettleseropplevelse",
+    "lastUpdated": "Sist oppdatert",
+    "seo": {
+      "title": "Informasjonskapselpolicy - Minikauppa Nettside Informasjonskapsler & Sporing",
+      "description": "Lær om hvordan Minikauppa bruker informasjonskapsler for å forbedre din nettsideopplevelse. Administrer dine innstillinger for informasjonskapsler og personvern."
+    },
+    "what": {
+      "title": "Hva Er Informasjonskapsler?",
+      "content": "Informasjonskapsler er små tekstfiler som lagres på din enhet når du besøker vår nettside. De hjelper oss med å gi deg en bedre nettleseropplevelse ved å huske dine preferanser og aktivere nettsidefunksjonalitet. Informasjonskapsler inneholder ingen informasjon som personlig identifiserer deg."
+    },
+    "usage": {
+      "title": "Hvordan Vi Bruker Informasjonskapsler",
+      "description": "Vi bruker informasjonskapsler for å forbedre din opplevelse på vår nettside, huske dine preferanser og gi relevant informasjon.",
+      "note": "Viktig",
+      "noteContent": "Vi opererer for øyeblikket med minimale informasjonskapsler. De fleste funksjoner er klientside uten sporing."
+    },
+    "types": {
+      "title": "Typer Informasjonskapsler Vi Bruker",
+      "essential": {
+        "title": "Nødvendige Informasjonskapsler",
+        "status": "Alltid Aktive",
+        "description": "Disse informasjonskapslene er nødvendige for at nettsiden skal fungere riktig. De kan ikke deaktiveres da de er essensielle for grunnleggende nettsidefunksjonalitet.",
+        "examples": {
+          "title": "Eksempler inkluderer",
+          "language": "Språkpreferanse (lagret lokalt)",
+          "session": "Sesjonsstyring for skjemaer",
+          "cart": "Handlekurvfunksjonalitet (lokal lagring)",
+          "security": "Grunnleggende sikkerhet og svindelforebygging"
+        }
+      },
+      "functional": {
+        "title": "Funksjonelle Informasjonskapsler",
+        "status": "For Øyeblikket Deaktivert",
+        "description": "Disse informasjonskapslene forbedrer funksjonalitet og personalisering. De kan settes av oss eller tredjepartsleverandører hvis tjenester vi bruker.",
+        "examples": {
+          "title": "Eksempler ville inkludere",
+          "preferences": "Forbedrede brukerpreferanser",
+          "location": "Plasseringsbaserte tjenesteforbedringer",
+          "accessibility": "Tilgjengelighetsfunksjonsinnstillinger",
+          "forms": "Forhåndsutfylling av skjemafelt"
+        }
+      },
+      "analytics": {
+        "title": "Analyseinformasjonskapsler",
+        "status": "For Øyeblikket Deaktivert",
+        "description": "Disse ville hjelpe oss å forstå hvordan besøkende bruker vår nettside ved å samle anonym informasjon om trafikkmønstre og brukeratferd.",
+        "examples": {
+          "title": "Eksempler ville inkludere",
+          "visitors": "Antall besøkende og sidevisninger",
+          "popular": "Mest populære sider og produkter",
+          "performance": "Nettsidens lastetider og ytelse",
+          "errors": "Feilsporing og feilsøking"
+        }
+      },
+      "marketing": {
+        "title": "Markedsføringsinformasjonskapsler",
+        "status": "Brukes Ikke",
+        "description": "Vi bruker for øyeblikket ikke markedsføringsinformasjonskapsler eller sporingspiksler for reklameformål.",
+        "note": "Ingen Markedsføringssporing",
+        "noteContent": "Vi bruker ikke reklameinformasjonskapsler, sosiale mediepiksler eller markedsføringsautomatiseringsverktøy."
+      }
+    },
+    "duration": {
+      "title": "Informasjonskapslenes Varighet",
+      "session": {
+        "title": "Sesjonsinformasjonskapsler",
+        "description": "Slettes når du lukker nettleseren. Brukes for essensielle funksjoner som språkvalg og skjemadata."
+      },
+      "persistent": {
+        "title": "Vedvarende Informasjonskapsler",
+        "description": "Forblir på enheten din til utløp eller manuell sletting. Brukes for å huske preferanser mellom besøk."
+      }
+    },
+    "management": {
+      "title": "Administrere Informasjonskapsler",
+      "description": "Du kan kontrollere informasjonskapsler gjennom dine nettleserinnstillinger. Vær oppmerksom på at deaktivering av visse informasjonskapsler kan påvirke nettsidefunksjonaliteten.",
+      "browsers": {
+        "title": "Nettleserinstruksjoner",
+        "chrome": "Google Chrome",
+        "chromeInstructions": "Innstillinger > Personvern og sikkerhet > Informasjonskapsler",
+        "firefox": "Mozilla Firefox",
+        "firefoxInstructions": "Alternativer > Personvern & Sikkerhet > Informasjonskapsler",
+        "safari": "Safari",
+        "safariInstructions": "Preferanser > Personvern > Informasjonskapsler",
+        "edge": "Microsoft Edge",
+        "edgeInstructions": "Innstillinger > Informasjonskapsler og nettstedstillatelser"
+      },
+      "warning": {
+        "title": "Viktig",
+        "content": "Deaktivering av nødvendige informasjonskapsler kan forhindre at nettsiden fungerer riktig, inkludert språkvalg og skjemainnsendinger."
+      }
+    },
+    "thirdParty": {
+      "title": "Tredjepartstjenester",
+      "description": "Vi bruker minimale tredjepartstjenester. Når implementert kan frakt- og betalingsbehandling involvere informasjonskapsler fra våre partnere.",
+      "services": {
+        "title": "Nåværende Tjenester",
+        "posti": {
+          "title": "Frakttjenester",
+          "description": "Kan bruke informasjonskapsler ved beregning av fraktkostnader og pakkesporing"
+        },
+        "payment": {
+          "title": "Betalingsprosessorer",
+          "description": "Sikre betalingsskjemaer kan bruke informasjonskapsler for svindelforebygging og transaksjonsbehandling"
+        }
+      }
+    },
+    "updates": {
+      "title": "Oppdateringer til Informasjonskapselpolicy",
+      "content": "Vi kan oppdatere denne informasjonskapselpolicyen periodisk for å gjenspeile endringer i våre praksiser eller av andre operasjonelle, juridiske eller regulatoriske grunner. Vennligst sjekk denne siden regelmessig for oppdateringer."
+    },
+    "contact": {
+      "title": "Spørsmål om Informasjonskapsler?",
+      "description": "Hvis du har spørsmål om vår bruk av informasjonskapsler eller denne informasjonskapselpolicyen, kontakt oss:",
+      "email": {
+        "title": "E-post"
+      },
+      "address": {
+        "title": "Adresse"
+      },
+      "button": "Kontakt Oss"
+    }
+  },
+  "navbar": {
+    "back": "Tilbake",
+    "home": "Hjem"
+  },
+  "formInput": {
+    "required": "er påkrevd",
+    "invalidEmail": "Skriv inn en gyldig e-postadresse",
+    "invalidPhone": "Skriv inn et gyldig telefonnummer",
+    "looksGood": "Ser bra ut!",
+    "validPostalCode": "Skriv inn et gyldig postnummer (4-6 siffer)"
+  },
+  "errorBoundary": {
+    "title": "Noe gikk galt",
+    "message": "Beklager, noe gikk galt. Oppdater siden eller prøv igjen senere.",
+    "refresh": "Oppdater Siden"
+  },
+  "loading": {
+    "title": "Laster",
+    "message": "Laster..."
+  },
+  "payment": {
+    "preOrder": "FORHÅNDSBESTILLING",
+    "productAmount": "Produktbeløp:",
+    "shipping": "Frakt:",
+    "total": "Totalt:",
+    "securePayment": "Sikker Betaling",
+    "securePaymentDesc": "Du kan skrive inn informasjonen din trygt",
+    "customerInfo": "Kundeinformasjon",
+    "fullName": "Fullt Navn",
+    "fullNamePlaceholder": "Ditt fulle navn",
+    "email": "E-post",
+    "emailPlaceholder": "eksempel@email.com",
+    "address": "Adresse",
+    "addressPlaceholder": "Din fullstendige adresse",
+    "city": "By",
+    "cityPlaceholder": "By",
+    "postalCode": "Postnummer",
+    "postalCodePlaceholder": "12345",
+    "phone": "Telefon",
+    "phonePlaceholder": "+47 123 45 678",
+    "shippingSelection": "Fraktvalg",
+    "shippingInfo": "Fraktinformasjon",
+    "country": "Land",
+    "selectCountry": "Velg land",
+    "standardShipping": "Standardfrakt",
+    "expressShipping": "Ekspressfrakt",
+    "fasterDelivery": "Raskere levering",
+    "classicPayment": "Klassisk Betaling",
+    "testModeNotice": "* Betalingsprosessen er for øyeblikket i testmodus. Ekte betaling aktiveres snart.",
+    "paymentReceived": "Betaling Mottatt!",
+    "orderProcessing": "Din bestilling behandles",
+    "productTitle": "Økologisk Bokhvetete",
+    "productSubtitle": "Premium Urtete, Koffeinfri",
+    "deliveryTime": {
+      "days1-2": "1-2 virkedager",
+      "days1-3": "1-3 virkedager",
+      "days2-4": "2-4 virkedager",
+      "days3-5": "3-5 virkedager",
+      "days3-7": "3-7 virkedager",
+      "days4-6": "4-6 virkedager",
+      "days4-10": "4-10 virkedager",
+      "days5-7": "5-7 virkedager"
+    },
+    "countries": {
+      "finland": "Finland",
+      "estonia": "Estland",
+      "latvia": "Latvia",
+      "lithuania": "Litauen",
+      "germany": "Tyskland",
+      "austria": "Østerrike",
+      "belgium": "Belgia",
+      "denmark": "Danmark",
+      "france": "Frankrike",
+      "netherlands": "Nederland",
+      "sweden": "Sverige",
+      "norway": "Norge",
+      "ireland": "Irland",
+      "luxembourg": "Luxembourg",
+      "italy": "Italia",
+      "spain": "Spania",
+      "portugal": "Portugal",
+      "greece": "Hellas",
+      "czechRepublic": "Tsjekkia",
+      "poland": "Polen",
+      "romania": "Romania",
+      "bulgaria": "Bulgaria",
+      "croatia": "Kroatia",
+      "slovenia": "Slovenia",
+      "slovakia": "Slovakia",
+      "hungary": "Ungarn",
+      "cyprus": "Kypros",
+      "malta": "Malta",
+      "unitedKingdom": "Storbritannia",
+      "switzerland": "Sveits",
+      "iceland": "Island",
+      "liechtenstein": "Liechtenstein",
+      "albania": "Albania",
+      "andorra": "Andorra",
+      "bosniaHerzegovina": "Bosnia-Hercegovina",
+      "moldova": "Moldova",
+      "montenegro": "Montenegro",
+      "northMacedonia": "Nord-Makedonia",
+      "serbia": "Serbia",
+      "turkey": "Tyrkia",
+      "ukraine": "Ukraina",
+      "kosovo": "Kosovo"
+    },
+    "customsNote": "Toll/MVA betales av mottaker",
+    "packageSize": "Pakkestørrelse:",
+    "packageSizeInfo": "Beregnes automatisk basert på mengde",
+    "alert": {
+      "initializeFailed": "Kunne ikke initialisere betaling. Prøv igjen.",
+      "paymentFailed": "Betaling mislyktes: {error}"
+    },
+    "klarnaInfo": {
+      "title": "Betal trygt med Klarna",
+      "description": "Kreditt-/bankkort, bankoverføring eller Betal senere-alternativer tilgjengelig."
+    },
+    "securityNotice": "Betalingsinformasjonen din er kryptert og sikker",
+    "paymentSection": "Betaling",
+    "productBadge": "100% Tartary bokhvete",
+    "businessDays": "virkedager",
+    "perPackage": "per pakke"
+  },
+  "shippingModal": {
+    "title": "Fraktinformasjon",
+    "subtitle": "Levering fra Finland til Europa",
+    "packageInfo": {
+      "title": "Pakkeinformasjon",
+      "category": "Pakkekategori:",
+      "categoryValue": "XXS (3 x 25 x 35 cm, maks. 2 kg)",
+      "minSize": "Minimumsstørrelse:",
+      "minSizeValue": "3 x 15 x 25 cm",
+      "weight": "Vekt:",
+      "weightValue": "100g (minimumskrav oppfylt)",
+      "vat": "MVA:",
+      "vatValue": "0% for ikke-EU-land"
+    },
+    "shippingRatesTitle": "Fraktkostnader og Leveringstider",
+    "zones": {
+      "baltic": {
+        "name": "Baltiske Land",
+        "countries": "Estland, Latvia, Litauen",
+        "deliveryTime": "1-2 virkedager"
+      },
+      "zone1": {
+        "name": "Sone 1",
+        "countries": "Tyskland, Østerrike, Belgia, Danmark, Frankrike, Nederland, Sverige, Norge",
+        "deliveryTime": "3-5 virkedager"
+      },
+      "zone2": {
+        "name": "Sone 2",
+        "countries": "Italia, Spania, Portugal, Hellas, Tsjekkia, Polen",
+        "deliveryTime": "4-6 virkedager"
+      },
+      "zone3": {
+        "name": "Sone 3-4",
+        "countries": "Øst-Europa og andre fjerne europeiske land",
+        "deliveryTime": "5-7 virkedager"
+      }
+    },
+    "shippingTypes": {
+      "standard": "Standardfrakt",
+      "postalParcel": "Postpakke",
+      "express": "Ekspressfrakt",
+      "expressParcel": "Ekspresspakke"
+    },
+    "importantNotes": {
+      "title": "Viktige Merknader:",
+      "note1": "Bruk OmaPosti-appen eller posti.fi/send for billigste frakt",
+      "note2": "Alle leveranser kan spores med Ship24",
+      "note3": "Baltiske land er det mest økonomiske alternativet (€9,90)",
+      "note4": "Sone 1-2 land har mellomstore gebyrer (€19,90 - €22,90)"
+    }
+  },
+  "tartaryBuckwheatTea": {
+    "topBar": {
+      "shipsAcrossEurope": "Sender over hele Europa",
+      "safePaymentWithKlarna": "Sikker betaling med Klarna"
+    },
+    "header": {
+      "brand": "Minikauppa",
+      "benefits": "Fordeler",
+      "taste": "Smak",
+      "howToBrew": "Hvordan Brygge",
+      "shipping": "Frakt",
+      "faq": "FAQ"
+    },
+    "hero": {
+      "badge": "100% Tatarisk Bokhvete",
+      "title": "Tatarisk Bokhvetete Koffeinfri",
+      "subtitle": "Opplev den autentiske smaken av ristede bokhvetekorn. En tradisjonell nordisk helsete med naturlig søte, ristede toner.",
+      "badges": {
+        "caffeineFree": "Koffeinfri",
+        "roastedNutty": "Ristet & nøtteaktig",
+        "pack100g": "100g pakke"
+      },
+      "price": {
+        "inclVAT": "inkl. MVA"
+      },
+      "quantity": "Mengde:",
+      "addToCart": "Legg i Handlekurv",
+      "premiumQuality": "Premiumkvalitet"
+    },
+    "trustRow": {
+      "secureCheckout": "Sikker utsjekk",
+      "payWithKlarna": "Betal med Klarna",
+      "euWideShipping": "EU-dekkende frakt"
+    },
+    "benefits": {
+      "label": "Hvorfor velge det",
+      "title": "Et mykt ritual, når som helst på dagen",
+      "subtitle": "Naturlig koffeinfri, rik på antioksidanter og perfekt for mindfulnessøyeblikk.",
+      "cards": {
+        "caffeineFree": {
+          "title": "Koffeinfri komfort",
+          "description": "Nyt når som helst — morgen, ettermiddag eller før sengetid — uten å påvirke søvnen din."
+        },
+        "mindfulMoments": {
+          "title": "Mindfulnessøyeblikk",
+          "description": "Et enkelt ritual for å senke farten, puste og nyte noe varmt og beroligende."
+        },
+        "naturallyNourishing": {
+          "title": "Naturlig nærende",
+          "description": "Laget av ristede tatariske bokhvetekorn, en sunn, plantebasert ingrediens."
+        },
+        "glutenFree": {
+          "title": "Allergeninformasjon",
+          "description": "Produsert i et anlegg som også behandler korn som inneholder gluten, soyabønner og nøtter."
+        }
+      }
+    },
+    "taste": {
+      "label": "SMAK & AROMA",
+      "title": "Ristet, varm, lett søt",
+      "description": "Se for deg den trøstende duften av nyrister korn med en subtil honningaktig sødme. Tatarisk bokhvetete har en jordaktig, jordende smak som er unikt tilfredsstillende.",
+      "notes": {
+        "roastedGrain": "Ristet korn",
+        "honeyUndertones": "Honningtoner",
+        "nuttyFinish": "Nøtteaktig avslutning",
+        "earthyWarmth": "Jordaktig varme"
+      },
+      "servingSuggestions": {
+        "label": "SERVERINGSFORSLAG",
+        "hot": "Varm — Klassisk og beroligende, perfekt for koselige kvelder",
+        "iced": "Iskald — Forfriskende og lett, ideell for varme dager",
+        "withHoney": "Med en dæsj honning for ekstra sødme"
+      }
+    },
+    "howToBrew": {
+      "label": "ENKEL TILBEREDNING",
+      "title": "Hvordan Brygge",
+      "subtitle": "Å lage den perfekte koppen er enkelt. Følg disse enkle trinnene for en deilig brygg hver gang.",
+      "steps": {
+        "measure": {
+          "title": "Mål",
+          "description": "Tilsett 1-2 spiseskjeer te per kopp (250ml)"
+        },
+        "heatWater": {
+          "title": "Varm vann",
+          "description": "Kok opp vann til 90-100°C (like under kokepunktet)"
+        },
+        "steep": {
+          "title": "Trekk",
+          "description": "Hell vann over teen og la trekke i 3-5 minutter"
+        },
+        "enjoy": {
+          "title": "Nyt",
+          "description": "Sil og nyt din gylne, aromatiske te"
+        }
+      },
+      "proTip": {
+        "label": "Pro-tips:",
+        "text": "Du kan brygge de samme tebladene 2-3 ganger! Hver infusjon bringer frem litt forskjellige smaknyanser."
+      }
+    },
+    "shipping": {
+      "label": "LEVERING & RETURER",
+      "title": "Fraktinformasjon",
+      "cards": {
+        "europeWide": {
+          "title": "Europaomfattende levering",
+          "description": "Vi sender til alle EU-land. Leveringstider varierer etter destinasjon."
+        },
+        "tracked": {
+          "title": "Sporede forsendelser",
+          "description": "Alle bestillinger inkluderer sporing slik at du kan følge pakken din."
+        },
+        "easyReturns": {
+          "title": "Enkle returer",
+          "description": "Ikke fornøyd? Kontakt oss innen 14 dager for en problemfri retur."
+        }
+      }
+    },
+    "faq": {
+      "label": "Vanlige Spørsmål",
+      "title": "Ofte Stilte Spørsmål",
+      "questions": {
+        "whatIsTartaryBuckwheat": {
+          "question": "Hva er tatarisk bokhvetete?",
+          "answer": "Tatarisk bokhvetete lages av ristede tatariske bokhvetekorn (frø). Det er en tradisjonell drikk som nytes i hele Øst-Asia, kjent for sin karakteristiske nøtteaktige, ristede smak. Til tross for navnet er bokhvete ikke relatert til hvete — det er faktisk et frø fra en blomstrende plante relatert til rabarbra."
+        },
+        "containsCaffeine": {
+          "question": "Inneholder det koffein?",
+          "answer": "Nei, tatarisk bokhvetete er 100% koffeinfri. Du kan nyte det når som helst på dagen eller natten uten å bekymre deg for at det påvirker søvnen eller energinivået ditt."
+        },
+        "taste": {
+          "question": "Hvordan smaker det?",
+          "answer": "Tatarisk bokhvetete har en varm, ristet smak med nøtteaktige undertoner og en subtil naturlig sødme som minner om honning. Det er jordaktig og trøstende — mange beskriver det som lignende ristet bygg eller ristede frokostblader."
+        },
+        "glutenFree": {
+          "question": "Er det glutenfritt?",
+          "answer": "Bokhvete er naturlig glutenfritt — det er et frø, ikke hvete. Imidlertid produseres dette produktet i et anlegg som også behandler korn som inneholder gluten, soyabønner og nøtter, så det kan inneholde spor av disse allergenene."
+        },
+        "shipping": {
+          "question": "Hvor sender dere til?",
+          "answer": "Vi sender over hele Europa til alle EU-land. Leveringstider varierer avhengig av din destinasjon. Du mottar sporingsinformasjon når din bestilling sendes slik at du kan følge pakken din."
+        },
+        "payment": {
+          "question": "Hvilke betalingsmetoder godtar dere?",
+          "answer": "Vi tilbyr sikre betalinger gjennom Klarna, som lar deg betale med kreditt-/debetkort, bankoverføring eller fleksible betalingsalternativer som Betal Senere. Alle transaksjoner er krypterte og sikre."
+        },
+        "storage": {
+          "question": "Hvordan skal jeg oppbevare teen?",
+          "answer": "Oppbevar din bokhvetete på et kjølig, tørt sted unna direkte sollys. Hold pakken forseglet mellom bruk for å bevare ferskheten. Riktig oppbevart holder det seg friskt i opptil 12 måneder."
+        }
+      }
+    },
+    "finalCta": {
+      "label": "KLAR TIL Å PRØVE?",
+      "title": "Tatarisk Bokhvetete",
+      "description": "100g • TatariskBokhvete • Koffeinfri",
+      "addToCart": "Legg i Handlekurv",
+      "shippingInfo": "Sender over hele Europa • Sikker betaling med Klarna"
+    },
+    "footer": {
+      "brand": "Minikauppa",
+      "description": "Vi bringer den eldgamle tradisjonen med bokhvetete til det moderne livet. Enkelt, sunt og bærekraftig.",
+      "quickLinks": {
+        "title": "Hurtiglenker",
+        "shop": "Butikk",
+        "giftSets": "Gavesett",
+        "accessories": "Tilbehør",
+        "about": "Om Oss",
+        "contact": "Kontakt",
+        "soon": "Snart"
+      },
+      "legal": {
+        "title": "Juridisk",
+        "privacyPolicy": "Personvernpolicy",
+        "termsOfService": "Vilkår for Bruk",
+        "cookiePolicy": "Informasjonskapselpolicy",
+        "returns": "Returer",
+        "shipping": "Frakt"
+      },
+      "copyright": "© 2026 minikauppa.fi. Alle rettigheter forbeholdt.",
+      "acceptedPayments": "Aksepterte betalinger:"
+    }
+  },
+  "returns": {
+    "title": "Returer & Refusjoner",
+    "subtitle": "Returpolicy for matprodukter og forhåndsbestillinger",
+    "lastUpdated": "Sist oppdatert",
+    "seo": {
+      "title": "Returpolicy - Minikauppa Matsikkerhet & Returbetingelser",
+      "description": "Forstå Minikauppas returpolicy for matprodukter, forhåndsbestillinger og refusjonsbetingelser. Matsikkerhetsretningslinjer inkludert."
+    },
+    "notice": {
+      "title": "Viktig Merknad - Forhåndsbestillingssystem",
+      "preorder": "Alle bestillinger via vår nettside er forhåndsbestillinger. Vi kontakter kunder for å bekrefte tilgjengelighet, priser og leveringsdetaljer før vi behandler betalinger eller forsendelser.",
+      "contact": "Siden ingen produkter sendes uten forhåndsbekreftelse, kan de fleste retursituasjoner unngås gjennom vår forhåndsbestillingskonsultasjonsprosess."
+    },
+    "policy": {
+      "title": "Returpolicyoversikt",
+      "description": "På grunn av matproduktenes natur og helseforskrifter er vår returpolicy styrt av matsikkerhetsstandarder og EU-forskrifter. Vi er forpliktet til kundetilfredshet samtidig som vi opprettholder de høyeste sikkerhetsstandardene."
+    },
+    "conditions": {
+      "title": "Returbetingelser",
+      "foodSafety": {
+        "title": "Matsikkerhetsbegrensninger",
+        "description": "Av helse- og sikkerhetsgrunner kan visse matprodukter ikke returneres etter sending:",
+        "nonReturnable": {
+          "title": "Ikke-returnerbare varer",
+          "opened": "Produkter med åpnet eller skadet emballasje",
+          "consumed": "Delvis forbrukte produkter",
+          "expired": "Produkter etter utløpsdato",
+          "contaminated": "Produkter utsatt for forurensning eller lagret feil"
+        }
+      },
+      "acceptable": {
+        "title": "Aksepterte Returer",
+        "description": "Vi aksepterer returer og gir refusjoner i følgende situasjoner:",
+        "cases": {
+          "title": "Gyldige returtilfeller",
+          "damaged": "Produkter skadet under frakt (med fotodokumentasjon)",
+          "wrong": "Feil produkter sendt på grunn av vår feil",
+          "defective": "Defekte eller ødelagte produkter ved ankomst",
+          "expired": "Produkter som ankom allerede utløpt"
+        }
+      }
+    },
+    "process": {
+      "title": "Returprosess",
+      "step1": {
+        "title": "Kontakt Oss Først",
+        "description": "E-post eller ring innen 48 timer etter levering"
+      },
+      "step2": {
+        "title": "Gi Detaljer",
+        "description": "Inkluder bilder, ordreinfo og beskrivelse av problemet"
+      },
+      "step3": {
+        "title": "Vent på Instruksjoner",
+        "description": "Vi gir spesifikke returinstruksjoner og refusjonsdetaljer"
+      }
+    },
+    "information": {
+      "title": "Påkrevd Returinformasjon",
+      "description": "Når du kontakter oss om en retur, vennligst gi følgende informasjon for å fremskynde prosessen:",
+      "required": {
+        "title": "Påkrevde Detaljer",
+        "orderNumber": "Ordrenummer eller referanse",
+        "orderDate": "Dato for bestilling og levering",
+        "products": "Spesifikke berørte produkter",
+        "reason": "Detaljert årsak til retur",
+        "photos": "Tydelige bilder av produkter og emballasje",
+        "contact": "Foretrukket kontaktmetode for løsning"
+      }
+    },
+    "timeframes": {
+      "title": "Returtidsrammer",
+      "reporting": {
+        "title": "Rapportering av Problemer",
+        "description": "Alle problemer må rapporteres innen 48 timer etter levering. Dette sikrer at vi kan adressere problemer raskt og opprettholde produktkvalitetsstandarder.",
+        "note": "Kritisk",
+        "noteContent": "Matsikkerhet krever rask rapportering av kvalitetsproblemer."
+      },
+      "processing": {
+        "title": "Behandling av Returer",
+        "description": "Når vi mottar din returforespørsel med påkrevd informasjon, sikter vi mot å løse problemet innen 2-3 virkedager.",
+        "note": "Rask Løsning",
+        "noteContent": "De fleste problemer løses innen 24 timer i åpningstiden."
+      }
+    },
+    "refunds": {
+      "title": "Refusjonspolicy",
+      "description": "Refusjoner behandles i henhold til betalingsmetoden som ble brukt og returens art:",
+      "eligible": {
+        "title": "Refusjon Inkluderer",
+        "productCost": "Full produktkostnad",
+        "originalShipping": "Opprinnelige fraktkostnader (hvis vår feil)",
+        "taxes": "Alle gjeldende skatter og avgifter"
+      },
+      "notEligible": {
+        "title": "Ikke Refunderbart",
+        "returnShipping": "Returfraktkostnader (med mindre vår feil)",
+        "processing": "Betalingsbehandlingsgebyrer",
+        "convenience": "Bekvemmelighets- eller angretturer"
+      },
+      "processing": {
+        "title": "Behandlingstid",
+        "description": "3-5 virkedager etter godkjenning. Refusjoner vises som kreditt på din opprinnelige betalingsmetode."
+      }
+    },
+    "shipping": {
+      "title": "Returfrakt",
+      "description": "Returfraktkostnader og ansvar avhenger av årsaken til returen:",
+      "responsibilities": {
+        "title": "Fraktansvar",
+        "company": {
+          "title": "Vi Betaler Frakt Når",
+          "defective": "Produkter er defekte eller ødelagte",
+          "wrong": "Feil varer ble sendt",
+          "damaged": "Skade oppsto under frakt"
+        },
+        "customer": {
+          "title": "Kunden Betaler Når",
+          "change": "Angrerrett (sjelden for matprodukter)",
+          "satisfaction": "Personlige smakspreferanser",
+          "convenience": "Bekvemmelighetsreturer (hvis tillatt)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Returkontaktinformasjon",
+      "returns": {
+        "title": "Returavdeling",
+        "hours": "Tilgjengelig Man-Fre, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Trenger du Hjelp?",
+        "description": "Vårt kundeserviceteam er her for å hjelpe med å løse eventuelle problemer raskt og rettferdig.",
+        "email": "E-post Returer",
+        "call": "Ring Nå"
+      }
+    },
+    "finalNote": {
+      "title": "Kundetilfredshet",
+      "content": "Selv om matsikkerhetsforskrifter begrenser vår evne til å akseptere visse returer, er vi forpliktet til kundetilfredshet. De fleste problemer kan løses gjennom vår forhåndsbestillingskonsultasjonsprosess. Vi står bak kvaliteten på våre produkter og vil jobbe med deg for å finne en rettferdig løsning."
+    }
+  },
+  "shipping": {
+    "title": "Fraktinformasjon",
+    "subtitle": "Detaljerte fraktkostnader og leveringstider i Europa",
+    "seo": {
+      "title": "Fraktinformasjon - Minikauppa Leveringspriser & Tider",
+      "description": "Se detaljerte fraktkostnader og leveringstider for Minikauppa-bestillinger i Europa. Posti avtalepriser for innenlandske og internasjonale leveranser."
+    },
+    "tabs": {
+      "domestic": "Innenlands",
+      "nordic": "Norden",
+      "europe": "Europa",
+      "calculator": "Kalkulator"
+    },
+    "domestic": {
+      "title": "Innenlands frakt (Finland)",
+      "description": "Rask og pålitelig frakt i Finland",
+      "services": {
+        "priority": {
+          "name": "Priority",
+          "delivery": "1 virkedag",
+          "description": "Raskeste innenlandske levering"
+        },
+        "economy": {
+          "name": "Economy",
+          "delivery": "2-3 virkedager",
+          "description": "Kostnadseffektivt alternativ"
+        }
+      }
+    },
+    "nordic": {
+      "title": "Nordiske land",
+      "description": "Frakt til Sverige, Norge, Danmark og Island",
+      "services": {
+        "priority": {
+          "name": "Priority",
+          "delivery": "2-4 virkedager"
+        },
+        "economy": {
+          "name": "Economy",
+          "delivery": "3-5 virkedager"
+        }
+      }
+    },
+    "europe": {
+      "title": "Europeisk frakt",
+      "description": "Levering over hele Europa med Posti",
+      "zones": {
+        "zone1": {
+          "name": "Sone 1",
+          "countries": "Belgia, Danmark, Estland, Frankrike, Italia, Latvia, Litauen, Luxembourg, Nederland, Østerrike, Polen, Portugal, Tyskland, Spania, Tsjekkia, Ungarn",
+          "delivery": "3-7 virkedager"
+        },
+        "zone2": {
+          "name": "Sone 2",
+          "countries": "Bulgaria, Irland, Kroatia, Romania, Slovakia, Slovenia, Storbritannia",
+          "delivery": "4-8 virkedager"
+        },
+        "zone3": {
+          "name": "Sone 3",
+          "countries": "Hellas, Kypros, Malta",
+          "delivery": "5-10 virkedager"
+        }
+      }
+    },
+    "parcelConnect": {
+      "title": "Parcel Connect",
+      "description": "Alternativt fraktalternativ for europeiske destinasjoner",
+      "delivery": "5-12 virkedager",
+      "note": "Tilgjengelig for utvalgte destinasjoner"
+    },
+    "calculator": {
+      "title": "Fraktkalkulator",
+      "description": "Estimer fraktkostnader basert på pakkevekt",
+      "weight": "Pakkevekt",
+      "selectService": "Velg frakttjeneste for å se estimert kostnad",
+      "estimatedCost": "Estimert kostnad",
+      "deliveryTime": "Estimert levering"
+    },
+    "extras": {
+      "title": "Tilleggstjenester",
+      "cashOnDelivery": {
+        "name": "Postoppkrav",
+        "description": "Betal når du mottar pakken"
+      },
+      "insurance": {
+        "name": "Forsikring",
+        "description": "Ekstra beskyttelse for forsendelsen din"
+      },
+      "fragile": {
+        "name": "Skjør håndtering",
+        "description": "Spesiell omsorg for delikate varer"
+      }
+    },
+    "notes": {
+      "title": "Viktige merknader",
+      "tracking": "Alle forsendelser inkluderer sporing",
+      "customs": "Internasjonale bestillinger kan bli underlagt tollavgifter",
+      "delivery": "Leveringstider er estimater og kan variere",
+      "contact": "Kontakt oss for bulk- eller spesialfraktkrav"
+    }
+  },
+  "klarnaConfirmation": {
+    "loading": "Laster ordrebekreftelse...",
+    "error": {
+      "title": "Ordrefeil",
+      "returnHome": "Tilbake til Hjem"
+    },
+    "success": {
+      "title": "Bestilling Bekreftet!",
+      "continueShopping": "Fortsett å Handle"
+    },
+    "navbar": {
+      "back": "Tilbake",
+      "home": "Hjem",
+      "theme": "Tema",
+      "selectTheme": "Velg Tema",
+      "language": "Norsk"
+    }
+  },
+  "cookieConsent": {
+    "title": "Informasjonskapselinnstillinger",
+    "close": "Lukk",
+    "description": "Vi bruker informasjonskapsler for å forbedre din nettleseropplevelse og analysere nettstedtrafikk gjennom Google Analytics. Ditt personvern er viktig for oss - alle data anonymiseres.",
+    "essentialTitle": "Nødvendige Informasjonskapsler (Alltid Aktive)",
+    "essentialDescription": "Påkrevd for at nettsiden skal fungere riktig (handlekurv, språkpreferanser).",
+    "analyticsTitle": "Analyseinformasjonskapsler (Google Analytics)",
+    "analyticsDescription": "Hjelper oss å forstå hvordan besøkende samhandler med vår nettside. Alle IP-adresser anonymiseres.",
+    "showDetails": "Vis detaljer",
+    "hideDetails": "Skjul detaljer",
+    "acceptAll": "Godta Alle Informasjonskapsler",
+    "rejectAnalytics": "Avvis Analyse",
+    "policyText": "Ved å fortsette å bruke vår side, godtar du vår",
+    "cookiePolicy": "Informasjonskapselpolicy",
+    "and": "og",
+    "privacyPolicy": "Personvernpolicy"
+  },
+  "creditCard": {
+    "title": "Kortinformasjon",
+    "cardNumber": "Kortnummer",
+    "cardNumberPlaceholder": "1234 5678 9012 3456",
+    "cardHolder": "Kortinnehaverens Navn",
+    "cardHolderPlaceholder": "DITT NAVN",
+    "month": "Måned",
+    "year": "År",
+    "cvv": "CVV",
+    "expires": "Utløper",
+    "cardHolderLabel": "Kortinnehaver",
+    "authorizedSignature": "Autorisert Signatur",
+    "securityNote": "Din kortinformasjon er beskyttet med 256-bits SSL-kryptering. Din informasjon er sikker og lagres ikke."
+  },
+  "truckDeliveryButton": {
+    "orderButton": "Legg Inn Bestilling",
+    "orderWithPrice": "Legg Inn Bestilling - €{price}",
+    "delivering": "Din Bestilling Er På Vei...",
+    "orderReceived": "Forhåndsbestilling Mottatt!"
+  },
+  "klarnaCheckoutModal": {
+    "loading": {
+      "title": "Forbereder utsjekk...",
+      "subtitle": "Vennligst vent mens vi laster dine betalingsalternativer."
+    },
+    "error": {
+      "title": "Betalingsfeil",
+      "goBack": "Gå Tilbake",
+      "tryAgain": "Prøv Igjen"
+    },
+    "security": "Utsjekk av Klarna · Kryptert tilkobling"
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "buckwheat": {
+    "title": "Chá de Trigo Sarraceno Orgânico",
+    "newProduct": "NOVO PRODUTO",
+    "subtitle": "Tisana Premium, Sem Cafeína",
+    "description": "Chá de trigo sarraceno orgânico puro proveniente das terras altas pristinas da Europa Oriental. Esta tisana naturalmente livre de cafeína oferece um sabor rico e amendoado com tons terrosos. Rico em rutina e antioxidantes, apoia a saúde cardiovascular e proporciona uma experiência de bebida relaxante focada no bem-estar.",
+    "features": {
+      "organic": "100% Orgânico",
+      "caffeineFree": "Sem Cafeína",
+      "premium": "Qualidade Premium",
+      "antioxidants": "Rico em Antioxidantes"
+    },
+    "seo": {
+      "title": "Chá de Trigo Sarraceno Orgânico - Tisana Premium Sem Cafeína",
+      "description": "Descubra o nosso chá de trigo sarraceno orgânico premium. Sem cafeína, rico em antioxidantes, com sabor naturalmente amendoado. Perfeito para bem-estar e relaxamento.",
+      "keywords": "chá trigo sarraceno, chá orgânico, sem cafeína, tisana, antioxidantes, rutina, chá bem-estar"
+    }
+  },
+  "nuts": {
+    "title": "Frutos Secos Premium Mistos",
+    "newProduct": "NOVO PRODUTO",
+    "subtitle": "Torrados e Salgados, Rico em Proteína",
+    "description": "Uma seleção cuidadosamente curada de frutos secos premium incluindo amêndoas, castanhas de caju, nozes e avelãs. Torrados de forma especializada e levemente salgados à perfeição. Rico em gorduras saudáveis, proteínas e minerais essenciais. Perfeito para petiscar, entreter ou adicionar às suas receitas favoritas.",
+    "features": {
+      "premium": "Seleção Premium",
+      "protein": "Rico em Proteína",
+      "healthy": "Saudável para o Coração",
+      "natural": "Totalmente Natural"
+    },
+    "seo": {
+      "title": "Frutos Secos Premium Mistos - Seleção de Frutos Secos Torrados e Salgados",
+      "description": "Descubra a nossa seleção de frutos secos premium mistos. Rico em proteínas, gorduras saudáveis para o coração, torrados de forma especializada e levemente salgados. Perfeito para lanches saudáveis.",
+      "keywords": "frutos secos mistos, frutos secos premium, frutos secos torrados, lanches saudáveis, proteína, amêndoas, castanhas de caju, nozes"
+    }
+  },
+  "pismaniye": {
+    "title": "Pismaniye Turco Tradicional",
+    "newProduct": "NOVO PRODUTO",
+    "subtitle": "Algodão Doce Artesanal, Receita Autêntica",
+    "description": "Experimente a arte delicada do Pismaniye turco tradicional, uma confecção centenária feita com farinha fina e açúcar, fiada à mão em fios etéreos como algodão. Esta iguaria doce autêntica derrete instantaneamente na sua língua, oferecendo uma textura única e doçura sutil que tem sido apreciada por gerações na Turquia.",
+    "features": {
+      "traditional": "Receita Tradicional",
+      "handSpun": "Feito à Mão",
+      "authentic": "Turco Autêntico",
+      "premium": "Qualidade Premium"
+    },
+    "seo": {
+      "title": "Pismaniye Turco Tradicional - Algodão Doce Autêntico Feito à Mão",
+      "description": "Descubra o Pismaniye turco autêntico, algodão doce feito à mão com métodos tradicionais. Confecção delicada e doce que derrete na sua língua.",
+      "keywords": "pismaniye, doce turco, algodão doce, doces tradicionais, confecção turca, doce artesanal"
+    }
+  },
+  "pismaniye": {
+    "title": "Pismaniye Turco Tradicional",
+    "newProduct": "NOVO PRODUTO",
+    "subtitle": "Algodão Doce Fiado à Mão, Receita Autêntica",
+    "description": "Experimente a arte delicada do Pismaniye turco tradicional, uma confecção centenária feita de farinha fina e açúcar, fiada à mão em fios etéreos semelhantes ao algodão. Esta delícia doce autêntica derrete instantaneamente na sua língua, oferecendo uma textura única e doçura subtil que tem sido acarinhada através de gerações na Turquia.",
+    "features": {
+      "traditional": "Receita Tradicional",
+      "handmade": "Fiado à Mão",
+      "authentic": "Autêntico Turco",
+      "premium": "Qualidade Premium"
+    },
+    "seo": {
+      "title": "Pismaniye Turco Tradicional - Algodão Doce Autêntico Fiado à Mão",
+      "description": "Descubra o autêntico Pismaniye turco, algodão doce fiado à mão com métodos tradicionais. Confecção delicada e doce que derrete na língua.",
+      "keywords": "pismaniye, doces turcos, algodão doce, doces tradicionais, confecção turca, doces fiados à mão"
+    }
+  },
+  "cart": {
+    "addedToCart": "Adicionado ao carrinho!",
+    "proceedToPayment": "Proceder ao pagamento",
+    "continueToPayment": "Complete a sua compra",
+    "inStock": "Em stock - Entrega rápida",
+    "sizeSelection": "Seleção de tamanho",
+    "quantity": "Quantidade",
+    "totalAmount": "Montante total",
+    "packageSize": "Tamanho da Embalagem",
+    "premiumPack": "Embalagem Premium"
+  },
+  "returns": {
+    "title": "Devoluções e Reembolsos",
+    "subtitle": "Política de devoluções para produtos alimentares e pré-encomendas",
+    "lastUpdated": "Última atualização",
+    "seo": {
+      "title": "Política de Devoluções - Segurança Alimentar e Condições de Devolução Minikauppa",
+      "description": "Compreenda a política de devoluções da Minikauppa para produtos alimentares, pré-encomendas e condições de reembolso. Inclui diretrizes de segurança alimentar."
+    },
+    "notice": {
+      "title": "Aviso Importante - Sistema de Pré-encomendas",
+      "preorder": "Todas as encomendas através do nosso website são pré-encomendas. Contactamos os clientes para confirmar disponibilidade, preços e detalhes de entrega antes de processar quaisquer pagamentos ou envios.",
+      "contact": "Como nenhum produto é enviado sem confirmação prévia, a maioria das situações de devolução pode ser evitada através do nosso processo de consultoria de pré-encomendas."
+    },
+    "policy": {
+      "title": "Visão Geral da Política de Devoluções",
+      "description": "Devido à natureza dos produtos alimentares e regulamentações de saúde, a nossa política de devoluções é regida por padrões de segurança alimentar e regulamentações da UE. Estamos comprometidos com a satisfação do cliente mantendo os mais altos padrões de segurança."
+    },
+    "conditions": {
+      "title": "Condições de Devolução",
+      "foodSafety": {
+        "title": "Restrições de Segurança Alimentar",
+        "description": "Por razões de saúde e segurança, certos produtos alimentares não podem ser devolvidos uma vez enviados:",
+        "nonReturnable": {
+          "title": "Itens não devolvíveis",
+          "opened": "Produtos com embalagens abertas ou danificadas",
+          "consumed": "Produtos parcialmente consumidos",
+          "expired": "Produtos após data de validade",
+          "contaminated": "Produtos expostos a contaminantes ou armazenados incorretamente"
+        }
+      },
+      "acceptable": {
+        "title": "Devoluções Aceitáveis",
+        "description": "Aceitamos devoluções e fornecemos reembolsos nas seguintes situações:",
+        "cases": {
+          "title": "Casos de devolução válidos",
+          "damaged": "Produtos danificados durante o envio (com prova fotográfica)",
+          "wrong": "Produtos errados enviados por nosso erro",
+          "defective": "Produtos defeituosos ou estragados à chegada",
+          "expired": "Produtos que chegaram já expirados"
+        }
+      }
+    },
+    "process": {
+      "title": "Processo de Devolução",
+      "step1": {
+        "title": "Contacte-nos Primeiro",
+        "description": "Envie email ou ligue dentro de 48 horas da entrega"
+      },
+      "step2": {
+        "title": "Forneça Detalhes",
+        "description": "Inclua fotos, informação da encomenda e descrição do problema"
+      },
+      "step3": {
+        "title": "Aguarde Instruções",
+        "description": "Forneceremos instruções específicas de devolução e detalhes de reembolso"
+      }
+    },
+    "information": {
+      "title": "Informação Necessária para Devolução",
+      "description": "Ao contactar-nos sobre uma devolução, forneça as seguintes informações para acelerar o processo:",
+      "required": {
+        "title": "Detalhes Necessários",
+        "orderNumber": "Número da encomenda ou referência",
+        "orderDate": "Data da encomenda e entrega",
+        "products": "Produtos específicos afetados",
+        "reason": "Razão detalhada para a devolução",
+        "photos": "Fotos claras dos produtos e embalagem",
+        "contact": "Método de contacto preferido para resolução"
+      }
+    },
+    "timeframes": {
+      "title": "Prazos de Devolução",
+      "reporting": {
+        "title": "Reportar Problemas",
+        "description": "Todos os problemas devem ser reportados dentro de 48 horas da entrega. Isto garante que podemos resolver problemas rapidamente e manter padrões de qualidade do produto.",
+        "note": "Crítico",
+        "noteContent": "A segurança alimentar requer reporte rápido de quaisquer problemas de qualidade."
+      },
+      "processing": {
+        "title": "Processar Devoluções",
+        "description": "Uma vez que recebamos o seu pedido de devolução com as informações necessárias, visamos resolver o problema dentro de 2-3 dias úteis.",
+        "note": "Resolução Rápida",
+        "noteContent": "A maioria dos problemas é resolvida dentro de 24 horas durante horário comercial."
+      }
+    },
+    "refunds": {
+      "title": "Política de Reembolso",
+      "description": "Reembolsos são processados de acordo com o método de pagamento usado e a natureza da devolução:",
+      "eligible": {
+        "title": "Reembolso Inclui",
+        "productCost": "Custo completo do produto",
+        "originalShipping": "Custos de envio originais (se nosso erro)",
+        "taxes": "Todos os impostos e taxas aplicáveis"
+      },
+      "notEligible": {
+        "title": "Não Reembolsável",
+        "returnShipping": "Custos de envio de devolução (exceto se nosso erro)",
+        "processing": "Taxas de processamento de pagamento",
+        "convenience": "Devoluções por conveniência ou mudança de opinião"
+      },
+      "processing": {
+        "title": "Tempo de Processamento",
+        "description": "3-5 dias úteis após aprovação. Reembolsos aparecem como crédito no seu método de pagamento original."
+      }
+    },
+    "shipping": {
+      "title": "Envio de Devolução",
+      "description": "Custos de envio de devolução e responsabilidades dependem da razão da devolução:",
+      "responsibilities": {
+        "title": "Responsabilidade de Envio",
+        "company": {
+          "title": "Pagamos Envio Quando",
+          "defective": "Produtos são defeituosos ou estragados",
+          "wrong": "Itens errados foram enviados",
+          "damaged": "Danos ocorreram durante o envio"
+        },
+        "customer": {
+          "title": "Cliente Paga Quando",
+          "change": "Mudança de opinião (raro para produtos alimentares)",
+          "satisfaction": "Preferências de gosto pessoais",
+          "convenience": "Devoluções por conveniência (se permitido)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Informação de Contacto para Devoluções",
+      "returns": {
+        "title": "Departamento de Devoluções",
+        "hours": "Disponível Seg-Sex, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Precisa de Ajuda?",
+        "description": "A nossa equipa de atendimento ao cliente está aqui para ajudar a resolver quaisquer problemas de forma rápida e justa.",
+        "email": "Email Devoluções",
+        "call": "Ligar Agora"
+      }
+    },
+    "finalNote": {
+      "title": "Satisfação do Cliente",
+      "content": "Embora as regulamentações de segurança alimentar limitem a nossa capacidade de aceitar certas devoluções, estamos comprometidos com a satisfação do cliente. A maioria dos problemas pode ser resolvida através do nosso processo de consultoria de pré-encomendas. Apoiamos a qualidade dos nossos produtos e trabalharemos consigo para encontrar uma solução justa."
+    }
+  }
+}

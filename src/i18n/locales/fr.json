@@ -1,0 +1,325 @@
+{
+  "buckwheat": {
+    "title": "Thé de Sarrasin Bio",
+    "newProduct": "NOUVEAU PRODUIT",
+    "subtitle": "Tisane Premium, Sans Caféine",
+    "description": "Thé de sarrasin bio pur provenant des hauts plateaux pristins d'Europe de l'Est. Cette tisane naturellement sans caféine offre une saveur riche et noisettée avec des notes terreuses. Riche en rutine et antioxydants, il soutient la santé cardiovasculaire et offre une expérience de dégustation apaisante axée sur le bien-être.",
+    "features": {
+      "organic": "100% Bio",
+      "caffeineFree": "Sans Caféine",
+      "premium": "Qualité Premium",
+      "antioxidants": "Riche en Antioxydants"
+    },
+    "seo": {
+      "title": "Thé de Sarrasin Bio - Tisane Premium Sans Caféine",
+      "description": "Découvrez notre thé de sarrasin bio premium. Sans caféine, riche en antioxydants, avec une saveur naturellement noisettée. Parfait pour le bien-être et la détente.",
+      "keywords": "thé de sarrasin, thé bio, sans caféine, tisane, antioxydants, rutine, thé bien-être"
+    }
+  },
+  "nuts": {
+    "title": "Mélange de Noix Premium",
+    "newProduct": "NOUVEAU PRODUIT",
+    "subtitle": "Grillées & Salées, Riches en Protéines",
+    "description": "Une sélection soigneusement choisie de noix premium incluant amandes, noix de cajou, noix et noisettes. Expertement grillées et légèrement salées à la perfection. Riches en graisses saines, protéines et minéraux essentiels. Parfaites pour grignoter, recevoir ou ajouter à vos recettes favorites.",
+    "features": {
+      "premium": "Sélection Premium",
+      "protein": "Riche en Protéines",
+      "healthy": "Bon pour le Cœur",
+      "natural": "Tout Naturel"
+    },
+    "seo": {
+      "title": "Mélange de Noix Premium - Sélection de Noix Grillées & Salées",
+      "description": "Découvrez notre sélection de noix premium. Riche en protéines, graisses bénéfiques, expertement grillées et légèrement salées. Parfait pour un en-cas sain.",
+      "keywords": "mélange de noix, noix premium, noix grillées, en-cas sains, protéines, amandes, cajou, noix"
+    }
+  },
+  "pismaniye": {
+    "title": "Pismaniye Turc Traditionnel",
+    "newProduct": "NOUVEAU PRODUIT",
+    "subtitle": "Barbe à Papa Filée à la Main, Recette Authentique",
+    "description": "Découvrez l'art délicat du Pismaniye turc traditionnel, une confiserie séculaire faite de farine fine et de sucre, filée à la main en fils éthérés semblables au coton. Cette délicatesse sucrée authentique fond instantanément sur la langue, offrant une texture unique et une douceur subtile qui est chérie à travers les générations en Turquie.",
+    "features": {
+      "traditional": "Recette Traditionnelle",
+      "handmade": "Filé à la Main",
+      "authentic": "Authentique Turc",
+      "premium": "Qualité Premium"
+    },
+    "seo": {
+      "title": "Pismaniye Turc Traditionnel - Barbe à Papa Authentique Filée à la Main",
+      "description": "Découvrez l'authentique Pismaniye turc, barbe à papa filée à la main selon des méthodes traditionnelles. Confiserie délicate et sucrée qui fond sur la langue.",
+      "keywords": "pismaniye, bonbon turc, barbe à papa, douceurs traditionnelles, confiserie turque, bonbon filé à la main"
+    }
+  },
+  "cart": {
+    "addedToCart": "Ajouté au panier!",
+    "proceedToPayment": "Procéder au paiement",
+    "continueToPayment": "Finalisez votre achat",
+    "inStock": "En stock - Livraison rapide",
+    "sizeSelection": "Sélection de taille",
+    "quantity": "Quantité",
+    "totalAmount": "Montant total",
+    "packageSize": "Taille du paquet",
+    "premiumPack": "Paquet Premium"
+  },
+  "about": {
+    "title": "À propos de Minikauppa",
+    "subtitle": "Produits bio premium du monde entier",
+    "seo": {
+      "title": "À propos de Minikauppa - Produits Bio Premium & Aliments Wellness",
+      "description": "Découvrez la mission de Minikauppa d'apporter des produits bio premium du monde entier. Qualité, wellness et saveurs authentiques."
+    },
+    "story": {
+      "title": "Notre Histoire",
+      "content": "Minikauppa a été fondé avec une mission simple: vous apporter les meilleurs produits bio et premium du monde entier."
+    },
+    "values": {
+      "title": "Nos Valeurs",
+      "quality": {
+        "title": "Qualité Premium",
+        "content": "Nous ne sélectionnons que les meilleurs ingrédients et produits."
+      },
+      "authenticity": {
+        "title": "Traditions Authentiques", 
+        "content": "Nous honorons les méthodes et recettes traditionnelles."
+      },
+      "sustainability": {
+        "title": "Approvisionnement Durable",
+        "content": "Nous priorisons l'approvisionnement respectueux de l'environnement."
+      },
+      "wellness": {
+        "title": "Santé & Bien-être",
+        "content": "Chaque produit est sélectionné pour votre santé."
+      },
+      "global": {
+        "title": "Approvisionnement Global",
+        "content": "Nous nous approvisionnons en produits authentiques de leurs pays d'origine, travaillant directement avec des producteurs traditionnels."
+      },
+      "personal": {
+        "title": "Service Personnel",
+        "content": "Nous fournissons un service client personnalisé et construisons des relations durables."
+      },
+      "care": {
+        "title": "Soin & Attention",
+        "content": "Chaque commande reçoit notre attention complète, de la sélection à la livraison."
+      }
+    },
+    "products": {
+      "title": "Nos Produits",
+      "organic": {
+        "title": "Thé de Sarrasin Bio",
+        "description": "Thé aux herbes premium sans caféine des hautes terres d'Europe de l'Est."
+      },
+      "nuts": {
+        "title": "Mélange de Noix Premium",
+        "description": "Sélection torréfiée d'amandes, noix de cajou, noix et noisettes."
+      },
+      "sweets": {
+        "title": "Pismaniye Turc Traditionnel",
+        "description": "Confiserie de barbe à papa authentique filée à la main selon les méthodes traditionnelles."
+      }
+    },
+    "mission": {
+      "title": "Notre Mission",
+      "content": "Rendre les produits premium accessibles à tous."
+    },
+    "team": {
+      "title": "Notre Équipe",
+      "content": "Une équipe passionnée d'experts qualité."
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Contactez-nous pour des commandes groupées, des demandes personnalisées ou toute question",
+    "seo": {
+      "title": "Contactez-nous - Minikauppa Commandes Groupées & Demandes Personnalisées",
+      "description": "Contactez Minikauppa pour des commandes groupées de plus de 99 articles, demandes de produits personnalisés et informations de précommande."
+    },
+    "email": {
+      "title": "Envoyez-nous un e-mail",
+      "description": "Nous répondons dans les 24 heures"
+    },
+    "phone": {
+      "title": "Appelez-nous",
+      "description": "Lun-Ven, 9h00-17h00 EET"
+    },
+    "address": {
+      "title": "Visitez-nous",
+      "street": "Business Park, Suite 100",
+      "city": "00100 Helsinki, Finlande"
+    },
+    "hours": {
+      "title": "Heures d'ouverture",
+      "weekdays": "Lun-Ven: 9h00-17h00",
+      "weekend": "Sam-Dim: Fermé"
+    },
+    "bulk": {
+      "title": "Commandes Groupées",
+      "description": "Tarifs et conditions spéciaux pour les grandes commandes:",
+      "minimum": "100+ articles minimum",
+      "discount": "Remises sur volume disponibles",
+      "customization": "Options d'emballage personnalisé",
+      "shipping": "Livraison gratuite sur les commandes groupées"
+    },
+    "form": {
+      "title": "Envoyez-nous un message",
+      "success": "Message envoyé!",
+      "successMessage": "Nous vous recontacterons bientôt.",
+      "orderType": "Type de commande",
+      "bulkOrder": "Commande groupée (100+ articles)",
+      "bulkOrderDesc": "Tarifs spéciaux pour de grandes quantités",
+      "preOrder": "Information de précommande",
+      "preOrderDesc": "Soyez notifié quand les produits sont disponibles",
+      "name": "Nom complet",
+      "namePlaceholder": "Entrez votre nom complet",
+      "email": "Adresse e-mail",
+      "emailPlaceholder": "votre@email.com",
+      "subject": "Sujet",
+      "subjectPlaceholder": "Comment pouvons-nous vous aider?",
+      "message": "Message",
+      "messagePlaceholder": "Parlez-nous de vos besoins, exigences de quantité ou toute question...",
+      "submit": "Envoyer le message"
+    }
+  },
+  "returns": {
+    "title": "Retours et Remboursements",
+    "subtitle": "Politique de retour pour les produits alimentaires et les précommandes",
+    "lastUpdated": "Dernière mise à jour",
+    "seo": {
+      "title": "Politique de Retours - Sécurité Alimentaire et Conditions de Retour Minikauppa",
+      "description": "Comprenez la politique de retours de Minikauppa pour les produits alimentaires, précommandes et conditions de remboursement. Inclut les directives de sécurité alimentaire."
+    },
+    "notice": {
+      "title": "Avis Important - Système de Précommandes",
+      "preorder": "Toutes les commandes via notre site web sont des précommandes. Nous contactons les clients pour confirmer la disponibilité, les prix et les détails de livraison avant de traiter tout paiement ou expédition.",
+      "contact": "Étant donné qu'aucun produit n'est expédié sans confirmation préalable, la plupart des situations de retour peuvent être évitées grâce à notre processus de consultation de précommande."
+    },
+    "policy": {
+      "title": "Aperçu de la Politique de Retours",
+      "description": "En raison de la nature des produits alimentaires et des réglementations sanitaires, notre politique de retours est régie par les normes de sécurité alimentaire et les réglementations de l'UE. Nous nous engageons à la satisfaction client tout en maintenant les plus hauts standards de sécurité."
+    },
+    "conditions": {
+      "title": "Conditions de Retour",
+      "foodSafety": {
+        "title": "Restrictions de Sécurité Alimentaire",
+        "description": "Pour des raisons de santé et de sécurité, certains produits alimentaires ne peuvent pas être retournés une fois expédiés :",
+        "nonReturnable": {
+          "title": "Articles non retournables",
+          "opened": "Produits avec emballage ouvert ou endommagé",
+          "consumed": "Produits partiellement consommés",
+          "expired": "Produits dépassés la date d'expiration",
+          "contaminated": "Produits exposés à des contaminants ou mal stockés"
+        }
+      },
+      "acceptable": {
+        "title": "Retours Acceptables",
+        "description": "Nous accepterons les retours et fournirons des remboursements dans les situations suivantes :",
+        "cases": {
+          "title": "Cas de retour valides",
+          "damaged": "Produits endommagés pendant l'expédition (avec preuves photographiques)",
+          "wrong": "Mauvais produits envoyés par notre erreur",
+          "defective": "Produits défectueux ou avariés à l'arrivée",
+          "expired": "Produits arrivés déjà expirés"
+        }
+      }
+    },
+    "process": {
+      "title": "Processus de Retour",
+      "step1": {
+        "title": "Contactez-nous d'abord",
+        "description": "Envoyez un e-mail ou appelez dans les 48 heures suivant la livraison"
+      },
+      "step2": {
+        "title": "Fournissez les Détails",
+        "description": "Incluez photos, informations de commande et description du problème"
+      },
+      "step3": {
+        "title": "Attendez les Instructions",
+        "description": "Nous fournirons des instructions de retour spécifiques et détails de remboursement"
+      }
+    },
+    "information": {
+      "title": "Informations Requises pour le Retour",
+      "description": "Lorsque vous nous contactez pour un retour, veuillez fournir les informations suivantes pour accélérer le processus :",
+      "required": {
+        "title": "Détails Requis",
+        "orderNumber": "Numéro de commande ou référence",
+        "orderDate": "Date de commande et de livraison",
+        "products": "Produits spécifiques concernés",
+        "reason": "Raison détaillée du retour",
+        "photos": "Photos claires des produits et emballages",
+        "contact": "Méthode de contact préférée pour la résolution"
+      }
+    },
+    "timeframes": {
+      "title": "Délais de Retour",
+      "reporting": {
+        "title": "Signalement des Problèmes",
+        "description": "Tous les problèmes doivent être signalés dans les 48 heures suivant la livraison. Cela nous assure de pouvoir résoudre les problèmes rapidement et maintenir les standards de qualité des produits.",
+        "note": "Critique",
+        "noteContent": "La sécurité alimentaire exige un signalement rapide de tout problème de qualité."
+      },
+      "processing": {
+        "title": "Traitement des Retours",
+        "description": "Une fois que nous recevons votre demande de retour avec les informations requises, nous visons à résoudre le problème dans les 2-3 jours ouvrables.",
+        "note": "Résolution Rapide",
+        "noteContent": "La plupart des problèmes sont résolus dans les 24 heures pendant les heures ouvrables."
+      }
+    },
+    "refunds": {
+      "title": "Politique de Remboursement",
+      "description": "Les remboursements sont traités selon la méthode de paiement utilisée et la nature du retour :",
+      "eligible": {
+        "title": "Le Remboursement Inclut",
+        "productCost": "Coût complet du produit",
+        "originalShipping": "Frais d'expédition originaux (si notre erreur)",
+        "taxes": "Toutes les taxes et frais applicables"
+      },
+      "notEligible": {
+        "title": "Non Remboursable",
+        "returnShipping": "Frais d'expédition de retour (sauf si notre erreur)",
+        "processing": "Frais de traitement des paiements",
+        "convenience": "Retours de convenance ou changement d'avis"
+      },
+      "processing": {
+        "title": "Temps de Traitement",
+        "description": "3-5 jours ouvrables après approbation. Les remboursements apparaissent comme crédit sur votre méthode de paiement originale."
+      }
+    },
+    "shipping": {
+      "title": "Expédition de Retour",
+      "description": "Les frais d'expédition de retour et responsabilités dépendent de la raison du retour :",
+      "responsibilities": {
+        "title": "Responsabilité d'Expédition",
+        "company": {
+          "title": "Nous Payons l'Expédition Quand",
+          "defective": "Les produits sont défectueux ou avariés",
+          "wrong": "De mauvais articles ont été envoyés",
+          "damaged": "Des dommages ont eu lieu pendant l'expédition"
+        },
+        "customer": {
+          "title": "Le Client Paie Quand",
+          "change": "Changement d'avis (rare pour produits alimentaires)",
+          "satisfaction": "Préférences de goût personnel",
+          "convenience": "Retours de convenance (si permis)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Informations de Contact pour les Retours",
+      "returns": {
+        "title": "Département des Retours",
+        "hours": "Disponible Lun-Ven, 9h00-17h00 EET"
+      },
+      "help": {
+        "title": "Besoin d'Aide ?",
+        "description": "Notre équipe de service client est là pour aider à résoudre tout problème rapidement et équitablement.",
+        "email": "E-mail Retours",
+        "call": "Appeler Maintenant"
+      }
+    },
+    "finalNote": {
+      "title": "Satisfaction Client",
+      "content": "Bien que les réglementations de sécurité alimentaire limitent notre capacité à accepter certains retours, nous nous engageons à la satisfaction client. La plupart des problèmes peuvent être résolus grâce à notre processus de consultation de précommande. Nous garantissons la qualité de nos produits et travaillerons avec vous pour trouver une solution équitable."
+    }
+  }
+}

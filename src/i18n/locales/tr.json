@@ -1,0 +1,1263 @@
+{
+  "footer": {
+    "ourProducts": "Ürünlerimiz",
+    "description": "Dünyanın dört bir yanından premium ürünler. Sağlığınız ve iyi hissetmeniz için özenle seçilmiş kaliteli malzemeler.",
+    "address": "Helsinki, Finlandiya",
+    "hours": "Pzt-Cum: 9:00-17:00",
+    "quickLinks": "Hızlı Bağlantılar",
+    "contact": "Bize Ulaşın",
+    "about": "Hakkımızda",
+    "faq": "Sıkça Sorulan Sorular",
+    "shipping": "Kargo Bilgisi",
+    "returns": "İadeler",
+    "orderInfo": "Sipariş Bilgisi",
+    "maxQuantity": "Sipariş Limitleri",
+    "maxQuantityText": "Tek siparişte maksimum 99 ürün",
+    "bulkOrders": "Toplu Siparişler",
+    "bulkOrdersText": "100+ ürün için özel fiyat teklifi almak üzere bizimle iletişime geçin",
+    "preOrders": "Ön Siparişler",
+    "preOrdersText": "Tüm siparişler ön siparişlerdir, sizinle iletişime geçeceğiz",
+    "rights": "Tüm hakları saklıdır.",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları",
+    "cookies": "Çerez Politikası"
+  },
+  "about": {
+    "title": "Minikauppa Hakkında",
+    "subtitle": "Dünyanın dört bir yanından premium ürünler",
+    "seo": {
+      "title": "Minikauppa Hakkında - Premium Organik Ürünler & Sağlıklı Gıdalar",
+      "description": "Minikauppa'nın dünyanın dört bir yanından premium ürünler getirme misyonunu öğrenin. Kalite, sağlık ve otantik lezzetler.",
+      "keywords": "minikauppa hakkında, organik ürünler, premium gıdalar, sağlık, kaliteli malzemeler"
+    },
+    "story": {
+      "title": "Hikayemiz",
+      "content": "Minikauppa, basit bir misyonla kuruldu: size dünyanın dört bir yanından özenle seçilmiş premium ürünleri sunmak. Harika malzemelerin ve düşünceli tedariklerin en otantik günlük deneyimleri yarattığına inanıyoruz. Doğal olarak kafeinsiz, sıcak bir tada sahip Tatar karabuğday çayından itibaren koleksiyonumuzdaki her ürün, olağanüstü kalitesi ve gerçek tadı için seçilmiştir."
+    },
+    "values": {
+      "title": "Değerlerimiz",
+      "quality": {
+        "title": "Premium Kalite",
+        "content": "Yalnızca en iyi malzemeleri ve ürünleri tedarik ediyor, mükemmellik taahhüdümüzü paylaşan güvenilir tedarikçilerle doğrudan çalışıyoruz."
+      },
+      "authenticity": {
+        "title": "Otantik Gelenekler",
+        "content": "Geleneksel yöntemlere ve tariflere saygı duyuyor, nesilden nesile aktarılan otantik tatları ve teknikleri koruyoruz."
+      },
+      "sustainability": {
+        "title": "Sürdürülebilir Tedarik",
+        "content": "Çevreye duyarlı tedariki önceliklendiriyor ve gezegeni ve topluluklarını önemseyen üreticileri destekliyoruz."
+      },
+      "wellness": {
+        "title": "Sağlık & İyi Hissetme",
+        "content": "Sunduğumuz her ürün, sağlığınız ve esenliğiniz düşünülerek seçiliyor ve doğal, bütünsel beslenme sağlıyor."
+      },
+      "global": {
+        "title": "Global Tedarik",
+        "content": "Ürünleri menşe ülkelerinden tedarik ediyor, dünya genelindeki geleneksel üreticilerle doğrudan çalışıyoruz."
+      },
+      "personal": {
+        "title": "Kişisel Hizmet",
+        "content": "Kişiselleştirilmiş müşteri hizmeti sunuyor ve dünya genelindeki müşterilerimizle kalıcı ilişkiler kuruyoruz."
+      },
+      "care": {
+        "title": "Özen & Dikkat",
+        "content": "Her sipariş, seçimden teslimata kadar tam dikkatimizi alır ve memnuniyetinizi garanti eder."
+      }
+    },
+    "products": {
+      "title": "Ürünlerimiz",
+      "organic": {
+        "title": "Organik Karabuğday Çayı",
+        "description": "Doğu Avrupa yaylalarından premium kafeinsiz bitki çayı, antioksidanlar ve sağlık faydaları açısından zengin."
+      },
+      "nuts": {
+        "title": "Premium Karışık Kuruyemiş",
+        "description": "Badem, kaju, ceviz ve fındığın uzman ellerle kavrulmuş seçimi, sağlıklı atıştırmalar için mükemmel."
+      },
+      "sweets": {
+        "title": "Geleneksel Türk Pişmaniyesi",
+        "description": "Geleneksel yöntemlerle yapılan otantik el yapımı pamuk helva, narin bir Türk lezzeti."
+      }
+    },
+    "mission": {
+      "title": "Misyonumuz",
+      "content": "Dünya genelinde geleneksel üreticileri ve sürdürülebilir uygulamaları desteklerken premium, otantik ve sağlıklı ürünleri herkes için erişilebilir kılmak."
+    },
+    "team": {
+      "title": "Ekibimiz",
+      "content": "Size dünya genelinden en iyi ürünleri getirmeye adanmış tutkulu bir yemek meraklıları, sağlık savunucuları ve kalite uzmanları ekibiyiz. Ekibimiz sunduğumuz her ürünü kişisel olarak test eder ve onaylar."
+    }
+  },
+  "contact": {
+    "title": "Bize Ulaşın",
+    "subtitle": "Toplu siparişler, özel talepler veya sorularınız için bize ulaşın",
+    "seo": {
+      "title": "Bize Ulaşın - Minikauppa Toplu Siparişler & Özel Talepler",
+      "description": "99'dan fazla ürün için toplu siparişler, özel ürün talepleri ve ön sipariş bilgisi için Minikauppa ile iletişime geçin. Hızlı yanıt garantisi."
+    },
+    "email": {
+      "title": "E-posta Gönderin",
+      "description": "24 saat içinde yanıt veriyoruz"
+    },
+    "phone": {
+      "title": "Bizi Arayın",
+      "description": "Pzt-Cum, 9:00-17:00 EET"
+    },
+    "address": {
+      "title": "Ziyaret Edin",
+      "street": "Niittyläntie 3",
+      "city": "00620 Helsinki, Finlandiya"
+    },
+    "hours": {
+      "title": "Çalışma Saatleri",
+      "weekdays": "Pzt-Cum: 11:00-17:00",
+      "weekend": "Cmt-Paz: Kapalı"
+    },
+    "bulk": {
+      "title": "Toplu Siparişler",
+      "description": "Büyük siparişler için özel fiyatlandırma ve koşullar:",
+      "minimum": "Minimum 100+ ürün",
+      "discount": "Hacim indirimleri mevcut",
+      "shipping": "Toplu siparişlerde ücretsiz kargo"
+    },
+    "form": {
+      "title": "Mesaj Gönderin",
+      "success": "Mesaj Gönderildi!",
+      "successMessage": "En kısa sürede size dönüş yapacağız.",
+      "orderType": "Sipariş Türü",
+      "bulkOrder": "Toplu Sipariş (100+ ürün)",
+      "bulkOrderDesc": "Büyük miktarlar için özel fiyatlandırma",
+      "preOrder": "Ön Sipariş Bilgisi",
+      "preOrderDesc": "Ürünler mevcut olduğunda bildirim alın",
+      "name": "Ad Soyad",
+      "namePlaceholder": "Adınızı ve soyadınızı girin",
+      "email": "E-posta Adresi",
+      "emailPlaceholder": "ornek@email.com",
+      "subject": "Konu",
+      "subjectPlaceholder": "Size nasıl yardımcı olabiliriz?",
+      "message": "Mesaj",
+      "messagePlaceholder": "İhtiyaçlarınızı, miktar gereksinimlerinizi veya sorularınızı bize anlatın...",
+      "submit": "Mesaj Gönder"
+    }
+  },
+  "faq": {
+    "title": "Sıkça Sorulan Sorular",
+    "subtitle": "Ürünlerimiz, siparişlerimiz ve hizmetlerimiz hakkında sık sorulan soruların yanıtlarını bulun",
+    "seo": {
+      "title": "SSS - Minikauppa Sıkça Sorulan Sorular & Müşteri Desteği",
+      "description": "Minikauppa ürünleri, sipariş verme, kargo ve müşteri desteği hakkında sıkça sorulan soruların yanıtlarını alın."
+    },
+    "categories": {
+      "orders": {
+        "title": "Siparişler & Ön Siparişler",
+        "questions": {
+          "preorder": {
+            "question": "Ön siparişler nasıl çalışır?",
+            "answer": "Tüm siparişlerimiz ön siparişlerdir. Sipariş verdikten sonra, stok durumunu onaylamak, ödemeyi düzenlemek ve teslimat detaylarını sağlamak için 24 saat içinde sizinle iletişime geçeceğiz."
+          },
+          "quantity": {
+            "question": "Miktar limitleri nedir?",
+            "answer": "Normal siparişler için 99 adede kadar sipariş verebilirsiniz. 100 veya daha fazla miktar için lütfen toplu fiyatlandırma ve özel düzenlemeler için bizimle iletişime geçin."
+          },
+          "cancel": {
+            "question": "Ön siparişimi iptal edebilir miyim?",
+            "answer": "Evet, siparişi onaylamamızdan ve ödemeyi düzenlememizden önce herhangi bir zamanda ön siparişinizi iptal edebilirsiniz. En kısa sürede bizimle iletişime geçin."
+          },
+          "confirmation": {
+            "question": "Sipariş onayını ne zaman alacağım?",
+            "answer": "Sipariş verdikten hemen sonra e-posta onayı alacaksınız. Ardından ürün mevcudiyetini onaylamak ve sonraki adımları düzenlemek için 24 saat içinde sizinle iletişime geçeceğiz."
+          }
+        }
+      },
+      "shipping": {
+        "title": "Kargo & Teslimat",
+        "questions": {
+          "countries": {
+            "question": "Hangi ülkelere gönderim yapıyorsunuz?",
+            "answer": "Öncelikli olarak Avrupa Birliği içinde ve Finlandiya'nın komşu ülkelerine gönderim yapıyoruz. Belirli ülke mevcudiyeti için lütfen konumunuzla birlikte bizimle iletişime geçin."
+          },
+          "delivery": {
+            "question": "Teslimat ne kadar sürer?",
+            "answer": "Teslimat genellikle Finlandiya içinde 3-7 iş günü, diğer AB ülkelerine 5-14 iş günü sürer, varış noktasına ve kargo yöntemine bağlı olarak."
+          },
+          "tracking": {
+            "question": "Siparişimi takip edebilir miyim?",
+            "answer": "Evet, siparişiniz gönderildiğinde, paketinizin ilerlemesini izleyebilmeniz için size bir takip numarası sağlayacağız."
+          },
+          "damage": {
+            "question": "Siparişim hasarlı gelirse ne olur?",
+            "answer": "Siparişiniz hasarlı gelirse, lütfen hasarın fotoğraflarıyla hemen bizimle iletişime geçin. En kısa sürede değiştirme veya tam iade düzenleyeceğiz."
+          }
+        }
+      },
+      "products": {
+        "title": "Ürünler & Kalite",
+        "questions": {
+          "organic": {
+            "question": "Ürünleriniz gerçekten organik mi?",
+            "answer": "Evet, organik ürünlerimiz sertifikalıdır ve katı AB organik standartlarını karşılar. Sertifikalı üreticilerle doğrudan çalışıyor ve tam izlenebilirliği sürdürüyoruz."
+          },
+          "freshness": {
+            "question": "Ürün tazeliğini nasıl sağlıyorsunuz?",
+            "answer": "Ürünleri doğrudan üreticilerden tedarik ediyor ve uygun depolama koşullarını sürdürüyoruz. Çoğu ürün maksimum tazelik için göndermeden kısa süre önce paketlenir."
+          },
+          "pismaniye": {
+            "question": "Pişmaniye nedir ve nasıl yapılır?",
+            "answer": "Pişmaniye, şeker ve unun pamuk benzeri iplikler halinde el ile çekilmesiyle yapılan geleneksel bir Türk tatlısıdır. Pişmaniyemiz Türkiye'deki usta zanaatkarlar tarafından yüzyıllık tekniklerle yapılmaktadır."
+          },
+          "allergies": {
+            "question": "Alerjen bilginiz var mı?",
+            "answer": "Evet, tüm ürünlerimiz ayrıntılı içerik listeleri ve alerjen bilgisi içerir. Belirli alerjileriniz varsa, lütfen sipariş vermeden önce bizimle iletişime geçin."
+          }
+        }
+      },
+      "payment": {
+        "title": "Ödeme & Fiyatlandırma",
+        "questions": {
+          "when": {
+            "question": "Siparişim için ne zaman ödeme yaparım?",
+            "answer": "Ödeme, siparişinizi onayladıktan sonra düzenlenir. Konumunuza göre ödeme talimatları ve mevcut yöntemlerle sizinle iletişime geçeceğiz."
+          },
+          "methods": {
+            "question": "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
+            "answer": "Banka havalesi, kredi kartları ve PayPal kabul ediyoruz. Mevcut yöntemler ülkeye göre değişebilir. Siparişinizi onaylarken özel seçenekler sunacağız."
+          },
+          "returns": {
+            "question": "İade politikanız nedir?",
+            "answer": "Orijinal ambalajında açılmamış ürünler için 14 günlük iade politikası sunuyoruz. Gıda güvenliği nedeniyle, açılmış ürünler kusurlu olmadıkça iade edilemez."
+          },
+          "refunds": {
+            "question": "Geri ödemeler ne kadar sürer?",
+            "answer": "Geri ödemeler, iade edilen ürünlerin alınmasından sonra 3-5 iş günü içinde işlenir. Hesabınızda görünme süresi ödeme yönteminize ve bankanıza bağlıdır."
+          }
+        }
+      },
+      "support": {
+        "title": "Müşteri Desteği",
+        "questions": {
+          "contact": {
+            "question": "Müşteri desteğine nasıl ulaşabilirim?",
+            "answer": "Bize info@minikauppa.com adresinden e-posta veya +358 40 123 4567 numarasından mesai saatlerinde (Pzt-Cum, 9:00-17:00 EET) telefonla ulaşabilirsiniz. E-postalara 24 saat içinde yanıt veriyoruz."
+          },
+          "bulk": {
+            "question": "Toplu indirimleri sunuyor musunuz?",
+            "answer": "Evet, 100+ ürünlük siparişler için özel fiyatlandırma sunuyoruz. Hacim indirimleri ve kargo düzenlemeleri dahil özel teklif için gereksinimlerinizle bizimle iletişime geçin."
+          },
+          "sourcing": {
+            "question": "Belirli ürünleri tedarik edebilir misiniz?",
+            "answer": "Ürün yelpazemizi genişletmek için her zaman bakıyoruz. Belirli organik veya özel ürünler arıyorsanız, bizimle iletişime geçin ve tedarik seçeneklerini araştıracağız."
+          },
+          "languages": {
+            "question": "Hangi dillerde destek sağlayabilirsiniz?",
+            "answer": "İngilizce, Fince, Almanca, Fransızca ve diğer birçok Avrupa dilinde müşteri desteği sağlıyoruz. Bizimle iletişime geçerken tercih ettiğiniz dili bize bildirin."
+          }
+        }
+      }
+    },
+    "stillQuestions": {
+      "title": "Hâlâ sorularınız mı var?",
+      "description": "Aradığınızı bulamıyorsanız, doğrudan bizimle iletişime geçmekten çekinmeyin:",
+      "phone": "+358 40 123 4567",
+      "email": "info@minikauppa.com",
+      "hours": "Pazartesi-Cuma, 9:00-17:00 EET"
+    }
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "subtitle": "Kişisel bilgilerinizi nasıl topluyor, kullanıyor ve koruyoruz",
+    "lastUpdated": "Son güncelleme",
+    "seo": {
+      "title": "Gizlilik Politikası - Minikauppa Veri Koruma & GDPR Uyumu",
+      "description": "Minikauppa'nın gizliliğinizi nasıl koruduğunu öğrenin. Veri toplama, kullanım ve haklarınızı kapsayan GDPR uyumlu gizlilik politikası."
+    },
+    "introduction": {
+      "title": "Giriş",
+      "content": "Minikauppa ('biz', 'bizim', 'bizi') gizliliğinizi korumaya ve saygı göstermeye kararlıdır. Bu Gizlilik Politikası, web sitemizi ziyaret ettiğinizde veya hizmetlerimizi kullandığınızda kişisel bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu açıklar. Finlandiya merkezliyiz ve Genel Veri Koruma Yönetmeliği (GDPR) ile Finlandiya veri koruma yasalarına uyuyoruz."
+    },
+    "collection": {
+      "title": "Topladığımız Bilgiler",
+      "personal": {
+        "title": "Kişisel Bilgiler",
+        "name": "Ad soyad ve iletişim bilgileri",
+        "email": "İletişim ve siparişler için e-posta adresi",
+        "phone": "Sipariş güncellemeleri ve müşteri hizmeti için telefon numarası",
+        "address": "Kargo amaçlı teslimat adresi"
+      },
+      "order": {
+        "title": "Sipariş Bilgileri",
+        "products": "Sipariş edilen ürünler ve miktarlar",
+        "quantity": "Sipariş tercihleri ve özel talepler",
+        "shipping": "Kargo ve teslimat bilgileri",
+        "communication": "İletişim geçmişi ve müşteri hizmeti etkileşimleri"
+      }
+    },
+    "usage": {
+      "title": "Bilgilerinizi Nasıl Kullanıyoruz",
+      "processOrders": "Ön siparişlerinizi ve satın alımlarınızı işleme ve yerine getirme",
+      "communication": "Siparişleriniz hakkında sizinle iletişim kurma ve müşteri desteği sağlama",
+      "shipping": "Ürünlerinizin kargo ve teslimatını düzenleme",
+      "customerService": "Müşteri hizmeti sağlama ve sorunları çözme",
+      "improvements": "Hizmetlerimizi ve web sitesi işlevselliğini iyileştirme"
+    },
+    "protection": {
+      "title": "Veri Koruma & Güvenlik",
+      "content": "Kişisel bilgilerinizin güvenliğini sağlamak için uygun teknik ve organizasyonel önlemler uyguluyoruz. Verileriniz güvenli bir şekilde saklanır ve erişim yalnızca yetkili personelle sınırlıdır.",
+      "measures": "Güvenlik önlemleri şunları içerir",
+      "ssl": "Tüm veri aktarımı için SSL şifrelemesi",
+      "secure": "Düzenli yedeklemelerle güvenli sunucular ve veritabanları",
+      "limited": "Sınırlı erişim kontrolleri ve personel eğitimi",
+      "regular": "Düzenli güvenlik denetimleri ve güncellemeler"
+    },
+    "sharing": {
+      "title": "Üçüncü Taraf Paylaşımı",
+      "content": "Kişisel bilgilerinizi aşağıda belirtilen durumlar dışında üçüncü taraflara satmıyoruz, takas etmiyoruz veya başka şekilde aktarmıyoruz. Bilgilerinizi işletmemizi yürütmemize yardımcı olan güvenilir hizmet sağlayıcılarla paylaşabiliriz.",
+      "partners": "Hizmet ortakları şunları içerir",
+      "partnersList": "Kargo hizmetleri, ödeme işlemcileri ve e-posta hizmeti sağlayıcıları"
+    },
+    "rights": {
+      "title": "Haklarınız (GDPR)",
+      "access": {
+        "title": "Erişim Hakkı",
+        "content": "Elimizdeki kişisel verilerinizin bir kopyasını talep edin"
+      },
+      "correction": {
+        "title": "Düzeltme Hakkı",
+        "content": "Yanlış kişisel verilerin düzeltilmesini talep edin"
+      },
+      "deletion": {
+        "title": "Silme Hakkı",
+        "content": "Kişisel verilerinizin silinmesini talep edin"
+      },
+      "objection": {
+        "title": "İtiraz Hakkı",
+        "content": "Kişisel verilerinizin işlenmesine itiraz edin"
+      }
+    },
+    "contact": {
+      "title": "Gizlilik Hakkında Bize Ulaşın",
+      "dataController": "Veri Sorumlusu",
+      "questions": "Gizlilik Soruları?",
+      "questionsContent": "Bu Gizlilik Politikası veya kişisel bilgilerinizi nasıl işlediğimiz hakkında sorularınız varsa, lütfen bizimle iletişime geçmekten çekinmeyin.",
+      "contactUs": "Bize Ulaşın"
+    }
+  },
+  "terms": {
+    "title": "Kullanım Koşulları",
+    "subtitle": "Hizmetlerimizi kullanmak için yasal şartlar ve koşullar",
+    "lastUpdated": "Son güncelleme",
+    "seo": {
+      "title": "Kullanım Koşulları - Minikauppa Yasal Şartlar & Koşullar",
+      "description": "Ön siparişler, kargo, ödeme koşulları ve müşteri sorumluluklarını kapsayan Minikauppa kullanım koşullarını okuyun."
+    },
+    "acceptance": {
+      "title": "Koşulların Kabulü",
+      "content": "Minikauppa web sitesine ve hizmetlerine erişerek ve kullanarak, bu sözleşmenin şartlarına ve hükümlerine bağlı olmayı kabul edersiniz. Bu sözleşmenin şartlarına uymayı kabul etmiyorsanız, bu web sitesini ve hizmetlerimizi kullanma veya erişme yetkiniz yoktur."
+    },
+    "company": {
+      "title": "Şirket Bilgileri",
+      "name": "Şirket Adı",
+      "address": "Kayıtlı Adres",
+      "businessId": "Ticari Sicil No",
+      "vatNumber": "KDV Numarası",
+      "email": "E-posta",
+      "phone": "Telefon"
+    },
+    "products": {
+      "title": "Ürünler ve Hizmetler",
+      "description": "Dünya genelinden temin edilen premium organik ve özel gıda ürünlerinde uzmanlaşıyoruz. Tüm ürünler kalite ve orijinallik için dikkatle seçilmiştir.",
+      "organic": {
+        "title": "Organik Çaylar",
+        "description": "Premium kafeinsiz bitki çayları"
+      },
+      "nuts": {
+        "title": "Premium Kuruyemişler",
+        "description": "Yüksek kaliteli karışık kuruyemişler ve sağlıklı atıştırmalıklar"
+      },
+      "sweets": {
+        "title": "Geleneksel Tatlılar",
+        "description": "Otantik Türk ve Avrupa şekerlemeleri"
+      }
+    },
+    "preorders": {
+      "title": "Ön Sipariş Sistemi",
+      "important": "Önemli: Tüm siparişler ön siparişlerdir",
+      "process": "Ön sipariş taleplerini aldıktan sonra müşterilerle iletişime geçiyoruz",
+      "contact": "Stok durumu ve fiyatlandırma e-posta veya telefonla onaylanır",
+      "availability": "Ürünler her zaman hemen mevcut olmayabilir",
+      "pricing": "Son fiyatlandırma mevcut piyasa koşullarına göre değişebilir",
+      "cancellation": "Ön siparişler nihai onaydan önce iptal edilebilir"
+    },
+    "pricing": {
+      "title": "Fiyatlandırma ve Ödeme",
+      "structure": {
+        "title": "Fiyat Yapısı",
+        "euro": "Tüm fiyatlar uygulanabilir olduğunda KDV dahil Euro (€) olarak listelenir",
+        "vat": "KDV oranları AB içinde varış ülkesine göre değişir",
+        "shipping": "Kargo maliyetleri varış noktasına göre ayrıca hesaplanır",
+        "changes": "Fiyatlar haber verilmeksizin değişebilir"
+      },
+      "methods": {
+        "title": "Ödeme Yöntemleri",
+        "description": "Güvenilir finansal ortaklar aracılığıyla güvenli ödeme işleme. Ödeme yalnızca sipariş onayından sonra tahsil edilir."
+      }
+    },
+    "shipping": {
+      "title": "Kargo ve Teslimat",
+      "coverage": {
+        "title": "Kargo Kapsamı",
+        "description": "Avrupa genelinde Posti (Finlandiya Postası) aracılığıyla değişen fiyatlarla gönderim yapıyoruz:"
+      },
+      "zones": {
+        "baltic": "Baltık Ülkeleri (Estonya, Letonya, Litvanya)",
+        "balticPrice": "9,90€'dan başlayan fiyatlarla (1-2 iş günü)",
+        "europe": "Avrupa Birliği",
+        "europePrice": "19,90€'dan başlayan fiyatlarla (3-7 iş günü)"
+      },
+      "responsibility": {
+        "title": "Kargo Sorumlulukları",
+        "packaging": "Tüm gönderiler için güvenli paketleme sağlıyoruz",
+        "carrier": "Teslimat Posti ve ortak ağları tarafından gerçekleştirilir",
+        "tracking": "Tüm gönderiler için takip bilgisi sağlanır",
+        "damage": "Kargo hasarını teslimattan sonraki 48 saat içinde bildirin"
+      }
+    },
+    "limits": {
+      "title": "Sipariş Limitleri ve Kısıtlamalar",
+      "quantity": {
+        "title": "Miktar Limitleri",
+        "description": "Web sitemiz üzerinden tek siparişte maksimum 99 ürün"
+      },
+      "bulk": {
+        "title": "Toplu Siparişler",
+        "description": "99'dan fazla ürün içeren siparişler özel işlem gerektirir - lütfen doğrudan bizimle iletişime geçin"
+      },
+      "availability": {
+        "title": "Ürün Mevcudiyeti",
+        "description": "Ürünler stok durumuna ve mevsimsel değişimlere tabidir"
+      }
+    },
+    "customer": {
+      "title": "Müşteri Sorumlulukları",
+      "accurate": "Doğru iletişim ve teslimat bilgileri sağlayın",
+      "communication": "Sipariş onaylarına ve iletişimlere hızlı yanıt verin",
+      "inspection": "Teslimat sırasında ürünleri kontrol edin ve sorunları hızlıca bildirin",
+      "compliance": "Yerel ithalat düzenlemelerine ve gümrük gerekliliklerine uyun",
+      "respectful": "Ekibimizle saygılı iletişimi sürdürün"
+    },
+    "liability": {
+      "title": "Sorumluluk Sınırlaması",
+      "general": "Sorumluluğumuz Finlandiya yasalarının izin verdiği maksimum ölçüde sınırlıdır. Mükemmel hizmet sunmaya çalışıyoruz ancak kesintisiz erişimi garanti edemeyiz.",
+      "limitations": {
+        "title": "Özel Sınırlamalar",
+        "indirect": "Dolaylı, arızi veya sonuç olarak ortaya çıkan zararlardan sorumlu değiliz",
+        "delays": "Kontrolümüz dışındaki kargo gecikmeleri (hava durumu, gümrük, taşıyıcı sorunları)",
+        "thirdParty": "Üçüncü taraf hizmet sağlayıcıların eylemleri veya ihmalleri",
+        "maximum": "Toplam sorumluluk sipariş değeriyle sınırlıdır"
+      }
+    },
+    "changes": {
+      "title": "Koşullarda Değişiklikler",
+      "content": "Bu koşulları herhangi bir zamanda değiştirme hakkını saklı tutuyoruz. Değişiklikler güncellenmiş revizyon tarihiyle bu sayfada yayınlanacaktır. Hizmetlerimizi kullanmaya devam etmeniz, değiştirilmiş koşulların kabulünü oluşturur."
+    },
+    "law": {
+      "title": "Geçerli Yasa",
+      "content": "Bu koşullar Finlandiya yasalarına tabidir ve tüm anlaşmazlıklar Finlandiya mahkemelerinde çözülecektir. Tüm sorunları doğrudan iletişim yoluyla dostane bir şekilde çözmeye çalışıyoruz.",
+      "jurisdiction": "Yargı Yetkisi",
+      "courts": "Helsinki Bölge Mahkemesi, Finlandiya",
+      "disputes": "Anlaşmazlık Çözümü",
+      "resolution": "Doğrudan müzakere tercih edilir, gerekirse arabuluculuk takip eder"
+    },
+    "contact": {
+      "title": "İletişim Bilgileri",
+      "content": "Bu Kullanım Koşulları hakkında sorularınız varsa, lütfen aşağıda verilen bilgileri kullanarak bizimle iletişime geçin:",
+      "email": "E-posta Gönderin",
+      "phone": "Bizi Arayın"
+    }
+  },
+  "cookies": {
+    "title": "Çerez Politikası",
+    "subtitle": "Tarama deneyiminizi iyileştirmek için çerezleri nasıl kullanıyoruz",
+    "lastUpdated": "Son güncelleme",
+    "seo": {
+      "title": "Çerez Politikası - Minikauppa Web Sitesi Çerezleri & İzleme",
+      "description": "Minikauppa'nın web sitesi deneyiminizi geliştirmek için çerezleri nasıl kullandığını öğrenin. Çerez tercihlerinizi ve gizlilik ayarlarınızı yönetin."
+    },
+    "what": {
+      "title": "Çerezler Nedir?",
+      "content": "Çerezler, web sitemizi ziyaret ettiğinizde cihazınızda depolanan küçük metin dosyalarıdır. Tercihlerinizi hatırlayarak ve web sitesi işlevselliğini etkinleştirerek size daha iyi bir tarama deneyimi sunmamıza yardımcı olurlar. Çerezler, sizi kişisel olarak tanımlayan herhangi bir bilgi içermez."
+    },
+    "usage": {
+      "title": "Çerezleri Nasıl Kullanıyoruz",
+      "description": "Web sitemizdeki deneyiminizi iyileştirmek, tercihlerinizi hatırlamak ve ilgili bilgiler sağlamak için çerezleri kullanıyoruz.",
+      "note": "Önemli",
+      "noteContent": "Şu anda minimum çerezlerle çalışıyoruz. Çoğu işlevsellik izleme olmadan istemci tarafındadır."
+    },
+    "types": {
+      "title": "Kullandığımız Çerez Türleri",
+      "essential": {
+        "title": "Gerekli Çerezler",
+        "status": "Her Zaman Aktif",
+        "description": "Bu çerezler web sitesinin düzgün çalışması için gereklidir. Temel web sitesi işlevselliği için zorunlu oldukları için devre dışı bırakılamazlar.",
+        "examples": {
+          "title": "Örnekler şunları içerir",
+          "language": "Dil tercihi (yerel olarak saklanır)",
+          "session": "Formlar için oturum yönetimi",
+          "cart": "Alışveriş sepeti işlevselliği (yerel depolama)",
+          "security": "Temel güvenlik ve dolandırıcılık önleme"
+        }
+      },
+      "functional": {
+        "title": "İşlevsel Çerezler",
+        "status": "Şu Anda Devre Dışı",
+        "description": "Bu çerezler işlevselliği ve kişiselleştirmeyi artırır. Tarafımızdan veya hizmetlerini kullandığımız üçüncü taraf sağlayıcılar tarafından ayarlanabilir.",
+        "examples": {
+          "title": "Örnekler şunları içerebilir",
+          "preferences": "Gelişmiş kullanıcı tercihleri",
+          "location": "Konuma dayalı hizmet iyileştirmeleri",
+          "accessibility": "Erişilebilirlik özellik ayarları",
+          "forms": "Form alanlarının önceden doldurulması"
+        }
+      },
+      "analytics": {
+        "title": "Analitik Çerezler",
+        "status": "Şu Anda Devre Dışı",
+        "description": "Bunlar, trafik kalıpları ve kullanıcı davranışı hakkında anonim bilgiler toplayarak ziyaretçilerin web sitemizi nasıl kullandığını anlamamıza yardımcı olur.",
+        "examples": {
+          "title": "Örnekler şunları içerebilir",
+          "visitors": "Ziyaretçi sayısı ve sayfa görüntülemeleri",
+          "popular": "En popüler sayfalar ve ürünler",
+          "performance": "Web sitesi yükleme süreleri ve performans",
+          "errors": "Hata izleme ve hata ayıklama"
+        }
+      },
+      "marketing": {
+        "title": "Pazarlama Çerezleri",
+        "status": "Kullanılmıyor",
+        "description": "Şu anda reklam amaçlı pazarlama çerezleri veya izleme pikselleri kullanmıyoruz.",
+        "note": "Pazarlama İzlemesi Yok",
+        "noteContent": "Reklam çerezleri, sosyal medya pikselleri veya pazarlama otomasyon araçları kullanmıyoruz."
+      }
+    },
+    "duration": {
+      "title": "Çerez Süresi",
+      "session": {
+        "title": "Oturum Çerezleri",
+        "description": "Tarayıcınızı kapattığınızda silinir. Dil seçimi ve form verileri gibi temel işlevler için kullanılır."
+      },
+      "persistent": {
+        "title": "Kalıcı Çerezler",
+        "description": "Sona erene veya manuel olarak silinene kadar cihazınızda kalır. Ziyaretler arasında tercihleri hatırlamak için kullanılır."
+      }
+    },
+    "management": {
+      "title": "Çerezleri Yönetme",
+      "description": "Çerezleri tarayıcı ayarlarınız üzerinden kontrol edebilirsiniz. Lütfen belirli çerezleri devre dışı bırakmanın web sitesi işlevselliğini etkileyebileceğini unutmayın.",
+      "browsers": {
+        "title": "Tarayıcı Talimatları",
+        "chrome": "Google Chrome",
+        "chromeInstructions": "Ayarlar > Gizlilik ve Güvenlik > Çerezler",
+        "firefox": "Mozilla Firefox",
+        "firefoxInstructions": "Seçenekler > Gizlilik & Güvenlik > Çerezler",
+        "safari": "Safari",
+        "safariInstructions": "Tercihler > Gizlilik > Çerezler",
+        "edge": "Microsoft Edge",
+        "edgeInstructions": "Ayarlar > Çerezler ve Site İzinleri"
+      },
+      "warning": {
+        "title": "Önemli",
+        "content": "Gerekli çerezleri devre dışı bırakmak, dil seçimi ve form gönderimleri dahil olmak üzere web sitesinin düzgün çalışmasını engelleyebilir."
+      }
+    },
+    "thirdParty": {
+      "title": "Üçüncü Taraf Hizmetler",
+      "description": "Minimum üçüncü taraf hizmeti kullanıyoruz. Uygulandığında, kargo ve ödeme işlemleri ortaklarımızdan çerezler içerebilir.",
+      "services": {
+        "title": "Mevcut Hizmetler",
+        "posti": {
+          "title": "Kargo Hizmetleri",
+          "description": "Kargo maliyetlerini hesaplarken ve paketleri takip ederken çerez kullanabilir"
+        },
+        "payment": {
+          "title": "Ödeme İşlemcileri",
+          "description": "Güvenli ödeme formları dolandırıcılık önleme ve işlem işleme için çerez kullanabilir"
+        }
+      }
+    },
+    "updates": {
+      "title": "Çerez Politikası Güncellemeleri",
+      "content": "Uygulamalarımızdaki değişiklikleri yansıtmak veya diğer operasyonel, yasal veya düzenleyici nedenlerle bu Çerez Politikasını periyodik olarak güncelleyebiliriz. Lütfen güncellemeler için bu sayfayı düzenli olarak kontrol edin."
+    },
+    "contact": {
+      "title": "Çerez Soruları?",
+      "description": "Çerez kullanımımız veya bu Çerez Politikası hakkında sorularınız varsa, lütfen bizimle iletişime geçin:",
+      "email": {
+        "title": "E-posta"
+      },
+      "address": {
+        "title": "Adres"
+      },
+      "button": "Bize Ulaşın"
+    }
+  },
+  "navbar": {
+    "back": "Geri",
+    "home": "Ana Sayfa"
+  },
+  "formInput": {
+    "required": "gereklidir",
+    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin",
+    "invalidPhone": "Lütfen geçerli bir telefon numarası girin",
+    "looksGood": "İyi görünüyor!",
+    "validPostalCode": "Lütfen geçerli bir posta kodu girin (4-6 hane)"
+  },
+  "errorBoundary": {
+    "title": "Bir şeyler yanlış gitti",
+    "message": "Üzgünüz, bir şeyler yanlış gitti. Lütfen sayfayı yenileyin veya daha sonra tekrar deneyin.",
+    "refresh": "Sayfayı Yenile"
+  },
+  "loading": {
+    "title": "Yükleniyor",
+    "message": "Yükleniyor..."
+  },
+  "payment": {
+    "preOrder": "ÖN SİPARİŞ",
+    "productAmount": "Ürün Tutarı:",
+    "shipping": "Kargo:",
+    "total": "Toplam:",
+    "securePayment": "Güvenli Ödeme",
+    "securePaymentDesc": "Bilgilerinizi güvenle girebilirsiniz",
+    "customerInfo": "Müşteri Bilgileri",
+    "fullName": "Ad Soyad",
+    "fullNamePlaceholder": "Adınız ve soyadınız",
+    "email": "E-posta",
+    "emailPlaceholder": "ornek@email.com",
+    "address": "Adres",
+    "addressPlaceholder": "Tam adresiniz",
+    "city": "Şehir",
+    "cityPlaceholder": "Şehir",
+    "postalCode": "Posta Kodu",
+    "postalCodePlaceholder": "12345",
+    "phone": "Telefon",
+    "phonePlaceholder": "+90 532 123 4567",
+    "shippingSelection": "Kargo Seçimi",
+    "shippingInfo": "Kargo Bilgisi",
+    "country": "Ülke",
+    "selectCountry": "Ülke seçin",
+    "standardShipping": "Standart Kargo",
+    "expressShipping": "Ekspres Kargo",
+    "fasterDelivery": "Daha hızlı teslimat",
+    "classicPayment": "Klasik Ödeme",
+    "testModeNotice": "* Ödeme işlemi şu anda test modundadır. Gerçek ödeme yakında aktif olacak.",
+    "paymentReceived": "Ödeme Alındı!",
+    "orderProcessing": "Siparişiniz işleniyor",
+    "productTitle": "Organik Karabuğday Çayı",
+    "productSubtitle": "Premium Bitki Çayı, Kafeinsiz",
+    "deliveryTime": {
+      "days1-2": "1-2 iş günü",
+      "days1-3": "1-3 iş günü",
+      "days2-4": "2-4 iş günü",
+      "days3-5": "3-5 iş günü",
+      "days3-7": "3-7 iş günü",
+      "days4-6": "4-6 iş günü",
+      "days4-10": "4-10 iş günü",
+      "days5-7": "5-7 iş günü"
+    },
+    "countries": {
+      "finland": "Finlandiya",
+      "estonia": "Estonya",
+      "latvia": "Letonya",
+      "lithuania": "Litvanya",
+      "germany": "Almanya",
+      "austria": "Avusturya",
+      "belgium": "Belçika",
+      "denmark": "Danimarka",
+      "france": "Fransa",
+      "netherlands": "Hollanda",
+      "sweden": "İsveç",
+      "norway": "Norveç",
+      "ireland": "İrlanda",
+      "luxembourg": "Lüksemburg",
+      "italy": "İtalya",
+      "spain": "İspanya",
+      "portugal": "Portekiz",
+      "greece": "Yunanistan",
+      "czechRepublic": "Çek Cumhuriyeti",
+      "poland": "Polonya",
+      "romania": "Romanya",
+      "bulgaria": "Bulgaristan",
+      "croatia": "Hırvatistan",
+      "slovenia": "Slovenya",
+      "slovakia": "Slovakya",
+      "hungary": "Macaristan",
+      "cyprus": "Kıbrıs",
+      "malta": "Malta",
+      "unitedKingdom": "Birleşik Krallık",
+      "switzerland": "İsviçre",
+      "iceland": "İzlanda",
+      "liechtenstein": "Lihtenştayn",
+      "albania": "Arnavutluk",
+      "andorra": "Andorra",
+      "bosniaHerzegovina": "Bosna Hersek",
+      "moldova": "Moldova",
+      "montenegro": "Karadağ",
+      "northMacedonia": "Kuzey Makedonya",
+      "serbia": "Sırbistan",
+      "turkey": "Türkiye",
+      "ukraine": "Ukrayna",
+      "kosovo": "Kosova"
+    },
+    "customsNote": "Gümrük/KDV alıcı tarafından ödenir",
+    "packageSize": "Paket Boyutu:",
+    "packageSizeInfo": "Miktara göre otomatik hesaplanır",
+    "alert": {
+      "initializeFailed": "Ödeme başlatılamadı. Lütfen tekrar deneyin.",
+      "paymentFailed": "Ödeme başarısız: {error}"
+    }
+  },
+  "shippingModal": {
+    "title": "Kargo Bilgisi",
+    "subtitle": "Finlandiya'dan Avrupa'ya Teslimat",
+    "packageInfo": {
+      "title": "Paket Bilgisi",
+      "category": "Paket Kategorisi:",
+      "categoryValue": "XXS (3 x 25 x 35 cm, maks. 2 kg)",
+      "minSize": "Minimum Boyut:",
+      "minSizeValue": "3 x 15 x 25 cm",
+      "weight": "Ağırlık:",
+      "weightValue": "100g (minimum gereksinim karşılandı)",
+      "vat": "KDV:",
+      "vatValue": "AB dışı ülkeler için %0"
+    },
+    "shippingRatesTitle": "Kargo Maliyetleri ve Teslimat Süreleri",
+    "zones": {
+      "baltic": {
+        "name": "Baltık Ülkeleri",
+        "countries": "Estonya, Letonya, Litvanya",
+        "deliveryTime": "1-2 iş günü"
+      },
+      "zone1": {
+        "name": "Bölge 1",
+        "countries": "Almanya, Avusturya, Belçika, Danimarka, Fransa, Hollanda, İsveç, Norveç",
+        "deliveryTime": "3-5 iş günü"
+      },
+      "zone2": {
+        "name": "Bölge 2",
+        "countries": "İtalya, İspanya, Portekiz, Yunanistan, Çek Cumhuriyeti, Polonya",
+        "deliveryTime": "4-6 iş günü"
+      },
+      "zone3": {
+        "name": "Bölge 3-4",
+        "countries": "Doğu Avrupa ve diğer uzak Avrupa ülkeleri",
+        "deliveryTime": "5-7 iş günü"
+      }
+    },
+    "shippingTypes": {
+      "standard": "Standart Kargo",
+      "postalParcel": "Posta Paketi",
+      "express": "Ekspres Kargo",
+      "expressParcel": "Ekspres Paket"
+    },
+    "importantNotes": {
+      "title": "Önemli Notlar:",
+      "note1": "En ucuz kargo için OmaPosti uygulamasını veya posti.fi/send kullanın",
+      "note2": "Tüm teslimatlar Ship24 ile takip edilebilir",
+      "note3": "Baltık ülkeleri en ekonomik seçenektir (€9,90)",
+      "note4": "Bölge 1-2 ülkeleri orta düzey ücretlere sahiptir (€19,90 - €22,90)"
+    }
+  },
+  "tartaryBuckwheatTea": {
+    "topBar": {
+      "shipsAcrossEurope": "Avrupa genelinde gönderim",
+      "safePaymentWithKlarna": "Klarna ile güvenli ödeme"
+    },
+    "header": {
+      "brand": "Minikauppa",
+      "benefits": "Faydaları",
+      "taste": "Tadı",
+      "howToBrew": "Nasıl Demlenir",
+      "shipping": "Kargo",
+      "faq": "SSS"
+    },
+    "hero": {
+      "badge": "%100 Tatar Karabuğday",
+      "title": "Tatar Karabuğday Çayı Kafeinsiz",
+      "subtitle": "Kavrulmuş karabuğday tanelerinin otantik tadını deneyimleyin. Doğal olarak tatlı, kavrulmuş notalarla geleneksel İskandinav tarzı sağlık çayı.",
+      "badges": {
+        "caffeineFree": "Kafeinsiz",
+        "roastedNutty": "Kavrulmuş & fındıksı",
+        "pack100g": "100g paket"
+      },
+      "price": {
+        "inclVAT": "KDV dahil"
+      },
+      "quantity": "Miktar:",
+      "addToCart": "Sepete Ekle",
+      "premiumQuality": "Premium Kalite"
+    },
+    "trustRow": {
+      "secureCheckout": "Güvenli ödeme",
+      "payWithKlarna": "Klarna ile öde",
+      "euWideShipping": "AB genelinde kargo"
+    },
+    "benefits": {
+      "label": "Neden tercih etmeli",
+      "title": "Günün her saati için nazik bir ritüel",
+      "subtitle": "Doğal olarak kafeinsiz, antioksidanlar açısından zengin ve farkındalık anları için mükemmel.",
+      "cards": {
+        "caffeineFree": {
+          "title": "Kafeinsiz rahatlık",
+          "description": "Uykunuzu etkilemeden sabah, öğleden sonra veya yatmadan önce — her zaman tadını çıkarın."
+        },
+        "mindfulMoments": {
+          "title": "Farkındalık anları",
+          "description": "Yavaşlamak, nefes almak ve sıcak ve rahatlatıcı bir şeyin tadını çıkarmak için basit bir ritüel."
+        },
+        "naturallyNourishing": {
+          "title": "Doğal olarak besleyici",
+          "description": "Kavrulmuş tatar karabuğday tanelerinden yapılmış, sağlıklı, bitkisel bir bileşen."
+        },
+        "glutenFree": {
+          "title": "Alerjen notu",
+          "description": "Gluten içeren tahılları, soya fasulyesini ve kuruyemişleri de işleyen bir tesiste üretilmiştir."
+        }
+      }
+    },
+    "taste": {
+      "label": "TAT & AROMA",
+      "title": "Kavrulmuş, sıcak, hafif tatlı",
+      "description": "Taze kavrulmuş tahılların rahatlatıcı kokusunu hafif bal benzeri bir tatlılıkla hayal edin. Tatar karabuğday çayı, benzersiz şekilde tatmin edici, toprak kokulu, sakinleştirici bir tada sahiptir.",
+      "notes": {
+        "roastedGrain": "Kavrulmuş tahıl",
+        "honeyUndertones": "Bal notaları",
+        "nuttyFinish": "Fındıksı bitiş",
+        "earthyWarmth": "Toprak sıcaklığı"
+      },
+      "servingSuggestions": {
+        "label": "SERVİS ÖNERİLERİ",
+        "hot": "Sıcak — Klasik ve rahatlatıcı, rahat akşamlar için mükemmel",
+        "iced": "Buzlu — Ferahlatıcı ve hafif, sıcak günler için ideal",
+        "withHoney": "Ekstra tatlılık için bir damla bal ile"
+      }
+    },
+    "howToBrew": {
+      "label": "BASİT HAZIRLAMA",
+      "title": "Nasıl Demlenir",
+      "subtitle": "Mükemmel bir fincan yapmak kolaydır. Her seferinde lezzetli bir demleme için bu basit adımları izleyin.",
+      "steps": {
+        "measure": {
+          "title": "Ölçün",
+          "description": "Fincan başına (250ml) 1-2 yemek kaşığı çay ekleyin"
+        },
+        "heatWater": {
+          "title": "Suyu ısıtın",
+          "description": "Suyu 90-100°C'ye (kaynamanın hemen altında) getirin"
+        },
+        "steep": {
+          "title": "Demleyin",
+          "description": "Çayın üzerine su dökün ve 3-5 dakika demleyin"
+        },
+        "enjoy": {
+          "title": "Tadını çıkarın",
+          "description": "Süzün ve altın renkli, aromatik çayınızın tadını çıkarın"
+        }
+      },
+      "proTip": {
+        "label": "Pro ipucu:",
+        "text": "Aynı çay yapraklarını 2-3 kez tekrar demleyebilirsiniz! Her demleme biraz farklı tat notalarını ortaya çıkarır."
+      }
+    },
+    "shipping": {
+      "label": "TESLİMAT & İADELER",
+      "title": "Kargo Bilgisi",
+      "cards": {
+        "europeWide": {
+          "title": "Avrupa genelinde teslimat",
+          "description": "Tüm AB ülkelerine gönderim yapıyoruz. Teslimat süreleri varış noktasına göre değişir."
+        },
+        "tracked": {
+          "title": "Takipli gönderiler",
+          "description": "Tüm siparişler, paketinizi takip edebilmeniz için takip içerir."
+        },
+        "easyReturns": {
+          "title": "Kolay iadeler",
+          "description": "Memnun değil misiniz? Sorunsuz iade için 14 gün içinde bizimle iletişime geçin."
+        }
+      }
+    },
+    "faq": {
+      "label": "Sık Sorulan Sorular",
+      "title": "Sıkça Sorulan Sorular",
+      "questions": {
+        "whatIsTartaryBuckwheat": {
+          "question": "Tatar karabuğday çayı nedir?",
+          "answer": "Tatar karabuğday çayı, kavrulmuş tatar karabuğday tanelerinden (tohumlarından) yapılır. Kendine özgü fındıksı, kavrulmuş tadıyla bilinen, Doğu Asya genelinde sevilen geleneksel bir içecektir. Adına rağmen, karabuğday buğdayla ilgili değildir — aslında ravent ile akraba olan çiçekli bir bitkiden gelen bir tohumdur."
+        },
+        "containsCaffeine": {
+          "question": "Kafein içeriyor mu?",
+          "answer": "Hayır, tatar karabuğday çayı %100 kafeinsizdir. Uykunuzu veya enerji seviyenizi etkileyeceğinden endişelenmeden günün veya gecenin herhangi bir saatinde tadını çıkarabilirsiniz."
+        },
+        "taste": {
+          "question": "Tadı nasıl?",
+          "answer": "Tatar karabuğday çayı, fındıksı alt notalarla sıcak, kavrulmuş bir tada ve balı andıran ince bir doğal tatlılığa sahiptir. Toprak kokulu ve rahatlatıcı — birçok kişi onu kavrulmuş arpa veya kızarmış tahıla benzer olarak tanımlar."
+        },
+        "glutenFree": {
+          "question": "Gluten içermiyor mu?",
+          "answer": "Karabuğday doğal olarak glutensizdir — buğday değil, bir tohumdur. Ancak bu ürün, gluten içeren tahılları, soya fasulyesini ve kuruyemişleri de işleyen bir tesiste üretilmektedir, bu nedenle bu alerjenlerin izlerini içerebilir."
+        },
+        "shipping": {
+          "question": "Nereye gönderim yapıyorsunuz?",
+          "answer": "Avrupa genelinde tüm AB ülkelerine gönderim yapıyoruz. Teslimat süreleri varış noktanıza bağlı olarak değişir. Siparişiniz gönderildiğinde paketinizi takip edebilmeniz için takip bilgisi alacaksınız."
+        },
+        "payment": {
+          "question": "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
+          "answer": "Klarna aracılığıyla güvenli, emniyetli ödemeler sunuyoruz; bu, kredi/banka kartları, banka havalesi veya Sonra Öde gibi esnek ödeme seçenekleriyle ödemenize olanak tanır. Tüm işlemler şifrelenmiş ve güvenlidir."
+        },
+        "storage": {
+          "question": "Çayı nasıl saklamalıyım?",
+          "answer": "Karabuğday çayınızı doğrudan güneş ışığından uzak, serin ve kuru bir yerde saklayın. Tazeliği korumak için kullanımlar arasında paketi kapalı tutun. Düzgün saklandığında 12 aya kadar taze kalır."
+        }
+      }
+    },
+    "finalCta": {
+      "label": "DENEMEYE HAZIR MISINIZ?",
+      "title": "Tatar Karabuğday Çayı",
+      "description": "100g • TatarKarabuğday • Kafeinsiz",
+      "addToCart": "Sepete Ekle",
+      "shippingInfo": "Avrupa genelinde gönderim • Klarna ile güvenli ödeme"
+    },
+    "footer": {
+      "brand": "Minikauppa",
+      "description": "Karabuğday çayının kadim geleneğini modern yaşama taşıyoruz. Basit, sağlıklı ve sürdürülebilir.",
+      "quickLinks": {
+        "title": "Hızlı Bağlantılar",
+        "shop": "Mağaza",
+        "giftSets": "Hediye Setleri",
+        "accessories": "Aksesuarlar",
+        "about": "Hakkımızda",
+        "contact": "İletişim",
+        "soon": "Yakında"
+      },
+      "legal": {
+        "title": "Yasal",
+        "privacyPolicy": "Gizlilik Politikası",
+        "termsOfService": "Kullanım Koşulları",
+        "cookiePolicy": "Çerez Politikası",
+        "returns": "İadeler",
+        "shipping": "Kargo"
+      },
+      "copyright": "© 2026 minikauppa.fi. Tüm hakları saklıdır.",
+      "acceptedPayments": "Kabul edilen ödemeler:"
+    }
+  },
+  "returns": {
+    "title": "İadeler & Geri Ödemeler",
+    "subtitle": "Gıda ürünleri ve ön siparişler için iade politikası",
+    "lastUpdated": "Son güncelleme",
+    "seo": {
+      "title": "İade Politikası - Minikauppa Gıda Güvenliği & İade Koşulları",
+      "description": "Minikauppa'nın gıda ürünleri, ön siparişler ve geri ödeme koşulları için iade politikasını anlayın. Gıda güvenliği kuralları dahildir."
+    },
+    "notice": {
+      "title": "Önemli Bildirim - Ön Sipariş Sistemi",
+      "preorder": "Web sitemiz üzerinden yapılan tüm siparişler ön siparişlerdir. Herhangi bir ödeme veya gönderim işleminden önce stok durumu, fiyatlandırma ve teslimat detaylarını onaylamak için müşterilerle iletişime geçiyoruz.",
+      "contact": "Ürünler önceden onay alınmadan gönderilmediğinden, çoğu iade durumu ön sipariş danışma sürecimiz aracılığıyla önlenebilir."
+    },
+    "policy": {
+      "title": "İade Politikası Genel Bakış",
+      "description": "Gıda ürünlerinin doğası ve sağlık düzenlemeleri nedeniyle, iade politikamız gıda güvenliği standartları ve AB düzenlemeleri tarafından yönetilir. En yüksek güvenlik standartlarını korurken müşteri memnuniyetine kararlıyız."
+    },
+    "conditions": {
+      "title": "İade Koşulları",
+      "foodSafety": {
+        "title": "Gıda Güvenliği Kısıtlamaları",
+        "description": "Sağlık ve güvenlik nedeniyle, belirli gıda ürünleri gönderildikten sonra iade edilemez:",
+        "nonReturnable": {
+          "title": "İade edilemez ürünler",
+          "opened": "Açılmış veya hasarlı ambalajlı ürünler",
+          "consumed": "Kısmen tüketilmiş ürünler",
+          "expired": "Son kullanma tarihi geçmiş ürünler",
+          "contaminated": "Kirleticilere maruz kalmış veya uygunsuz şekilde saklanmış ürünler"
+        }
+      },
+      "acceptable": {
+        "title": "Kabul Edilen İadeler",
+        "description": "Aşağıdaki durumlarda iadeleri kabul edeceğiz ve geri ödeme sağlayacağız:",
+        "cases": {
+          "title": "Geçerli iade durumları",
+          "damaged": "Kargo sırasında hasar görmüş ürünler (fotoğraf kanıtıyla)",
+          "wrong": "Bizim hatamız nedeniyle yanlış gönderilen ürünler",
+          "defective": "Varışta kusurlu veya bozulmuş ürünler",
+          "expired": "Zaten son kullanma tarihi geçmiş olarak gelen ürünler"
+        }
+      }
+    },
+    "process": {
+      "title": "İade Süreci",
+      "step1": {
+        "title": "Önce Bize Ulaşın",
+        "description": "Teslimattan sonraki 48 saat içinde e-posta veya telefon edin"
+      },
+      "step2": {
+        "title": "Ayrıntıları Sağlayın",
+        "description": "Fotoğraflar, sipariş bilgisi ve sorunun açıklamasını ekleyin"
+      },
+      "step3": {
+        "title": "Talimatları Bekleyin",
+        "description": "Özel iade talimatları ve geri ödeme ayrıntıları sağlayacağız"
+      }
+    },
+    "information": {
+      "title": "Gerekli İade Bilgileri",
+      "description": "İade hakkında bizimle iletişime geçerken, süreci hızlandırmak için lütfen aşağıdaki bilgileri sağlayın:",
+      "required": {
+        "title": "Gerekli Ayrıntılar",
+        "orderNumber": "Sipariş numarası veya referansı",
+        "orderDate": "Sipariş ve teslimat tarihi",
+        "products": "Etkilenen belirli ürünler",
+        "reason": "İade için ayrıntılı sebep",
+        "photos": "Ürünlerin ve ambalajın net fotoğrafları",
+        "contact": "Çözüm için tercih edilen iletişim yöntemi"
+      }
+    },
+    "timeframes": {
+      "title": "İade Zaman Çerçeveleri",
+      "reporting": {
+        "title": "Sorunları Bildirme",
+        "description": "Tüm sorunlar teslimattan sonraki 48 saat içinde bildirilmelidir. Bu, sorunları hızlı bir şekilde ele alabilmemizi ve ürün kalite standartlarını koruyabilmemizi sağlar.",
+        "note": "Kritik",
+        "noteContent": "Gıda güvenliği, herhangi bir kalite sorununun hızlı bildirilmesini gerektirir."
+      },
+      "processing": {
+        "title": "İadeleri İşleme",
+        "description": "Gerekli bilgilerle iade talebinizi aldığımızda, sorunu 2-3 iş günü içinde çözmeyi hedefliyoruz.",
+        "note": "Hızlı Çözüm",
+        "noteContent": "Çoğu sorun mesai saatleri içinde 24 saat içinde çözülür."
+      }
+    },
+    "refunds": {
+      "title": "Geri Ödeme Politikası",
+      "description": "Geri ödemeler, kullanılan ödeme yöntemine ve iadenin niteliğine göre işlenir:",
+      "eligible": {
+        "title": "Geri Ödeme Kapsamı",
+        "productCost": "Tam ürün maliyeti",
+        "originalShipping": "Orijinal kargo maliyetleri (bizim hatamızsa)",
+        "taxes": "Tüm geçerli vergiler ve ücretler"
+      },
+      "notEligible": {
+        "title": "Geri Ödenmeyen",
+        "returnShipping": "İade kargo maliyetleri (bizim hatamız değilse)",
+        "processing": "Ödeme işlem ücretleri",
+        "convenience": "Kolaylık veya fikir değişikliği iadeleri"
+      },
+      "processing": {
+        "title": "İşlem Süresi",
+        "description": "Onaydan sonra 3-5 iş günü. Geri ödemeler orijinal ödeme yönteminizde kredi olarak görünür."
+      }
+    },
+    "shipping": {
+      "title": "İade Kargosu",
+      "description": "İade kargo maliyetleri ve sorumlulukları iade nedenine bağlıdır:",
+      "responsibilities": {
+        "title": "Kargo Sorumluluğu",
+        "company": {
+          "title": "Kargoyu Biz Ödüyoruz",
+          "defective": "Ürünler kusurlu veya bozuk",
+          "wrong": "Yanlış ürünler gönderildi",
+          "damaged": "Kargo sırasında hasar oluştu"
+        },
+        "customer": {
+          "title": "Müşteri Ödüyor",
+          "change": "Fikir değişikliği (gıda ürünleri için nadir)",
+          "satisfaction": "Kişisel tat tercihleri",
+          "convenience": "Kolaylık iadeleri (izin verilirse)"
+        }
+      }
+    },
+    "contact": {
+      "title": "İade İletişim Bilgileri",
+      "returns": {
+        "title": "İade Departmanı",
+        "hours": "Pzt-Cum, 9:00-17:00 EET saatlerinde müsait"
+      },
+      "help": {
+        "title": "Yardıma mı İhtiyacınız Var?",
+        "description": "Müşteri hizmetleri ekibimiz herhangi bir sorunu hızlı ve adil bir şekilde çözmenize yardımcı olmak için burada.",
+        "email": "İadeler İçin E-posta",
+        "call": "Şimdi Arayın"
+      }
+    },
+    "finalNote": {
+      "title": "Müşteri Memnuniyeti",
+      "content": "Gıda güvenliği düzenlemeleri belirli iadeleri kabul etme yeteneğimizi sınırlandırsa da, müşteri memnuniyetine kararlıyız. Çoğu sorun ön sipariş danışma sürecimiz aracılığıyla çözülebilir. Ürünlerimizin kalitesinin arkasındayız ve adil bir çözüm bulmak için sizinle birlikte çalışacağız."
+    }
+  },
+  "shipping": {
+    "title": "Kargo Bilgisi",
+    "subtitle": "Avrupa genelinde ayrıntılı kargo ücretleri ve teslimat süreleri",
+    "seo": {
+      "title": "Kargo Bilgisi - Minikauppa Teslimat Ücretleri & Süreleri",
+      "description": "Avrupa genelinde Minikauppa siparişleri için ayrıntılı kargo ücretlerini ve teslimat sürelerini görüntüleyin. Yurt içi ve uluslararası teslimat için Posti sözleşme ücretleri."
+    },
+    "tabs": {
+      "domestic": "Yurt İçi",
+      "nordic": "İskandinav",
+      "europe": "Avrupa",
+      "calculator": "Hesaplayıcı"
+    },
+    "domestic": {
+      "title": "Yurt İçi Kargo (Finlandiya)",
+      "description": "Finlandiya içinde hızlı ve güvenilir kargo",
+      "services": {
+        "priority": {
+          "name": "Öncelikli",
+          "delivery": "1 iş günü",
+          "description": "En hızlı yurt içi teslimat"
+        },
+        "economy": {
+          "name": "Ekonomi",
+          "delivery": "2-3 iş günü",
+          "description": "Uygun maliyetli seçenek"
+        }
+      }
+    },
+    "nordic": {
+      "title": "İskandinav Ülkeleri",
+      "description": "İsveç, Norveç, Danimarka ve İzlanda'ya kargo",
+      "services": {
+        "priority": {
+          "name": "Öncelikli",
+          "delivery": "2-4 iş günü"
+        },
+        "economy": {
+          "name": "Ekonomi",
+          "delivery": "3-5 iş günü"
+        }
+      }
+    },
+    "europe": {
+      "title": "Avrupa Kargosu",
+      "description": "Posti ile Avrupa genelinde teslimat",
+      "zones": {
+        "zone1": {
+          "name": "Bölge 1",
+          "countries": "Belçika, Danimarka, Estonya, Fransa, İtalya, Letonya, Litvanya, Lüksemburg, Hollanda, Avusturya, Polonya, Portekiz, Almanya, İspanya, Çek Cumhuriyeti, Macaristan",
+          "delivery": "3-7 iş günü"
+        },
+        "zone2": {
+          "name": "Bölge 2",
+          "countries": "Bulgaristan, İrlanda, Hırvatistan, Romanya, Slovakya, Slovenya, Birleşik Krallık",
+          "delivery": "4-8 iş günü"
+        },
+        "zone3": {
+          "name": "Bölge 3",
+          "countries": "Yunanistan, Kıbrıs, Malta",
+          "delivery": "5-10 iş günü"
+        }
+      }
+    },
+    "parcelConnect": {
+      "title": "Parcel Connect",
+      "description": "Avrupa destinasyonları için alternatif kargo seçeneği",
+      "delivery": "5-12 iş günü",
+      "note": "Seçili destinasyonlar için mevcut"
+    },
+    "calculator": {
+      "title": "Kargo Hesaplayıcı",
+      "description": "Paket ağırlığına göre kargo maliyetlerini tahmin edin",
+      "weight": "Paket Ağırlığı",
+      "selectService": "Tahmini maliyeti görmek için kargo hizmeti seçin",
+      "estimatedCost": "Tahmini Maliyet",
+      "deliveryTime": "Tahmini Teslimat"
+    },
+    "extras": {
+      "title": "Ek Hizmetler",
+      "cashOnDelivery": {
+        "name": "Kapıda Ödeme",
+        "description": "Paketinizi aldığınızda ödeme yapın"
+      },
+      "insurance": {
+        "name": "Sigorta",
+        "description": "Gönderiniz için ekstra koruma"
+      },
+      "fragile": {
+        "name": "Kırılacak Eşya",
+        "description": "Hassas ürünler için özel bakım"
+      }
+    },
+    "notes": {
+      "title": "Önemli Notlar",
+      "tracking": "Tüm gönderiler takip içerir",
+      "customs": "Uluslararası siparişler gümrük ücretlerine tabi olabilir",
+      "delivery": "Teslimat süreleri tahminidir ve değişebilir",
+      "contact": "Toplu veya özel kargo gereksinimleri için bizimle iletişime geçin"
+    }
+  },
+  "klarnaConfirmation": {
+    "loading": "Sipariş onayı yükleniyor...",
+    "error": {
+      "title": "Sipariş Hatası",
+      "returnHome": "Ana Sayfaya Dön"
+    },
+    "success": {
+      "title": "Sipariş Onaylandı!",
+      "continueShopping": "Alışverişe Devam Et"
+    },
+    "navbar": {
+      "back": "Geri",
+      "home": "Ana Sayfa",
+      "theme": "Tema",
+      "selectTheme": "Tema Seçin",
+      "language": "Türkçe"
+    }
+  },
+  "cookieConsent": {
+    "title": "Çerez Ayarları",
+    "close": "Kapat",
+    "description": "Tarama deneyiminizi iyileştirmek ve Google Analytics aracılığıyla web sitesi trafiğini analiz etmek için çerezler kullanıyoruz. Gizliliğiniz bizim için önemlidir - tüm veriler anonimleştirilir.",
+    "essentialTitle": "Gerekli Çerezler (Her Zaman Aktif)",
+    "essentialDescription": "Web sitesinin düzgün çalışması için gereklidir (alışveriş sepeti, dil tercihleri).",
+    "analyticsTitle": "Analitik Çerezler (Google Analytics)",
+    "analyticsDescription": "Ziyaretçilerin web sitemizle nasıl etkileşime girdiğini anlamamıza yardımcı olur. Tüm IP adresleri anonimleştirilir.",
+    "showDetails": "Ayrıntıları göster",
+    "hideDetails": "Ayrıntıları gizle",
+    "acceptAll": "Tüm Çerezleri Kabul Et",
+    "rejectAnalytics": "Analitiği Reddet",
+    "policyText": "Sitemizi kullanmaya devam ederek,",
+    "cookiePolicy": "Çerez Politikamızı",
+    "and": "ve",
+    "privacyPolicy": "Gizlilik Politikamızı kabul etmiş olursunuz"
+  },
+  "creditCard": {
+    "title": "Kart Bilgileri",
+    "cardNumber": "Kart Numarası",
+    "cardNumberPlaceholder": "1234 5678 9012 3456",
+    "cardHolder": "Kart Sahibinin Adı",
+    "cardHolderPlaceholder": "ADINIZ SOYADINIZ",
+    "month": "Ay",
+    "year": "Yıl",
+    "cvv": "CVV",
+    "expires": "Son Kullanma",
+    "cardHolderLabel": "Kart Sahibi",
+    "authorizedSignature": "Yetkili İmza",
+    "securityNote": "Kart bilgileriniz 256-bit SSL şifrelemesi ile korunmaktadır. Bilgileriniz güvendedir ve saklanmamaktadır."
+  },
+  "truckDeliveryButton": {
+    "orderButton": "Sipariş Ver",
+    "orderWithPrice": "Sipariş Ver - €{price}",
+    "delivering": "Siparişiniz Yolda...",
+    "orderReceived": "Ön Sipariş Alındı!"
+  },
+  "klarnaCheckoutModal": {
+    "loading": {
+      "title": "Ödeme hazırlanıyor...",
+      "subtitle": "Ödeme seçeneklerinizi yüklerken lütfen bekleyin."
+    },
+    "error": {
+      "title": "Ödeme Hatası",
+      "goBack": "Geri Dön",
+      "tryAgain": "Tekrar Dene"
+    },
+    "security": "Klarna ile Ödeme · Şifreli bağlantı"
+  }
+}

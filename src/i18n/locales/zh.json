@@ -1,0 +1,249 @@
+{
+  "buckwheat": {
+    "title": "有机荞麦茶",
+    "newProduct": "新产品",
+    "subtitle": "优质草本茶，无咖啡因",
+    "description": "来自东欧高原纯净环境的纯有机荞麦茶。这种天然无咖啡因草本茶具有丰富的坚果味和泥土香调。富含芦丁和抗氧化剂，支持心血管健康，提供舒缓的、注重健康的饮品体验。",
+    "features": {
+      "organic": "100%有机",
+      "caffeineFree": "无咖啡因",
+      "premium": "优质等级",
+      "antioxidants": "富含抗氧化剂"
+    },
+    "certifications": {
+      "title": "我们的认证",
+      "description": "我们的产品按照国际质量和安全标准生产。"
+    },
+    "seo": {
+      "title": "有机荞麦茶 - 优质无咖啡因草本茶",
+      "description": "发现我们的优质有机荞麦茶。无咖啡因，富含抗氧化剂，天然坚果风味。健康和放松的完美选择。",
+      "keywords": "荞麦茶, 有机茶, 无咖啡因, 草本茶, 抗氧化剂, 芦丁, 健康茶"
+    }
+  },
+  "about": {
+    "title": "关于 Minikauppa",
+    "subtitle": "来自世界各地的优质有机产品",
+    "seo": {
+      "title": "关于 Minikauppa - 优质有机产品及健康食品",
+      "description": "了解 Minikauppa 从世界各地带来优质有机产品的使命。品质、健康和正宗风味。",
+      "keywords": "关于minikauppa, 有机产品, 优质食品, 健康, 优质食材"
+    },
+    "story": {
+      "title": "我们的故事",
+      "content": "Minikauppa 成立时怀着一个简单的使命：为您带来世界各地最优质的有机和高端产品。我们相信优质食材和传统工艺能创造最正宗和最健康的食品体验。"
+    },
+    "values": {
+      "title": "我们的价值观",
+      "quality": {
+        "title": "优质品质",
+        "content": "我们只采购最优质的食材和产品，与共享我们对卓越承诺的可信供应商直接合作。"
+      },
+      "authenticity": {
+        "title": "正宗传统",
+        "content": "我们尊重传统方法和配方，保存世代相传的正宗风味和技艺。"
+      },
+      "sustainability": {
+        "title": "可持续采购",
+        "content": "我们优先考虑环境友好的采购，支持关爱地球和社区的生产者。"
+      },
+      "wellness": {
+        "title": "健康与养生",
+        "content": "我们提供的每一款产品都是以您的健康和福祉为考虑而精选的，提供天然、营养丰富的营养。"
+      },
+      "global": {
+        "title": "全球采购",
+        "content": "我们从原产地采购正宗产品，与世界各地的传统生产者直接合作。"
+      },
+      "personal": {
+        "title": "个人服务",
+        "content": "我们提供个性化客户服务，与全球客户建立持久关系。"
+      },
+      "care": {
+        "title": "关怀与专注",
+        "content": "每个订单都会得到我们从选择到配送的全程关注，确保您的完全满意。"
+      }
+    },
+    "products": {
+      "title": "我们的产品",
+      "organic": {
+        "title": "有机荞麦茶",
+        "description": "来自东欧高原的优质无咖啡因草本茶，富含抗氧化剂和健康益处。"
+      },
+      "nuts": {
+        "title": "优质混合坚果",
+        "description": "专业烘焙的杏仁、腰果、核桃和榛子精选，健康零食的完美选择。"
+      },
+      "sweets": {
+        "title": "传统土耳其棉花糖",
+        "description": "采用传统工艺制作的正宗手工棉花糖，精致的土耳其美味。"
+      }
+    },
+    "mission": {
+      "title": "我们的使命",
+      "content": "让优质、正宗、健康的产品为每个人所享用，同时支持世界各地的传统生产者和可持续实践。"
+    },
+    "team": {
+      "title": "我们的团队",
+      "content": "我们是一个充满激情的团队，由食品爱好者、健康倡导者和质量专家组成，致力于为您带来全球最优质的产品。"
+    }
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "批量订单、定制需求或任何问题，请随时联系我们",
+    "seo": {
+      "title": "联系我们 - Minikauppa 批量订单 & 定制需求",
+      "description": "为99+产品批量订单、定制产品需求和预订信息联系Minikauppa。"
+    },
+    "form": {
+      "title": "发送消息",
+      "name": "姓名",
+      "email": "邮箱",
+      "subject": "主题",
+      "message": "消息",
+      "send": "发送",
+      "success": "消息已发送！"
+    }
+  },
+  "returns": {
+    "title": "退货与退款",
+    "subtitle": "食品和预订的退货政策",
+    "lastUpdated": "最后更新",
+    "seo": {
+      "title": "退货政策 - Minikauppa 食品安全 & 退货条件",
+      "description": "了解Minikauppa对食品、预订和退款条件的退货政策。包含食品安全指导原则。"
+    },
+    "notice": {
+      "title": "重要提示 - 预订系统",
+      "preorder": "通过我们网站的所有订单都是预订。在处理任何付款或发货之前，我们会联系客户确认可用性、价格和配送详情。",
+      "contact": "由于没有事先确认不会发货任何产品，大多数退货情况可以通过我们的预订咨询过程避免。"
+    },
+    "policy": {
+      "title": "退货政策概述",
+      "description": "由于食品的性质和健康法规，我们的退货政策由食品安全标准和欧盟法规管理。我们致力于客户满意度，同时保持最高的安全标准。"
+    },
+    "conditions": {
+      "title": "退货条件",
+      "foodSafety": {
+        "title": "食品安全限制",
+        "description": "出于健康和安全原因，某些食品一旦发货就不能退货：",
+        "nonReturnable": {
+          "title": "不可退货物品",
+          "opened": "包装已开启或损坏的产品",
+          "consumed": "部分消费的产品",
+          "expired": "过了保质期的产品",
+          "contaminated": "暴露于污染或储存不当的产品"
+        }
+      },
+      "acceptable": {
+        "title": "可接受的退货",
+        "description": "在以下情况下，我们将接受退货并提供退款：",
+        "cases": {
+          "title": "有效退货情况",
+          "damaged": "运输过程中损坏的产品（需提供照片证据）",
+          "wrong": "因我们的错误发送了错误的产品",
+          "defective": "到达时有缺陷或变质的产品",
+          "expired": "到达时已经过期的产品"
+        }
+      }
+    },
+    "process": {
+      "title": "退货流程",
+      "step1": {
+        "title": "首先联系我们",
+        "description": "在收货后48小时内发邮件或致电"
+      },
+      "step2": {
+        "title": "提供详细信息",
+        "description": "包括照片、订单信息和问题描述"
+      },
+      "step3": {
+        "title": "等待指示",
+        "description": "我们将提供具体的退货指示和退款详情"
+      }
+    },
+    "information": {
+      "title": "退货所需信息",
+      "description": "联系我们关于退货时，请提供以下信息以加快处理过程：",
+      "required": {
+        "title": "必需详情",
+        "orderNumber": "订单号或参考",
+        "orderDate": "订单和配送日期",
+        "products": "受影响的具体产品",
+        "reason": "退货的详细原因",
+        "photos": "产品和包装的清晰照片",
+        "contact": "解决问题的首选联系方式"
+      }
+    },
+    "timeframes": {
+      "title": "退货时间框架",
+      "reporting": {
+        "title": "报告问题",
+        "description": "所有问题必须在收货后48小时内报告。这确保我们可以快速解决问题并保持产品质量标准。",
+        "note": "关键",
+        "noteContent": "食品安全需要及时报告质量问题。"
+      },
+      "processing": {
+        "title": "处理退货",
+        "description": "一旦我们收到您的退货请求及所需信息，我们力求在2-3个工作日内解决问题。",
+        "note": "快速解决",
+        "noteContent": "大多数问题在工作时间内24小时内得到解决。"
+      }
+    },
+    "refunds": {
+      "title": "退款政策",
+      "description": "退款根据使用的付款方式和退货性质处理：",
+      "eligible": {
+        "title": "退款包括",
+        "productCost": "全额产品费用",
+        "originalShipping": "原始运费（如果是我们的错误）",
+        "taxes": "所有适用的税费"
+      },
+      "notEligible": {
+        "title": "不予退款",
+        "returnShipping": "退货运费（除非是我们的错误）",
+        "processing": "支付处理费",
+        "convenience": "便利性或改变主意的退货"
+      },
+      "processing": {
+        "title": "处理时间",
+        "description": "批准后3-5个工作日。退款将作为信用显示在您的原始付款方式上。"
+      }
+    },
+    "shipping": {
+      "title": "退货运费",
+      "description": "退货运费和责任取决于退货原因：",
+      "responsibilities": {
+        "title": "运费责任",
+        "company": {
+          "title": "我们支付运费的情况",
+          "defective": "产品有缺陷或变质",
+          "wrong": "发送了错误的物品",
+          "damaged": "运输过程中发生损坏"
+        },
+        "customer": {
+          "title": "客户支付的情况",
+          "change": "改变主意（食品很少见）",
+          "satisfaction": "个人口味偏好",
+          "convenience": "便利性退货（如果允许）"
+        }
+      }
+    },
+    "contact": {
+      "title": "退货联系信息",
+      "returns": {
+        "title": "退货部门",
+        "hours": "周一至周五 9:00-17:00 EET 可用"
+      },
+      "help": {
+        "title": "需要帮助？",
+        "description": "我们的客服团队在此帮助快速公平地解决问题。",
+        "email": "邮件退货",
+        "call": "现在致电"
+      }
+    },
+    "finalNote": {
+      "title": "客户满意度",
+      "content": "虽然食品安全法规限制了我们接受某些退货的能力，但我们致力于客户满意度。大多数问题可以通过我们的预订咨询过程解决。我们支持产品质量，并将与您合作找到公平的解决方案。"
+    }
+  }
+}

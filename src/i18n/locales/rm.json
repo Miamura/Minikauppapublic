@@ -1,0 +1,223 @@
+{
+  "buckwheat": {
+    "title": "Tai Organic da Sarrasin",
+    "newProduct": "PRODUCT NOV",
+    "subtitle": "Tai Premium d'Erbas, Senza Cafeina",
+    "description": "Tai pur organic da sarrasin da las culmas intactas da l'Europa orientala. Quest tai d'erbas naturalmain senza cafeina offra in gusto rich e da nuschs cun undertuns terresters. Rich en rutina ed antioxidants, sustegna la sanadad cardiovasculara e dat ina experientscha da baiver chalmanta e concentrada sin il bainstar.",
+    "features": {
+      "organic": "100% Organic",
+      "caffeineFree": "Senza Cafeina",
+      "premium": "Qualitad Premium",
+      "antioxidants": "Rich en Antioxidants"
+    },
+    "seo": {
+      "title": "Tai Organic da Sarrasin - Tai Premium d'Erbas Senza Cafeina",
+      "description": "Scuvra nos tai organic premium da sarrasin. Senza cafeina, rich en antioxidants, cun gusto naturalmain da nuschs. Perfect per bainstar e relaxaziun.",
+      "keywords": "tai da sarrasin, tai organic, senza cafeina, tai d'erbas, antioxidants, rutina, tai da bainstar"
+    }
+  },
+  "nuts": {
+    "title": "Nuschs Mischadas Premium",
+    "newProduct": "PRODUCT NOV",
+    "subtitle": "Rostìdas & Saladags, Rich en Proteïnas",
+    "description": "Ina collecziun accuratamain curada da nuschs premium inclus mandlas, nuschs da cashew, nuschs ed avellanas. Expertamain rostìdas e lievmain saladags a la perfecziun. Riccas en grassas sanas, proteïnas e minerals essenzials. Perfectas per snacking, diverter u per agiuntar a tias receptas favoritas.",
+    "features": {
+      "premium": "Selecziun Premium",
+      "protein": "Rich en Proteïnas",
+      "healthy": "San pel Cor",
+      "natural": "Cumplettamain Natural"
+    },
+    "seo": {
+      "title": "Nuschs Mischadas Premium - Selecziun da Nuschs Rostìdas & Saladags",
+      "description": "Scuvra noss selecziun da nuschs mischadas premium. Rich en proteïnas, grassas sanas pel cor, expertamain rostìdas e lievmain saladags. Perfect per snacking san.",
+      "keywords": "nuschs mischadas, nuschs premium, nuschs rostìdas, snacks sans, proteïnas, mandlas, cashew, nuschs"
+    }
+  },
+  "pismaniye": {
+    "title": "Pismaniye Tradiziunala Tirca",
+    "newProduct": "PRODUCT NOV",
+    "subtitle": "Bambagia da Zucchero Tirà a Maun, Recepet Autentica",
+    "description": "Experienziescha l'art delicata da la Pismaniye tradiziunala tirca, ina confecziun da tschientaners d'onns fatga cun farina fina e zucchero, tirà a maun en fils etericals sco bambagia. Questa delicatezza doucha autentica sa schliescha immediatamain sin tia lingua ed offra ina textura unica ed ina dultschezza subtila che è vegnida appreziada tras generaziuns en Tirchia.",
+    "features": {
+      "traditional": "Recepet Tradiziunala",
+      "handSpun": "Tirà a Maun",
+      "authentic": "Autentic Tirc",
+      "premium": "Qualitad Premium"
+    },
+    "seo": {
+      "title": "Pismaniye Tradiziunala Tirca - Bambagia da Zucchero Autentica Tirà a Maun",
+      "description": "Scuvra la Pismaniye tirca autentica, bambagia da zucchero tirà a maun cun metodas tradiziunalas. Confecziun delicata e doucha che sa schliescha sin tia lingua.",
+      "keywords": "pismaniye, dultschezzas tircas, bambagia da zucchero, dultschezzas tradiziunalas, confecziun tirca, dultschezza tirà a maun"
+    }
+  },
+  "pismaniye": {
+    "title": "Pismaniye Tradiciunal Turc",
+    "newProduct": "PRODUCT NOV",
+    "subtitle": "Zuccher Filà a Maun, Recetta Autentica",
+    "description": "Spetschà l'art delicata da la Pismaniye tradiciunala turca, ina dulzaina centenaria fatga dad arina fina e zuccher, filada a maun en fils eterics sco da la caschina. Questa dulzaina dolza autentica sa spaliva immediatamain sin vossa tung, offra ina textura unica e dolzaina subtila ch'è vegnida preschada tras generaziuns en Turchia.",
+    "features": {
+      "traditional": "Recetta Tradiciunala",
+      "handmade": "Filà a Maun",
+      "authentic": "Autentic Turc",
+      "premium": "Qualitad Premium"
+    },
+    "seo": {
+      "title": "Pismaniye Tradiciunal Turc - Zuccher Autentic Filà a Maun",
+      "description": "Scuvra la Pismaniye turca autentica, zuccher filà a maun cun metodas tradiciunalas. Dulzaina delicata e dolza che sa spaliva sin la tung.",
+      "keywords": "pismaniye, dulzainas turcas, zuccher filà, dulzainas tradiciunalas, dulzaina turca, dulzainas filadas a maun"
+    }
+  },
+  "cart": {
+    "addedToCart": "Agiunte al char!",
+    "proceedToPayment": "Cuntinuar a la pajamaint",
+    "continueToPayment": "Cumplettar tia cumpragi",
+    "inStock": "En deposit - Spediziun svelta",
+    "sizeSelection": "Selecziun da grondezza",
+    "quantity": "Quantitad",
+    "totalAmount": "Munted total",
+    "packageSize": "Grondezza dal Pacheg",
+    "premiumPack": "Pacheg Premium"
+  },
+  "returns": {
+    "title": "Retours & Rimburs",
+    "subtitle": "Politica da retour per products alimentars e precommandas",
+    "lastUpdated": "Davos actualisà",
+    "seo": {
+      "title": "Politica da Retour - Minikauppa Segirezza Alimentara & Cundiziuns da Retour",
+      "description": "Chapir la politica da retour da Minikauppa per products alimentars, precommandas e cundiziuns da rimburs. Inclus directivas da segirezza alimentara."
+    },
+    "notice": {
+      "title": "Communicaziun Impurtanta - System da Precommanda",
+      "preorder": "Tut las cumondas tras noss website èn precommandas. Nus contactain clients per confermar la disponibladad, pretschs e detagls da spediziun avant che proceder cumondas u spediziuns.",
+      "contact": "Perquai che nagins products vegnan tramess senza conferma precedenta, la gronda part da las situaziuns da retour pon vegnir evitadas tras noss process da consultaziun da precommanda."
+    },
+    "policy": {
+      "title": "Survey da la Politica da Retour",
+      "description": "Pervia da la natura dals products alimentars e regulaziuns da sanadad, nossa politica da retour vegn administrada tras standards da segirezza alimentara e regulaziuns da l'UE. Nus essan engaged per la satisfacziun da clients durant che mantegnair ils pli auts standards da segirezza."
+    },
+    "conditions": {
+      "title": "Cundiziuns da Retour",
+      "foodSafety": {
+        "title": "Restricziuns da Segirezza Alimentara",
+        "description": "Per motivs da sanadad e segirezza, tscherts products alimentars na pon betg vegnir returnads sch'els èn in spediziun:",
+        "nonReturnable": {
+          "title": "Objects betg returnabels",
+          "opened": "Products cun amballadi averts u donneggiads",
+          "consumed": "Products parzialmain consumads",
+          "expired": "Products che han surpassà lur data da scadenza",
+          "contaminated": "Products exponents a contaminaziuns u conservads inadequatamain"
+        }
+      },
+      "acceptable": {
+        "title": "Retours Acceptabels",
+        "description": "Nus acceptain retours e dain rimburs en las suandantas situaziuns:",
+        "cases": {
+          "title": "Cas valids da retour",
+          "damaged": "Products donneggiads durant spediziun (cun cumprova da fotografias)",
+          "wrong": "Products sbagliads tramess per nossa errur",
+          "defective": "Products defectuos u sperdids a l'arrivar",
+          "expired": "Products che èn arrivads gia scadids"
+        }
+      }
+    },
+    "process": {
+      "title": "Process da Retour",
+      "step1": {
+        "title": "Contactescha Nus Il Emprim",
+        "description": "Email u telefona entaifer 48 uras da spediziun"
+      },
+      "step2": {
+        "title": "Porscha Detagls",
+        "description": "Inclus fotografias, infurmaziuns da cumonda e descripziun dal problem"
+      },
+      "step3": {
+        "title": "Spetga Instrucziuns",
+        "description": "Nus porschain instrucziuns specificas da retour e detagls da rimburs"
+      }
+    },
+    "information": {
+      "title": "Infurmaziuns Necessarias per Retour",
+      "description": "Cur che contactar nus davart in retour, per plaschair porscha las suandantas infurmaziuns per accelerar il process:",
+      "required": {
+        "title": "Detagls Necessaris",
+        "orderNumber": "Numer da cumonda u referenza",
+        "orderDate": "Data da cumonda e spediziun",
+        "products": "Products specifics pertutgads",
+        "reason": "Motiv detaglià per retour",
+        "photos": "Fotografias claras dals products ed amballadis",
+        "contact": "Metoda preferida da contact per soluziun"
+      }
+    },
+    "timeframes": {
+      "title": "Termins da Retour",
+      "reporting": {
+        "title": "Rapportar Problems",
+        "description": "Tut problems ston vegnir rapportads entaifer 48 uras da spediziun. Quai assicura che nus pudain tractar problems svelt e mantegnair standards da qualitad dal product.",
+        "note": "Critic",
+        "noteContent": "Segirezza alimentara pretenda rapportaziun svelta da problems da qualitad."
+      },
+      "processing": {
+        "title": "Processar Retours",
+        "description": "Uschespert che nus survegnin tia dumonda da retour cun las infurmaziuns necessarias, nus tschertgain da schliar il problem entaifer 2-3 dis da lavur.",
+        "note": "Soluziun Svelta",
+        "noteContent": "La gronda part dals problems vegnan schliads entaifer 24 uras durant uras d'office."
+      }
+    },
+    "refunds": {
+      "title": "Politica da Rimburs",
+      "description": "Rimburs vegnan processads tenor la metoda da pajament utilisada e la natura dal retour:",
+      "eligible": {
+        "title": "Rimburs includa",
+        "productCost": "Custs cumplains dal product",
+        "originalShipping": "Custs da spediziun originals (sche nossa errur)",
+        "taxes": "Tut las tassas e taxa applicablas"
+      },
+      "notEligible": {
+        "title": "Betg eligibel per rimburs",
+        "returnShipping": "Custs da spediziun da retour (nun che nossa errur)",
+        "processing": "Taxa da processar pajaments",
+        "convenience": "Retours da cumadaivladad u midà parair"
+      },
+      "processing": {
+        "title": "Temp da Processar",
+        "description": "3-5 dis da lavur suenter approvaziun. Rimburs cumparan sco credit sin tia metoda da pajament originala."
+      }
+    },
+    "shipping": {
+      "title": "Spediziun da Retour",
+      "description": "Custs da spediziun da retour e responsabladads dependan dal motiv dal retour:",
+      "responsibilities": {
+        "title": "Responsabladad da Spediziun",
+        "company": {
+          "title": "Nus Pajain Spediziun Cur Che",
+          "defective": "Products èn defectuos u sperdids",
+          "wrong": "Objects sbagliads èn vegnids tramess",
+          "damaged": "Donn è vegnì cà durant spediziun"
+        },
+        "customer": {
+          "title": "Client Paja Cur Che",
+          "change": "Midà parair (rar per products alimentars)",
+          "satisfaction": "Preferenzas dal gust persunal",
+          "convenience": "Retours da cumadaivladad (sche permess)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Infurmaziuns da Contact per Retours",
+      "returns": {
+        "title": "Departament da Retours",
+        "hours": "Disponibel Gie-Ven, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Dovras Agid?",
+        "description": "Noss team da servetsch per clients è qua per schliar problems svelt e giustamain.",
+        "email": "Email Retours",
+        "call": "Telefona Ussa"
+      }
+    },
+    "finalNote": {
+      "title": "Satisfacziun da Clients",
+      "content": "Malgrà che regulaziuns da segirezza alimentara limiteschan nossa capacitad d'acceptar tscherts retours, essan nus engaged per la satisfacziun da clients. La gronda part dals problems pon vegnir schliads tras noss process da consultaziun da precommanda. Nus stain davos la qualitad da noss products e lavurain cun tai per chattar ina soluziun giusta."
+    }
+  }
+}

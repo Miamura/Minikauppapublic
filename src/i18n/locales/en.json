@@ -1,0 +1,1223 @@
+{
+  "footer": {
+    "ourProducts": "Our Products",
+    "description": "Premium products from around the world. Hand-selected quality ingredients for your health and wellness.",
+    "address": "Helsinki, Finland",
+    "hours": "Mon-Fri: 9:00-17:00",
+    "quickLinks": "Quick Links",
+    "contact": "Contact Us",
+    "about": "About Us",
+    "faq": "FAQ",
+    "shipping": "Shipping Info",
+    "returns": "Returns",
+    "orderInfo": "Order Information",
+    "maxQuantity": "Order Limits",
+    "maxQuantityText": "Maximum 99 items per single order",
+    "bulkOrders": "Bulk Orders",
+    "bulkOrdersText": "For 100+ items, contact us for special pricing",
+    "preOrders": "Pre-orders",
+    "preOrdersText": "All orders are pre-orders, we'll contact you",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service", 
+    "cookies": "Cookie Policy"
+  },
+  "about": {
+    "title": "About Minikauppa",
+    "subtitle": "Premium products from around the world",
+    "seo": {
+      "title": "About Minikauppa - Premium Products & Wellness Foods",
+      "description": "Learn about Minikauppa's mission to bring premium products from around the world. Quality, wellness, and authentic flavors.",
+      "keywords": "about minikauppa, premium products, premium foods, wellness, quality ingredients"
+    },
+    "story": {
+      "title": "Our Story",
+      "content": "Minikauppa was founded with a simple mission: to bring you carefully selected premium products from around the world. We believe that great ingredients and thoughtful sourcing create the most authentic everyday experiences. From naturally caffeine-free Tartary buckwheat tea with a warm, each product in our collection is chosen for its exceptional quality and genuine taste."
+    },
+    "values": {
+      "title": "Our Values",
+      "quality": {
+        "title": "Premium Quality",
+        "content": "We source only the finest ingredients and products, working directly with trusted suppliers who share our commitment to excellence."
+      },
+      "authenticity": {
+        "title": "Authentic Traditions",
+        "content": "We honor traditional methods and recipes, preserving the authentic flavors and techniques passed down through generations."
+      },
+      "sustainability": {
+        "title": "Sustainable Sourcing",
+        "content": "We prioritize environmentally responsible sourcing and support producers who care about the planet and their communities."
+      },
+      "wellness": {
+        "title": "Health & Wellness",
+        "content": "Every product we offer is selected with your health and well-being in mind, providing natural, wholesome nutrition."
+      },
+      "global": {
+        "title": "Global Sourcing",
+        "content": "We source authentic products from their countries of origin, working directly with traditional producers worldwide."
+      },
+      "personal": {
+        "title": "Personal Service",
+        "content": "We provide personalized customer service and build lasting relationships with our customers worldwide."
+      },
+      "care": {
+        "title": "Care & Attention",
+        "content": "Every order receives our full attention, from selection to delivery, ensuring your complete satisfaction."
+      }
+    },
+    "products": {
+      "title": "Our Products",
+      "organic": {
+        "title": "Tartary Buckwheat Tea",
+        "description": "Premium caffeine-free herbal tea from Eastern European highlands, rich in antioxidants and wellness benefits."
+      }
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "To make premium, authentic, and healthy products accessible to everyone while supporting traditional producers and sustainable practices worldwide."
+    },
+    "team": {
+      "title": "Our Team",
+      "content": "We are a passionate team of food enthusiasts, wellness advocates, and quality experts dedicated to bringing you the best products from around the globe. Our team personally tests and approves every item we offer."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch for bulk orders, custom requests, or any questions",
+    "seo": {
+      "title": "Contact Us - Minikauppa Bulk Orders & Custom Requests",
+      "description": "Contact Minikauppa for bulk orders over 99 items, custom product requests, and pre-order information. Fast response guaranteed."
+    },
+    "email": {
+      "title": "Email Us",
+      "description": "We respond within 24 hours"
+    },
+    "phone": {
+      "title": "Call Us",
+      "description": "Mon-Fri, 9:00-17:00 EET"
+    },
+    "address": {
+      "title": "Visit Us",
+      "street": "Niittyläntie 3",
+      "city": "00620 Helsinki, Finland"
+    },
+    "hours": {
+      "title": "Business Hours",
+      "weekdays": "Mon-Fri: 11:00-17:00",
+      "weekend": "Sat-Sun: Closed"
+    },
+    "bulk": {
+      "title": "Bulk Orders",
+      "description": "Special pricing and terms for large orders:",
+      "minimum": "100+ items minimum",
+      "discount": "Volume discounts available", 
+      "shipping": "Free shipping on bulk orders"
+    },
+    "form": {
+      "title": "Send Us a Message",
+      "success": "Message Sent!",
+      "successMessage": "We'll get back to you soon.",
+      "orderType": "Order Type",
+      "bulkOrder": "Bulk Order (100+ items)",
+      "bulkOrderDesc": "Special pricing for large quantities",
+      "preOrder": "Pre-Order Information",
+      "preOrderDesc": "Get notified when products are available",
+      "name": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "email": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "What can we help you with?",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your needs, quantity requirements, or any questions you have...",
+      "submit": "Send Message"
+    }
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "subtitle": "How we collect, use and protect your personal information",
+    "lastUpdated": "Last updated",
+    "seo": {
+      "title": "Privacy Policy - Minikauppa Data Protection & GDPR Compliance",
+      "description": "Learn how Minikauppa protects your privacy. GDPR compliant privacy policy covering data collection, usage, and your rights."
+    },
+    "introduction": {
+      "title": "Introduction",
+      "content": "Minikauppa ('we', 'our', 'us') is committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, and protect your personal information when you visit our website or use our services. We are based in Finland and comply with the General Data Protection Regulation (GDPR) and Finnish data protection laws."
+    },
+    "collection": {
+      "title": "Information We Collect",
+      "personal": {
+        "title": "Personal Information",
+        "name": "Full name and contact details",
+        "email": "Email address for communication and orders",
+        "phone": "Phone number for order updates and customer service",
+        "address": "Delivery address for shipping purposes"
+      },
+      "order": {
+        "title": "Order Information", 
+        "products": "Products ordered and quantities",
+        "quantity": "Order preferences and special requests",
+        "shipping": "Shipping and delivery information",
+        "communication": "Communication history and customer service interactions"
+      }
+    },
+    "usage": {
+      "title": "How We Use Your Information",
+      "processOrders": "Process and fulfill your pre-orders and purchases",
+      "communication": "Communicate with you about your orders and provide customer support",
+      "shipping": "Arrange shipping and delivery of your products", 
+      "customerService": "Provide customer service and resolve any issues",
+      "improvements": "Improve our services and website functionality"
+    },
+    "protection": {
+      "title": "Data Protection & Security",
+      "content": "We implement appropriate technical and organizational measures to ensure the security of your personal information. Your data is stored securely and access is limited to authorized personnel only.",
+      "measures": "Security measures include",
+      "ssl": "SSL encryption for all data transmission",
+      "secure": "Secure servers and databases with regular backups",
+      "limited": "Limited access controls and staff training",
+      "regular": "Regular security audits and updates"
+    },
+    "sharing": {
+      "title": "Third Party Sharing",
+      "content": "We do not sell, trade, or otherwise transfer your personal information to third parties except as described below. We may share your information with trusted service providers who assist us in operating our business.",
+      "partners": "Service partners include",
+      "partnersList": "Shipping services, payment processors, and email service providers"
+    },
+    "rights": {
+      "title": "Your Rights (GDPR)",
+      "access": {
+        "title": "Right to Access",
+        "content": "Request a copy of your personal data we hold"
+      },
+      "correction": {
+        "title": "Right to Correction", 
+        "content": "Request correction of inaccurate personal data"
+      },
+      "deletion": {
+        "title": "Right to Deletion",
+        "content": "Request deletion of your personal data"
+      },
+      "objection": {
+        "title": "Right to Object",
+        "content": "Object to processing of your personal data"
+      }
+    },
+    "contact": {
+      "title": "Contact Us About Privacy",
+      "dataController": "Data Controller",
+      "questions": "Privacy Questions?",
+      "questionsContent": "If you have any questions about this Privacy Policy or how we handle your personal information, please don't hesitate to contact us.",
+      "contactUs": "Contact Us"
+    }
+  },
+  "terms": {
+    "title": "Terms of Service", 
+    "subtitle": "Legal terms and conditions for using our services",
+    "lastUpdated": "Last updated",
+    "seo": {
+      "title": "Terms of Service - Minikauppa Legal Terms & Conditions",
+      "description": "Read Minikauppa's terms of service covering pre-orders, shipping, payment terms, and customer responsibilities."
+    },
+    "acceptance": {
+      "title": "Acceptance of Terms",
+      "content": "By accessing and using the Minikauppa website and services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the terms of this agreement, you are not authorized to use or access this website and our services."
+    },
+    "company": {
+      "title": "Company Information",
+      "name": "Company Name",
+      "address": "Registered Address", 
+      "businessId": "Business ID",
+      "vatNumber": "VAT Number",
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "products": {
+      "title": "Products and Services",
+      "description": "We specialize in premium and specialty food products sourced from around the world. All products are carefully selected for quality and authenticity.",
+      "organic": {
+        "title": "Premium Teas",
+        "description": "Premium caffeine-free herbal teas"
+      },
+      "nuts": {
+        "title": "Premium Nuts",
+        "description": "High-quality mixed nuts and healthy snacks"
+      },
+      "sweets": {
+        "title": "Traditional Sweets",
+        "description": "Authentic Turkish and European confections"
+      }
+    },
+    "preorders": {
+      "title": "Pre-Order System",
+      "important": "Important: All orders are pre-orders",
+      "process": "We contact customers after receiving pre-order requests",
+      "contact": "Availability and pricing are confirmed via email or phone",
+      "availability": "Products may not always be immediately available",
+      "pricing": "Final pricing may vary based on current market conditions",
+      "cancellation": "Pre-orders can be cancelled before final confirmation"
+    },
+    "pricing": {
+      "title": "Pricing and Payment",
+      "structure": {
+        "title": "Price Structure",
+        "euro": "All prices are listed in Euros (€) including VAT where applicable",
+        "vat": "VAT rates vary by destination country within the EU",
+        "shipping": "Shipping costs are calculated separately based on destination",
+        "changes": "Prices are subject to change without notice"
+      },
+      "methods": {
+        "title": "Payment Methods",
+        "description": "Secure payment processing through trusted financial partners. Payment is collected only after order confirmation."
+      }
+    },
+    "shipping": {
+      "title": "Shipping and Delivery",
+      "coverage": {
+        "title": "Shipping Coverage",
+        "description": "We ship throughout Europe via Posti (Finland Post) with varying rates by destination:"
+      },
+      "zones": {
+        "baltic": "Baltic Countries (Estonia, Latvia, Lithuania)",
+        "balticPrice": "From €9.90 (1-2 business days)",
+        "europe": "European Union",
+        "europePrice": "From €19.90 (3-7 business days)"
+      },
+      "responsibility": {
+        "title": "Shipping Responsibilities",
+        "packaging": "We ensure secure packaging for all shipments",
+        "carrier": "Delivery is handled by Posti and their partner networks",
+        "tracking": "Tracking information provided for all shipments",
+        "damage": "Report shipping damage within 48 hours of delivery"
+      }
+    },
+    "limits": {
+      "title": "Order Limits and Restrictions",
+      "quantity": {
+        "title": "Quantity Limits",
+        "description": "Maximum 99 items per single order through our website"
+      },
+      "bulk": {
+        "title": "Bulk Orders",
+        "description": "Orders over 99 items require special handling - please contact us directly"
+      },
+      "availability": {
+        "title": "Product Availability",
+        "description": "Products are subject to availability and seasonal variations"
+      }
+    },
+    "customer": {
+      "title": "Customer Responsibilities",
+      "accurate": "Provide accurate contact and delivery information",
+      "communication": "Respond promptly to order confirmations and communications",
+      "inspection": "Inspect products upon delivery and report issues promptly",
+      "compliance": "Comply with local import regulations and customs requirements",
+      "respectful": "Maintain respectful communication with our team"
+    },
+    "liability": {
+      "title": "Limitation of Liability",
+      "general": "Our liability is limited to the maximum extent permitted by Finnish law. We strive to provide excellent service but cannot guarantee uninterrupted availability.",
+      "limitations": {
+        "title": "Specific Limitations",
+        "indirect": "We are not liable for indirect, incidental, or consequential damages",
+        "delays": "Shipping delays beyond our control (weather, customs, carrier issues)",
+        "thirdParty": "Actions or omissions of third-party service providers", 
+        "maximum": "Total liability limited to the order value"
+      }
+    },
+    "changes": {
+      "title": "Changes to Terms",
+      "content": "We reserve the right to modify these terms at any time. Changes will be posted on this page with an updated revision date. Continued use of our services constitutes acceptance of modified terms."
+    },
+    "law": {
+      "title": "Governing Law",
+      "content": "These terms are governed by Finnish law and any disputes will be resolved in Finnish courts. We strive to resolve all issues amicably through direct communication.",
+      "jurisdiction": "Jurisdiction",
+      "courts": "Helsinki District Court, Finland",
+      "disputes": "Dispute Resolution",
+      "resolution": "Direct negotiation preferred, followed by mediation if needed"
+    },
+    "contact": {
+      "title": "Contact Information",
+      "content": "If you have questions about these Terms of Service, please contact us using the information provided below:",
+      "email": "Email Us",
+      "phone": "Call Us"
+    }
+  },
+  "cookies": {
+    "title": "Cookie Policy",
+    "subtitle": "How we use cookies to improve your browsing experience",
+    "lastUpdated": "Last updated",
+    "seo": {
+      "title": "Cookie Policy - Minikauppa Website Cookies & Tracking",
+      "description": "Learn about how Minikauppa uses cookies to enhance your website experience. Manage your cookie preferences and privacy settings."
+    },
+    "what": {
+      "title": "What Are Cookies?",
+      "content": "Cookies are small text files stored on your device when you visit our website. They help us provide you with a better browsing experience by remembering your preferences and enabling website functionality. Cookies do not contain any information that personally identifies you."
+    },
+    "usage": {
+      "title": "How We Use Cookies",
+      "description": "We use cookies to improve your experience on our website, remember your preferences, and provide relevant information.",
+      "note": "Important",
+      "noteContent": "We currently operate with minimal cookies. Most functionality is client-side without tracking."
+    },
+    "types": {
+      "title": "Types of Cookies We Use",
+      "essential": {
+        "title": "Essential Cookies",
+        "status": "Always Active",
+        "description": "These cookies are necessary for the website to function properly. They cannot be disabled as they are essential for basic website functionality.",
+        "examples": {
+          "title": "Examples include",
+          "language": "Language preference (stored locally)",
+          "session": "Session management for forms", 
+          "cart": "Shopping cart functionality (local storage)",
+          "security": "Basic security and fraud prevention"
+        }
+      },
+      "functional": {
+        "title": "Functional Cookies",
+        "status": "Currently Disabled",
+        "description": "These cookies enhance functionality and personalization. They may be set by us or third-party providers whose services we use.",
+        "examples": {
+          "title": "Examples would include",
+          "preferences": "Enhanced user preferences",
+          "location": "Location-based service improvements",
+          "accessibility": "Accessibility feature settings",
+          "forms": "Form field pre-filling"
+        }
+      },
+      "analytics": {
+        "title": "Analytics Cookies",
+        "status": "Currently Disabled", 
+        "description": "These would help us understand how visitors use our website by collecting anonymous information about traffic patterns and user behavior.",
+        "examples": {
+          "title": "Examples would include",
+          "visitors": "Number of visitors and page views",
+          "popular": "Most popular pages and products",
+          "performance": "Website loading times and performance",
+          "errors": "Error tracking and debugging"
+        }
+      },
+      "marketing": {
+        "title": "Marketing Cookies",
+        "status": "Not Used",
+        "description": "We do not currently use marketing cookies or tracking pixels for advertising purposes.",
+        "note": "No Marketing Tracking",
+        "noteContent": "We do not use advertising cookies, social media pixels, or marketing automation tools."
+      }
+    },
+    "duration": {
+      "title": "Cookie Duration",
+      "session": {
+        "title": "Session Cookies",
+        "description": "Deleted when you close your browser. Used for essential functions like language selection and form data."
+      },
+      "persistent": {
+        "title": "Persistent Cookies",
+        "description": "Remain on your device until expiry or manual deletion. Used to remember preferences between visits."
+      }
+    },
+    "management": {
+      "title": "Managing Cookies",
+      "description": "You can control cookies through your browser settings. Please note that disabling certain cookies may affect website functionality.",
+      "browsers": {
+        "title": "Browser Instructions",
+        "chrome": "Google Chrome",
+        "chromeInstructions": "Settings > Privacy and Security > Cookies",
+        "firefox": "Mozilla Firefox", 
+        "firefoxInstructions": "Options > Privacy & Security > Cookies",
+        "safari": "Safari",
+        "safariInstructions": "Preferences > Privacy > Cookies",
+        "edge": "Microsoft Edge",
+        "edgeInstructions": "Settings > Cookies and Site Permissions"
+      },
+      "warning": {
+        "title": "Important",
+        "content": "Disabling essential cookies may prevent the website from functioning properly, including language selection and form submissions."
+      }
+    },
+    "thirdParty": {
+      "title": "Third-Party Services",
+      "description": "We use minimal third-party services. When implemented, shipping and payment processing may involve cookies from our partners.",
+      "services": {
+        "title": "Current Services",
+        "posti": {
+          "title": "Shipping Services",
+          "description": "May use cookies when calculating shipping costs and tracking packages"
+        },
+        "payment": {
+          "title": "Payment Processors",
+          "description": "Secure payment forms may use cookies for fraud prevention and transaction processing"
+        }
+      }
+    },
+    "updates": {
+      "title": "Updates to Cookie Policy",
+      "content": "We may update this Cookie Policy periodically to reflect changes in our practices or for other operational, legal, or regulatory reasons. Please check this page regularly for updates."
+    },
+    "contact": {
+      "title": "Cookie Questions?",
+      "description": "If you have any questions about our use of cookies or this Cookie Policy, please contact us:",
+      "email": {
+        "title": "Email"
+      },
+      "address": {
+        "title": "Address"
+      },
+      "button": "Contact Us"
+    }
+  },
+  "navbar": {
+    "back": "Back",
+    "home": "Home"
+  },
+  "formInput": {
+    "required": "is required",
+    "invalidEmail": "Please enter a valid email address",
+    "invalidPhone": "Please enter a valid phone number",
+    "looksGood": "Looks good!",
+    "validPostalCode": "Please enter a valid postal code (4-6 digits)"
+  },
+  "errorBoundary": {
+    "title": "Something went wrong",
+    "message": "Sorry, something went wrong. Please refresh the page or try again later.",
+    "refresh": "Refresh Page"
+  },
+  "loading": {
+    "title": "Loading",
+    "message": "Loading..."
+  },
+  "payment": {
+    "preOrder": "PRE-ORDER",
+    "productAmount": "Product Amount:",
+    "shipping": "Shipping:",
+    "total": "Total:",
+    "securePayment": "Secure Payment",
+    "securePaymentDesc": "You can enter your information securely",
+    "secureCheckout": "Secure checkout",
+    "secure": "Secure",
+    "tracked": "Tracked",
+    "euShipping": "EU shipping",
+    "back": "Back",
+    "home": "Home",
+    "theme": "Theme",
+    "selectTheme": "Select Theme",
+    "customerInfo": "Customer Information",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Your full name",
+    "email": "Email",
+    "emailPlaceholder": "example@email.com",
+    "address": "Address",
+    "addressPlaceholder": "Your full address",
+    "city": "City",
+    "cityPlaceholder": "City",
+    "postalCode": "Postal Code",
+    "postalCodePlaceholder": "12345",
+    "phone": "Phone",
+    "phonePlaceholder": "+358 123 456 7890",
+    "shippingSelection": "Shipping Selection",
+    "shippingInfo": "Shipping Information",
+    "viewAllOptions": "View all options",
+    "completeOrder": "Complete Order",
+    "quantity": "Quantity",
+    "totalWeight": "Total Weight",
+    "subtotal": "Subtotal",
+    "inclVAT": "incl. VAT",
+    "country": "Country",
+    "selectCountry": "Select country",
+    "standardShipping": "Standard Shipping",
+    "expressShipping": "Express Shipping",
+    "fasterDelivery": "Faster delivery",
+    "classicPayment": "Classic Payment",
+    "testModeNotice": "* Payment process is currently in test mode. Real payment will be active soon.",
+    "paymentReceived": "Payment Received!",
+    "orderProcessing": "Your order is being processed",
+    "productTitle": "Tartary Buckwheat Tea",
+    "productSubtitle": "Premium Herbal Tea, Caffeine-Free",
+    "deliveryTime": {
+      "days1-2": "1-2 business days",
+      "days1-3": "1-3 business days",
+      "days2-4": "2-4 business days",
+      "days3-5": "3-5 business days",
+      "days3-7": "3-7 business days",
+      "days4-6": "4-6 business days",
+      "days4-10": "4-10 business days",
+      "days5-7": "5-7 business days"
+    },
+    "countries": {
+      "finland": "Finland",
+      "estonia": "Estonia",
+      "latvia": "Latvia",
+      "lithuania": "Lithuania",
+      "germany": "Germany",
+      "austria": "Austria",
+      "belgium": "Belgium",
+      "denmark": "Denmark",
+      "france": "France",
+      "netherlands": "Netherlands",
+      "sweden": "Sweden",
+      "norway": "Norway",
+      "ireland": "Ireland",
+      "luxembourg": "Luxembourg",
+      "italy": "Italy",
+      "spain": "Spain",
+      "portugal": "Portugal",
+      "greece": "Greece",
+      "czechRepublic": "Czech Republic",
+      "poland": "Poland",
+      "romania": "Romania",
+      "bulgaria": "Bulgaria",
+      "croatia": "Croatia",
+      "slovenia": "Slovenia",
+      "slovakia": "Slovakia",
+      "hungary": "Hungary",
+      "cyprus": "Cyprus",
+      "malta": "Malta",
+      "unitedKingdom": "United Kingdom",
+      "switzerland": "Switzerland",
+      "iceland": "Iceland",
+      "liechtenstein": "Liechtenstein",
+      "albania": "Albania",
+      "andorra": "Andorra",
+      "bosniaHerzegovina": "Bosnia & Herzegovina",
+      "moldova": "Moldova",
+      "montenegro": "Montenegro",
+      "northMacedonia": "North Macedonia",
+      "serbia": "Serbia",
+      "turkey": "Turkey",
+      "ukraine": "Ukraine",
+      "kosovo": "Kosovo"
+    },
+    "customsNote": "Customs/VAT payable by recipient",
+    "packageSize": "Package Size:",
+    "packageSizeInfo": "Automatically calculated based on quantity",
+    "alert": {
+      "initializeFailed": "Failed to initialize payment. Please try again.",
+      "paymentFailed": "Payment failed: {error}"
+    },
+    "klarnaInfo": {
+      "title": "Pay securely with Klarna",
+      "description": "Credit/debit cards, bank transfer, or Pay Later options available."
+    },
+    "securityNotice": "Your payment information is encrypted and secure",
+    "paymentSection": "Payment",
+    "productBadge": "100% Tartary Buckwheat",
+    "businessDays": "business days",
+    "perPackage": "per package"
+  },
+  "shippingModal": {
+    "title": "Shipping Information",
+    "subtitle": "Delivery from Finland to Europe",
+    "packageInfo": {
+      "title": "Package Information",
+      "category": "Package Category:",
+      "categoryValue": "XXS (3 x 25 x 35 cm, max. 2 kg)",
+      "minSize": "Minimum Size:",
+      "minSizeValue": "3 x 15 x 25 cm",
+      "weight": "Weight:",
+      "weightValue": "100g (minimum requirement met)",
+      "vat": "VAT:",
+      "vatValue": "0% for non-EU countries"
+    },
+    "shippingRatesTitle": "Shipping Costs and Delivery Times",
+    "zones": {
+      "baltic": {
+        "name": "Baltic Countries",
+        "countries": "Estonia, Latvia, Lithuania",
+        "deliveryTime": "1-2 business days"
+      },
+      "zone1": {
+        "name": "Zone 1",
+        "countries": "Germany, Austria, Belgium, Denmark, France, Netherlands, Sweden, Norway",
+        "deliveryTime": "3-5 business days"
+      },
+      "zone2": {
+        "name": "Zone 2",
+        "countries": "Italy, Spain, Portugal, Greece, Czech Republic, Poland",
+        "deliveryTime": "4-6 business days"
+      },
+      "zone3": {
+        "name": "Zone 3-4",
+        "countries": "Eastern Europe and other distant European countries",
+        "deliveryTime": "5-7 business days"
+      }
+    },
+    "shippingTypes": {
+      "standard": "Standard Shipping",
+      "postalParcel": "Postal Parcel",
+      "express": "Express Shipping",
+      "expressParcel": "Express Parcel"
+    },
+    "importantNotes": {
+      "title": "Important Notes:",
+      "note1": "Use OmaPosti app or posti.fi/send for cheapest shipping",
+      "note2": "All deliveries can be tracked with Ship24",
+      "note3": "Baltic countries are the most economical option (€9.90)",
+      "note4": "Zone 1-2 countries have medium-level fees (€19.90 - €22.90)"
+    }
+  },
+  "tartaryBuckwheatTea": {
+    "topBar": {
+      "shipsAcrossEurope": "Ships across Europe",
+      "safePaymentWithKlarna": "Safe payment with Klarna"
+    },
+    "header": {
+      "brand": "Minikauppa",
+      "benefits": "Benefits",
+      "taste": "Taste",
+      "howToBrew": "How to Brew",
+      "shipping": "Shipping",
+      "faq": "FAQ"
+    },
+    "hero": {
+      "badge": "100% Tartary Buckwheat",
+      "title": "Tartary Buckwheat Tea Caffeine-Free",
+      "subtitle": "Experience the authentic taste of roasted buckwheat groats. A traditional Nordic-style wellness tea with naturally sweet, toasted notes.",
+      "badges": {
+        "caffeineFree": "Caffeine-free",
+        "roastedNutty": "Roasted & nutty",
+        "pack100g": "100g pack"
+      },
+      "price": {
+        "inclVAT": "incl. VAT"
+      },
+      "quantity": "Quantity:",
+      "addToCart": "Add to Cart",
+      "premiumQuality": "Premium Quality"
+    },
+    "trustRow": {
+      "secureCheckout": "Secure checkout",
+      "payWithKlarna": "Pay with Klarna",
+      "euWideShipping": "EU-wide shipping"
+    },
+    "benefits": {
+      "label": "Why choose it",
+      "title": "A gentle ritual, any time of day",
+      "subtitle": "Naturally caffeine-free, rich in antioxidants, and perfect for mindful moments.",
+      "cards": {
+        "caffeineFree": {
+          "title": "Caffeine-free comfort",
+          "description": "Enjoy any time — morning, afternoon, or before bed — without affecting your sleep."
+        },
+        "mindfulMoments": {
+          "title": "Mindful moments",
+          "description": "A simple ritual to slow down, take a breath, and savor something warm and soothing."
+        },
+        "naturallyNourishing": {
+          "title": "Naturally nourishing",
+          "description": "Made from roasted tartary buckwheat groats a wholesome, plant-based ingredient."
+        },
+        "glutenFree": {
+          "title": "Allergen note",
+          "description": "Produced in a facility that also processes cereals containing gluten, soybeans, and nuts."
+        }
+      }
+    },
+    "taste": {
+      "label": "TASTE & AROMA",
+      "title": "Toasty, warm, lightly sweet",
+      "description": "Imagine the comforting scent of freshly toasted grains with a subtle honey-like sweetness. Tartary buckwheat tea has an earthy, grounding flavor that's uniquely satisfying.",
+      "notes": {
+        "roastedGrain": "Roasted grain",
+        "honeyUndertones": "Honey undertones",
+        "nuttyFinish": "Nutty finish",
+        "earthyWarmth": "Earthy warmth"
+      },
+      "servingSuggestions": {
+        "label": "SERVING SUGGESTIONS",
+        "hot": "Hot — Classic and soothing, perfect for cozy evenings",
+        "iced": "Iced — Refreshing and light, ideal for warm days",
+        "withHoney": "With a drizzle of honey for extra sweetness"
+      }
+    },
+    "howToBrew": {
+      "label": "SIMPLE PREPARATION",
+      "title": "How to Brew",
+      "subtitle": "Making the perfect cup is easy. Follow these simple steps for a delicious brew every time.",
+      "steps": {
+        "measure": {
+          "title": "Measure",
+          "description": "Add 1–2 tablespoons of tea per cup (250ml)"
+        },
+        "heatWater": {
+          "title": "Heat water",
+          "description": "Bring water to 90–100°C (just below boiling)"
+        },
+        "steep": {
+          "title": "Steep",
+          "description": "Pour water over tea and steep for 3–5 minutes"
+        },
+        "enjoy": {
+          "title": "Enjoy",
+          "description": "Strain and savor your golden, aromatic tea"
+        }
+      },
+      "proTip": {
+        "label": "Pro tip:",
+        "text": "You can re-brew the same tea grains 2–3 times! Each infusion brings out slightly different flavor notes."
+      }
+    },
+    "shipping": {
+      "label": "DELIVERY & RETURNS",
+      "title": "Shipping Information",
+      "cards": {
+        "europeWide": {
+          "title": "Europe-wide delivery",
+          "description": "We ship to all EU countries. Delivery times vary by destination."
+        },
+        "tracked": {
+          "title": "Tracked shipments",
+          "description": "All orders include tracking so you can follow your package."
+        },
+        "easyReturns": {
+          "title": "Easy returns",
+          "description": "Not satisfied? Contact us within 14 days for a hassle-free return."
+        }
+      }
+    },
+    "faq": {
+      "label": "Common Questions",
+      "title": "Frequently Asked Questions",
+      "questions": {
+        "whatIsTartaryBuckwheat": {
+          "question": "What is tartary buckwheat tea?",
+          "answer": "Tartary buckwheat tea is made from roasted tartary buckwheat groats (seeds). It's a traditional beverage enjoyed throughout East Asia, known for its distinctive nutty, toasted flavor. Despite the name, buckwheat is not related to wheat, it's actually a seed from a flowering plant related to rhubarb."
+        },
+        "containsCaffeine": {
+          "question": "Does it contain caffeine?",
+          "answer": "No, tartary buckwheat tea is 100% caffeine-free. You can enjoy it any time of day or night without worrying about it affecting your sleep or energy levels."
+        },
+        "taste": {
+          "question": "How does it taste?",
+          "answer": "Tartary buckwheat tea has a warm, toasty flavor with nutty undertones and a subtle natural sweetness reminiscent of honey. It's earthy and comforting, many people describe it as similar to roasted barley or toasted cereal."
+        },
+        "glutenFree": {
+          "question": "Is it gluten-free?",
+          "answer": "Buckwheat is naturally gluten-free, it's a seed, not wheat. However, this product is produced in a facility that also processes cereals containing gluten, soybeans, and nuts, so it may contain traces of these allergens"
+        },
+        "shipping": {
+          "question": "Where do you ship?",
+          "answer": "We ship across Europe to all EU countries. Delivery times vary depending on your destination. You'll receive tracking information once your order ships so you can follow your package."
+        },
+        "payment": {
+          "question": "What payment methods do you accept?",
+          "answer": "We offer safe, secure payments through Klarna, which allows you to pay with credit/debit cards, bank transfer, or flexible payment options like Pay Later. All transactions are encrypted and secure."
+        },
+        "storage": {
+          "question": "How should I store the tea?",
+          "answer": "Store your buckwheat tea in a cool, dry place away from direct sunlight. Keep the package sealed between uses to maintain freshness. Properly stored, it will stay fresh for up to 12 months."
+        }
+      }
+    },
+    "finalCta": {
+      "label": "READY TO TRY?",
+      "title": "Tartary Buckwheat Tea",
+      "description": "100g • TartaryBuckwheat • Caffeine-free",
+      "addToCart": "Add to Cart",
+      "shippingInfo": "Ships across Europe • Safe payment with Klarna"
+    },
+    "footer": {
+      "brand": "Minikauppa",
+      "description": "Bringing the ancient tradition of buckwheat tea to modern life. Simple, healthy, and sustainable.",
+      "quickLinks": {
+        "title": "Quick Links",
+        "shop": "Shop",
+        "giftSets": "Gift Sets",
+        "accessories": "Accessories",
+        "about": "About",
+        "contact": "Contact",
+        "soon": "Soon"
+      },
+      "legal": {
+        "title": "Legal",
+        "privacyPolicy": "Privacy Policy",
+        "termsOfService": "Terms of Service",
+        "cookiePolicy": "Cookie Policy",
+        "returns": "Returns",
+        "shipping": "Shipping"
+      },
+      "copyright": "© 2026 minikauppa.fi. All rights reserved.",
+      "acceptedPayments": "Accepted payments:"
+    }
+  },
+  "returns": {
+    "title": "Returns & Refunds",
+    "subtitle": "Return policy for food products and pre-orders",
+    "lastUpdated": "Last updated",
+    "seo": {
+      "title": "Returns Policy - Minikauppa Food Safety & Return Conditions",
+      "description": "Understand Minikauppa's return policy for food products, pre-orders, and refund conditions. Food safety guidelines included."
+    },
+    "notice": {
+      "title": "Important Notice - Pre-Order System",
+      "preorder": "All orders through our website are pre-orders. We contact customers to confirm availability, pricing, and delivery details before processing any payments or shipments.",
+      "contact": "Since no products are shipped without prior confirmation, most return situations can be avoided through our pre-order consultation process."
+    },
+    "policy": {
+      "title": "Return Policy Overview",
+      "description": "Due to the nature of food products and health regulations, our return policy is governed by food safety standards and EU regulations. We are committed to customer satisfaction while maintaining the highest safety standards."
+    },
+    "conditions": {
+      "title": "Return Conditions",
+      "foodSafety": {
+        "title": "Food Safety Restrictions",
+        "description": "For health and safety reasons, certain food products cannot be returned once shipped:",
+        "nonReturnable": {
+          "title": "Non-returnable items",
+          "opened": "Products with opened or damaged packaging",
+          "consumed": "Partially consumed products", 
+          "expired": "Products past their expiration date",
+          "contaminated": "Products exposed to contaminants or stored improperly"
+        }
+      },
+      "acceptable": {
+        "title": "Acceptable Returns",
+        "description": "We will accept returns and provide refunds in the following situations:",
+        "cases": {
+          "title": "Valid return cases",
+          "damaged": "Products damaged during shipping (with photo evidence)",
+          "wrong": "Wrong products sent due to our error",
+          "defective": "Defective or spoiled products upon arrival",
+          "expired": "Products that arrived already expired"
+        }
+      }
+    },
+    "process": {
+      "title": "Return Process",
+      "step1": {
+        "title": "Contact Us First",
+        "description": "Email or call within 48 hours of delivery"
+      },
+      "step2": {
+        "title": "Provide Details",
+        "description": "Include photos, order info, and description of issue"
+      },
+      "step3": {
+        "title": "Wait for Instructions",
+        "description": "We'll provide specific return instructions and refund details"
+      }
+    },
+    "information": {
+      "title": "Required Return Information",
+      "description": "When contacting us about a return, please provide the following information to expedite the process:",
+      "required": {
+        "title": "Required Details",
+        "orderNumber": "Order number or reference",
+        "orderDate": "Date of order and delivery",
+        "products": "Specific products affected",
+        "reason": "Detailed reason for return",
+        "photos": "Clear photos of products and packaging",
+        "contact": "Preferred contact method for resolution"
+      }
+    },
+    "timeframes": {
+      "title": "Return Timeframes",
+      "reporting": {
+        "title": "Reporting Issues",
+        "description": "All issues must be reported within 48 hours of delivery. This ensures we can address problems quickly and maintain product quality standards.",
+        "note": "Critical",
+        "noteContent": "Food safety requires prompt reporting of any quality issues."
+      },
+      "processing": {
+        "title": "Processing Returns",
+        "description": "Once we receive your return request with required information, we aim to resolve the issue within 2-3 business days.",
+        "note": "Fast Resolution",
+        "noteContent": "Most issues are resolved within 24 hours during business hours."
+      }
+    },
+    "refunds": {
+      "title": "Refund Policy",
+      "description": "Refunds are processed according to the payment method used and the nature of the return:",
+      "eligible": {
+        "title": "Refund Includes",
+        "productCost": "Full product cost",
+        "originalShipping": "Original shipping costs (if our error)",
+        "taxes": "All applicable taxes and fees"
+      },
+      "notEligible": {
+        "title": "Not Refundable",
+        "returnShipping": "Return shipping costs (unless our error)",
+        "processing": "Payment processing fees",
+        "convenience": "Convenience or change-of-mind returns"
+      },
+      "processing": {
+        "title": "Processing Time",
+        "description": "3-5 business days after approval. Refunds appear as credit on your original payment method."
+      }
+    },
+    "shipping": {
+      "title": "Return Shipping",
+      "description": "Return shipping costs and responsibilities depend on the reason for the return:",
+      "responsibilities": {
+        "title": "Shipping Responsibility",
+        "company": {
+          "title": "We Pay Shipping When",
+          "defective": "Products are defective or spoiled",
+          "wrong": "Wrong items were sent",
+          "damaged": "Damage occurred during shipping"
+        },
+        "customer": {
+          "title": "Customer Pays When",
+          "change": "Change of mind (rare for food products)",
+          "satisfaction": "Personal taste preferences",
+          "convenience": "Convenience returns (if permitted)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Returns Contact Information",
+      "returns": {
+        "title": "Returns Department",
+        "hours": "Available Mon-Fri, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Need Help?",
+        "description": "Our customer service team is here to help resolve any issues quickly and fairly.",
+        "email": "Email Returns",
+        "call": "Call Now"
+      }
+    },
+    "finalNote": {
+      "title": "Customer Satisfaction",
+      "content": "While food safety regulations limit our ability to accept certain returns, we are committed to customer satisfaction. Most issues can be resolved through our pre-order consultation process. We stand behind the quality of our products and will work with you to find a fair solution."
+    }
+  },
+  "shipping": {
+    "title": "Shipping Information",
+    "subtitle": "Detailed shipping rates and delivery times across Europe",
+    "seo": {
+      "title": "Shipping Information - Minikauppa Delivery Rates & Times",
+      "description": "View detailed shipping rates and delivery times for Minikauppa orders across Europe. Posti contract rates for domestic and international delivery."
+    },
+    "tabs": {
+      "domestic": "Domestic",
+      "nordic": "Nordic",
+      "europe": "Europe",
+      "calculator": "Calculator"
+    },
+    "domestic": {
+      "title": "Domestic Shipping (Finland)",
+      "description": "Fast and reliable shipping within Finland",
+      "services": {
+        "priority": {
+          "name": "Priority",
+          "delivery": "1 business day",
+          "description": "Fastest domestic delivery"
+        },
+        "economy": {
+          "name": "Economy",
+          "delivery": "2-3 business days",
+          "description": "Cost-effective option"
+        }
+      }
+    },
+    "nordic": {
+      "title": "Nordic Countries",
+      "description": "Shipping to Sweden, Norway, Denmark, and Iceland",
+      "services": {
+        "priority": {
+          "name": "Priority",
+          "delivery": "2-4 business days"
+        },
+        "economy": {
+          "name": "Economy",
+          "delivery": "3-5 business days"
+        }
+      }
+    },
+    "europe": {
+      "title": "European Shipping",
+      "description": "Delivery across Europe with Posti",
+      "zones": {
+        "zone1": {
+          "name": "Zone 1",
+          "countries": "Belgium, Denmark, Estonia, France, Italy, Latvia, Lithuania, Luxembourg, Netherlands, Austria, Poland, Portugal, Germany, Spain, Czech Republic, Hungary",
+          "delivery": "3-7 business days"
+        },
+        "zone2": {
+          "name": "Zone 2",
+          "countries": "Bulgaria, Ireland, Croatia, Romania, Slovakia, Slovenia, United Kingdom",
+          "delivery": "4-8 business days"
+        },
+        "zone3": {
+          "name": "Zone 3",
+          "countries": "Greece, Cyprus, Malta",
+          "delivery": "5-10 business days"
+        }
+      }
+    },
+    "parcelConnect": {
+      "title": "Parcel Connect",
+      "description": "Alternative shipping option for European destinations",
+      "delivery": "5-12 business days",
+      "note": "Available for select destinations"
+    },
+    "calculator": {
+      "title": "Shipping Calculator",
+      "description": "Estimate shipping costs based on package weight",
+      "weight": "Package Weight",
+      "selectService": "Select shipping service to see estimated cost",
+      "estimatedCost": "Estimated Cost",
+      "deliveryTime": "Estimated Delivery"
+    },
+    "extras": {
+      "title": "Additional Services",
+      "cashOnDelivery": {
+        "name": "Cash on Delivery",
+        "description": "Pay when you receive your package"
+      },
+      "insurance": {
+        "name": "Insurance",
+        "description": "Extra protection for your shipment"
+      },
+      "fragile": {
+        "name": "Fragile Handling",
+        "description": "Special care for delicate items"
+      }
+    },
+    "notes": {
+      "title": "Important Notes",
+      "tracking": "All shipments include tracking",
+      "customs": "International orders may be subject to customs fees",
+      "delivery": "Delivery times are estimates and may vary",
+      "contact": "Contact us for bulk or special shipping requirements"
+    }
+  },
+  "klarnaConfirmation": {
+    "loading": "Loading order confirmation...",
+    "error": {
+      "title": "Order Error",
+      "returnHome": "Return to Home"
+    },
+    "success": {
+      "title": "Order Confirmed!",
+      "continueShopping": "Continue Shopping"
+    },
+    "navbar": {
+      "back": "Back",
+      "home": "Home",
+      "theme": "Theme",
+      "selectTheme": "Select Theme",
+      "language": "English"
+    }
+  },
+  "cookieConsent": {
+    "title": "Cookie Settings",
+    "close": "Close",
+    "description": "We use cookies to improve your browsing experience and analyze website traffic through Google Analytics. Your privacy is important to us - all data is anonymized.",
+    "essentialTitle": "Essential Cookies (Always Active)",
+    "essentialDescription": "Required for the website to function properly (shopping cart, language preferences).",
+    "analyticsTitle": "Analytics Cookies (Google Analytics)",
+    "analyticsDescription": "Help us understand how visitors interact with our website. All IP addresses are anonymized.",
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "acceptAll": "Accept All Cookies",
+    "rejectAnalytics": "Reject Analytics",
+    "policyText": "By continuing to use our site, you accept our",
+    "cookiePolicy": "Cookie Policy",
+    "and": "and",
+    "privacyPolicy": "Privacy Policy"
+  },
+  "creditCard": {
+    "title": "Card Information",
+    "cardNumber": "Card Number",
+    "cardNumberPlaceholder": "1234 5678 9012 3456",
+    "cardHolder": "Cardholder Name",
+    "cardHolderPlaceholder": "YOUR NAME",
+    "month": "Month",
+    "year": "Year",
+    "cvv": "CVV",
+    "expires": "Expires",
+    "cardHolderLabel": "Card Holder",
+    "authorizedSignature": "Authorized Signature",
+    "securityNote": "Your card information is protected with 256-bit SSL encryption. Your information is secure and not stored."
+  },
+  "truckDeliveryButton": {
+    "orderButton": "Place Order",
+    "orderWithPrice": "Place Order - €{price}",
+    "delivering": "Your Order is on the Way...",
+    "orderReceived": "Pre-Order Received!"
+  },
+  "klarnaCheckoutModal": {
+    "loading": {
+      "title": "Preparing checkout...",
+      "subtitle": "Please wait while we load your payment options."
+    },
+    "error": {
+      "title": "Payment Error",
+      "goBack": "Go Back",
+      "tryAgain": "Try Again"
+    },
+    "security": "Checkout by Klarna · Encrypted connection"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Explore my web development projects and digital solutions",
+    "seo": {
+      "title": "Portfolio - Minikauppa",
+      "description": "View my portfolio of web development projects, e-commerce solutions, and digital experiences.",
+      "keywords": "portfolio, web development, e-commerce, react developer, frontend developer"
+    },
+    "skills": {
+      "title": "Technical Skills",
+      "frontend": {
+        "title": "Frontend Development",
+        "description": "Building responsive and interactive user interfaces"
+      },
+      "ecommerce": {
+        "title": "E-commerce Solutions",
+        "description": "Integrated payment systems and international shipping"
+      },
+      "design": {
+        "title": "UI/UX Design",
+        "description": "Creating beautiful and user-friendly interfaces"
+      }
+    },
+    "projects": {
+      "title": "Featured Projects",
+      "subtitle": "A selection of my recent work",
+      "viewProject": "View Project",
+      "minikauppa": {
+        "category": "E-commerce",
+        "description": "Modern e-commerce platform for Tartary buckwheat tea with international shipping to 12+ countries, Klarna payment integration, and full multi-language support (8 languages)."
+      },
+      "fintu": {
+        "category": "Web Development",
+        "description": "Professional business website with modern design and responsive layout."
+      },
+      "tarvex": {
+        "category": "Web Development",
+        "description": "Business website featuring clean design and optimized user experience."
+      }
+    },
+    "cta": {
+      "title": "Let's Work Together",
+      "description": "Interested in collaborating on a project? Get in touch and let's create something amazing.",
+      "button": "Contact Me"
+    },
+    "education": {
+      "title": "Education",
+      "degree1": {
+        "title": "Business College Helsinki",
+        "school": "Aikuinenopetus",
+        "period": "2024 - 2025",
+        "description": "Business education and professional development."
+      },
+      "degree2": {
+        "title": "Helsinki University",
+        "school": "Akademiset valmiudet",
+        "period": "2023 - 2024",
+        "description": "Academic readiness and university preparation."
+      },
+      "degree3": {
+        "title": "Bachelor's Degree in Computer Science",
+        "school": "Selcuk University",
+        "period": "2015 - 2021",
+        "description": "Focused on web development, software engineering, and computer science fundamentals."
+      }
+    }
+  }
+}

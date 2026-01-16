@@ -1,0 +1,206 @@
+{
+  "buckwheat": {
+    "title": "Tè di Grano Saraceno Bio",
+    "newProduct": "NUOVO PRODOTTO",
+    "subtitle": "Tisana Premium, Senza Caffeina",
+    "description": "Tè di grano saraceno bio puro proveniente dagli altipiani incontaminati dell'Europa orientale. Questa tisana naturalmente priva di caffeina offre un sapore ricco e noccioline con note terrose. Ricco di rutina e antiossidanti, supporta la salute cardiovascolare e fornisce un'esperienza di bevuta rilassante focalizzata sul benessere.",
+    "features": {
+      "organic": "100% Biologico",
+      "caffeineFree": "Senza Caffeina",
+      "premium": "Qualità Premium",
+      "antioxidants": "Ricco di Antiossidanti"
+    },
+    "seo": {
+      "title": "Tè di Grano Saraceno Bio - Tisana Premium Senza Caffeina",
+      "description": "Scopri il nostro tè di grano saraceno bio premium. Senza caffeina, ricco di antiossidanti, con sapore naturalmente noccioline. Perfetto per benessere e relax.",
+      "keywords": "tè grano saraceno, tè bio, senza caffeina, tisana, antiossidanti, rutina, tè benessere"
+    }
+  },
+  "nuts": {
+    "title": "Mix di Noci Premium",
+    "newProduct": "NUOVO PRODOTTO",
+    "subtitle": "Tostate & Salate, Ricche di Proteine",
+    "description": "Una selezione accuratamente curata di noci premium inclusi mandorle, anacardi, noci e nocciole. Sapientemente tostate e leggermente salate alla perfezione. Ricche di grassi sani, proteine e minerali essenziali. Perfette per spuntini, intrattenimento o da aggiungere alle tue ricette preferite.",
+    "features": {
+      "premium": "Selezione Premium",
+      "protein": "Ricche di Proteine",
+      "healthy": "Salutari per il Cuore",
+      "natural": "Completamente Naturali"
+    },
+    "seo": {
+      "title": "Mix di Noci Premium - Selezione di Noci Tostate & Salate",
+      "description": "Scopri la nostra selezione di noci premium. Ricche di proteine, grassi salutari, sapientemente tostate e leggermente salate. Perfette per spuntini sani.",
+      "keywords": "mix di noci, noci premium, noci tostate, spuntini sani, proteine, mandorle, anacardi, noci"
+    }
+  },
+  "pismaniye": {
+    "title": "Pismaniye Turco Tradizionale",
+    "newProduct": "NUOVO PRODOTTO",
+    "subtitle": "Zucchero Filato Fatto a Mano, Ricetta Autentica",
+    "description": "Scoprite la delicata arte del Pismaniye turco tradizionale, una confetteria secolare fatta di farina fine e zucchero, filata a mano in fili eterici simili al cotone. Questa autentica delizia dolce si scioglie istantaneamente sulla lingua, offrendo una texture unica e una dolcezza sottile che è stata amata per generazioni in Turchia.",
+    "features": {
+      "traditional": "Ricetta Tradizionale",
+      "handmade": "Fatto a Mano",
+      "authentic": "Autentico Turco",
+      "premium": "Qualità Premium"
+    },
+    "seo": {
+      "title": "Pismaniye Turco Tradizionale - Zucchero Filato Autentico Fatto a Mano",
+      "description": "Scoprite l'autentico Pismaniye turco, zucchero filato fatto a mano con metodi tradizionali. Dolciume delicato che si scioglie sulla lingua.",
+      "keywords": "pismaniye, dolci turchi, zucchero filato, dolciumi tradizionali, confetteria turca, dolci fatti a mano"
+    }
+  },
+  "cart": {
+    "addedToCart": "Aggiunto al carrello!",
+    "proceedToPayment": "Procedi al pagamento",
+    "continueToPayment": "Completa il tuo acquisto",
+    "inStock": "Disponibile - Consegna veloce",
+    "sizeSelection": "Selezione dimensione",
+    "quantity": "Quantità",
+    "totalAmount": "Importo totale",
+    "packageSize": "Dimensione confezione",
+    "premiumPack": "Confezione Premium"
+  },
+  "returns": {
+    "title": "Resi e Rimborsi",
+    "subtitle": "Politica dei resi per prodotti alimentari e preordini",
+    "lastUpdated": "Ultimo aggiornamento",
+    "seo": {
+      "title": "Politica dei Resi - Sicurezza Alimentare e Condizioni di Reso Minikauppa",
+      "description": "Comprendi la politica dei resi di Minikauppa per prodotti alimentari, preordini e condizioni di rimborso. Include linee guida sulla sicurezza alimentare."
+    },
+    "notice": {
+      "title": "Avviso Importante - Sistema di Preordini",
+      "preorder": "Tutti gli ordini attraverso il nostro sito web sono preordini. Contattiamo i clienti per confermare disponibilità, prezzi e dettagli di consegna prima di elaborare qualsiasi pagamento o spedizione.",
+      "contact": "Poiché nessun prodotto viene spedito senza conferma preventiva, la maggior parte delle situazioni di reso può essere evitata attraverso il nostro processo di consulenza per preordini."
+    },
+    "policy": {
+      "title": "Panoramica della Politica dei Resi",
+      "description": "A causa della natura dei prodotti alimentari e delle normative sanitarie, la nostra politica dei resi è governata dagli standard di sicurezza alimentare e dalle normative UE. Siamo impegnati nella soddisfazione del cliente mantenendo i più alti standard di sicurezza."
+    },
+    "conditions": {
+      "title": "Condizioni di Reso",
+      "foodSafety": {
+        "title": "Restrizioni per la Sicurezza Alimentare",
+        "description": "Per motivi di salute e sicurezza, alcuni prodotti alimentari non possono essere restituiti una volta spediti:",
+        "nonReturnable": {
+          "title": "Articoli non restituibili",
+          "opened": "Prodotti con confezioni aperte o danneggiate",
+          "consumed": "Prodotti parzialmente consumati",
+          "expired": "Prodotti oltre la data di scadenza",
+          "contaminated": "Prodotti esposti a contaminanti o conservati impropriamente"
+        }
+      },
+      "acceptable": {
+        "title": "Resi Accettabili",
+        "description": "Accetteremo resi e forniremo rimborsi nelle seguenti situazioni:",
+        "cases": {
+          "title": "Casi di reso validi",
+          "damaged": "Prodotti danneggiati durante la spedizione (con prove fotografiche)",
+          "wrong": "Prodotti sbagliati inviati per nostro errore",
+          "defective": "Prodotti difettosi o avariati all'arrivo",
+          "expired": "Prodotti arrivati già scaduti"
+        }
+      }
+    },
+    "process": {
+      "title": "Processo di Reso",
+      "step1": {
+        "title": "Contattaci Prima",
+        "description": "Invia un'email o chiama entro 48 ore dalla consegna"
+      },
+      "step2": {
+        "title": "Fornisci Dettagli",
+        "description": "Includi foto, informazioni sull'ordine e descrizione del problema"
+      },
+      "step3": {
+        "title": "Attendi Istruzioni",
+        "description": "Ti forniremo istruzioni specifiche per il reso e dettagli del rimborso"
+      }
+    },
+    "information": {
+      "title": "Informazioni Richieste per il Reso",
+      "description": "Quando ci contatti per un reso, fornisci le seguenti informazioni per accelerare il processo:",
+      "required": {
+        "title": "Dettagli Richiesti",
+        "orderNumber": "Numero d'ordine o riferimento",
+        "orderDate": "Data dell'ordine e consegna",
+        "products": "Prodotti specifici interessati",
+        "reason": "Motivo dettagliato per il reso",
+        "photos": "Foto chiare dei prodotti e dell'imballaggio",
+        "contact": "Metodo di contatto preferito per la risoluzione"
+      }
+    },
+    "timeframes": {
+      "title": "Tempi di Reso",
+      "reporting": {
+        "title": "Segnalazione Problemi",
+        "description": "Tutti i problemi devono essere segnalati entro 48 ore dalla consegna. Questo ci assicura di poter affrontare i problemi rapidamente e mantenere gli standard di qualità del prodotto.",
+        "note": "Critico",
+        "noteContent": "La sicurezza alimentare richiede la segnalazione tempestiva di qualsiasi problema di qualità."
+      },
+      "processing": {
+        "title": "Elaborazione Resi",
+        "description": "Una volta ricevuta la tua richiesta di reso con le informazioni richieste, puntiamo a risolvere il problema entro 2-3 giorni lavorativi.",
+        "note": "Risoluzione Rapida",
+        "noteContent": "La maggior parte dei problemi viene risolta entro 24 ore durante l'orario lavorativo."
+      }
+    },
+    "refunds": {
+      "title": "Politica dei Rimborsi",
+      "description": "I rimborsi sono elaborati secondo il metodo di pagamento utilizzato e la natura del reso:",
+      "eligible": {
+        "title": "Il Rimborso Include",
+        "productCost": "Costo completo del prodotto",
+        "originalShipping": "Costi di spedizione originali (se errore nostro)",
+        "taxes": "Tutte le tasse e commissioni applicabili"
+      },
+      "notEligible": {
+        "title": "Non Rimborsabile",
+        "returnShipping": "Costi di spedizione di reso (a meno che non sia errore nostro)",
+        "processing": "Commissioni di elaborazione pagamento",
+        "convenience": "Resi per convenienza o cambio d'idea"
+      },
+      "processing": {
+        "title": "Tempo di Elaborazione",
+        "description": "3-5 giorni lavorativi dopo l'approvazione. I rimborsi appaiono come credito sul tuo metodo di pagamento originale."
+      }
+    },
+    "shipping": {
+      "title": "Spedizione di Reso",
+      "description": "I costi di spedizione di reso e le responsabilità dipendono dal motivo del reso:",
+      "responsibilities": {
+        "title": "Responsabilità della Spedizione",
+        "company": {
+          "title": "Paghiamo la Spedizione Quando",
+          "defective": "I prodotti sono difettosi o avariati",
+          "wrong": "Sono stati inviati articoli sbagliati",
+          "damaged": "Si è verificato un danno durante la spedizione"
+        },
+        "customer": {
+          "title": "Il Cliente Paga Quando",
+          "change": "Cambio d'idea (raro per prodotti alimentari)",
+          "satisfaction": "Preferenze di gusto personali",
+          "convenience": "Resi per convenienza (se consentiti)"
+        }
+      }
+    },
+    "contact": {
+      "title": "Informazioni di Contatto per i Resi",
+      "returns": {
+        "title": "Dipartimento Resi",
+        "hours": "Disponibile Lun-Ven, 9:00-17:00 EET"
+      },
+      "help": {
+        "title": "Hai Bisogno di Aiuto?",
+        "description": "Il nostro team di assistenza clienti è qui per aiutare a risolvere qualsiasi problema rapidamente ed equamente.",
+        "email": "Email Resi",
+        "call": "Chiama Ora"
+      }
+    },
+    "finalNote": {
+      "title": "Soddisfazione del Cliente",
+      "content": "Mentre le normative sulla sicurezza alimentare limitano la nostra capacità di accettare certi resi, siamo impegnati nella soddisfazione del cliente. La maggior parte dei problemi può essere risolta attraverso il nostro processo di consulenza per preordini. Garantiamo la qualità dei nostri prodotti e lavoreremo con te per trovare una soluzione equa."
+    }
+  }
+}
