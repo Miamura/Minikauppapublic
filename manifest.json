@@ -1,0 +1,28 @@
+{
+  "name": "Minikauppa - Tartary Buckwheat Tea from Finland",
+  "short_name": "Minikauppa",
+  "description": "Premium tartary buckwheat tea and natural products from Finland. 100% caffeine-free, rich in antioxidants.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#3D4A3A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/minikauppa-180x180.webp",
+      "sizes": "180x180",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "food", "health"],
+  "lang": "en",
+  "dir": "ltr",
+  "scope": "/"
+}
