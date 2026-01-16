@@ -2,7 +2,7 @@
 
 A full-featured, multilingual e-commerce web application built with React, featuring Klarna payment integration, international shipping calculations, and comprehensive SEO optimization.
 
-**Live Demo:** [https://minikauppa.fi](https://minikauppa.fi)
+**Live Demo:** https://miamura.github.io/Minikauppapublic/
 
 ---
 
